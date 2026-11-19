@@ -16,6 +16,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent.parent))
 
 from api.newsletter_export import short_names
+from qpfl.charts import weekly_awards
 from qpfl.constants import SEASONS_DIR, SHARED_DIR
 from qpfl.recap import generate_recaps, merge_with_weekly
 from qpfl.team_breakdown import final_places, season_profiles
@@ -494,6 +495,7 @@ def main() -> None:
         wrap = season_wrap(team_games, player_games, season, week)
         if wrap:
             facts['season_profiles'] = wrap
+        facts['awards'] = weekly_awards(team_games, player_games, season, week)
         path = facts_path(season, week)
         changed = write_facts(facts, path)
         status = 'wrote' if changed else 'unchanged'
