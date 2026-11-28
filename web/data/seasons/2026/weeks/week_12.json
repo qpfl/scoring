@@ -1,6 +1,6 @@
 {
   "week": 12,
-  "scored_at": "2026-11-28T07:04:37.398316+00:00",
+  "scored_at": "2026-11-28T17:22:37.170200+00:00",
   "teams": [
     {
       "name": "2 Billion Dollar Pitts",
@@ -123,15 +123,19 @@
           "name": "DK Metcalf",
           "nfl_team": "PIT",
           "position": "WR",
-          "score": 0.0,
-          "found": false,
+          "score": 9.0,
+          "found": true,
           "starter": false,
           "projected_points": 6.0,
           "nfl_opponent": "DEN",
           "nfl_is_home": true,
           "kickoff": "2026-11-27T20:00:00+00:00",
           "game_final": true,
-          "on_bye": false
+          "on_bye": false,
+          "breakdown": {
+            "receiving_yards": 3,
+            "touchdowns": 6
+          }
         },
         {
           "name": "Zay Flowers",
@@ -231,7 +235,7 @@
           "nfl_team": "PIT",
           "position": "TE",
           "score": 0.0,
-          "found": false,
+          "found": true,
           "starter": false,
           "projected_points": 4.7,
           "nfl_opponent": "DEN",
@@ -432,7 +436,7 @@
       "win_probability": 0.01,
       "starters_remaining": 2,
       "pregame_total": 85.0,
-      "score_rank": 4
+      "score_rank": 5
     },
     {
       "name": "Drunk Darts Don't Count",
@@ -472,15 +476,20 @@
           "name": "Bo Nix",
           "nfl_team": "DEN",
           "position": "QB",
-          "score": 0.0,
-          "found": false,
+          "score": -8.0,
+          "found": true,
           "starter": true,
           "projected_points": 17.0,
           "nfl_opponent": "PIT",
           "nfl_is_home": false,
           "kickoff": "2026-11-27T20:00:00+00:00",
           "game_final": true,
-          "on_bye": false
+          "on_bye": false,
+          "breakdown": {
+            "passing_yards": 6,
+            "turnovers": -6,
+            "turnover_tds": -8
+          }
         },
         {
           "name": "Jahmyr Gibbs",
@@ -694,15 +703,20 @@
           "name": "Chris Boswell",
           "nfl_team": "PIT",
           "position": "K",
-          "score": 0.0,
-          "found": false,
+          "score": 8.0,
+          "found": true,
           "starter": false,
           "projected_points": 6.2,
           "nfl_opponent": "DEN",
           "nfl_is_home": true,
           "kickoff": "2026-11-27T20:00:00+00:00",
           "game_final": true,
-          "on_bye": false
+          "on_bye": false,
+          "breakdown": {
+            "pat_made": 3,
+            "fg_30_39": 2,
+            "fg_40_49": 3
+          }
         },
         {
           "name": "Minnesota Vikings",
@@ -840,13 +854,13 @@
           "on_bye": false
         }
       ],
-      "total_score": 74.0,
+      "total_score": 66.0,
       "projection_ready": true,
-      "projected_total": 115.3,
-      "win_probability": 0.99,
-      "starters_remaining": 5,
+      "projected_total": 90.3,
+      "win_probability": 0.8959,
+      "starters_remaining": 4,
       "pregame_total": 89.6,
-      "score_rank": 1
+      "score_rank": 2
     },
     {
       "name": "Ladds with Little Johnsons",
@@ -976,15 +990,18 @@
           "name": "Jaylen Waddle",
           "nfl_team": "DEN",
           "position": "WR",
-          "score": 0.0,
-          "found": false,
+          "score": 5.0,
+          "found": true,
           "starter": false,
           "projected_points": 5.6,
           "nfl_opponent": "PIT",
           "nfl_is_home": false,
           "kickoff": "2026-11-27T20:00:00+00:00",
           "game_final": true,
-          "on_bye": false
+          "on_bye": false,
+          "breakdown": {
+            "receiving_yards": 5
+          }
         },
         {
           "name": "Ladd McConkey",
@@ -1261,7 +1278,7 @@
       "avatar": "images/avatars/CWR/2026-w1.png",
       "projection_ready": true,
       "projected_total": 85.1,
-      "win_probability": 0.9485,
+      "win_probability": 0.9774,
       "starters_remaining": 9,
       "pregame_total": 85.1,
       "score_rank": 10
@@ -1539,15 +1556,25 @@
           "name": "Pittsburgh Steelers",
           "nfl_team": "PIT",
           "position": "D/ST",
-          "score": 0.0,
-          "found": false,
+          "score": 23.0,
+          "found": true,
           "starter": true,
           "projected_points": 6.6,
           "nfl_opponent": "DEN",
           "nfl_is_home": true,
           "kickoff": "2026-11-27T20:00:00+00:00",
           "game_final": true,
-          "on_bye": false
+          "on_bye": false,
+          "breakdown": {
+            "points_allowed": 6,
+            "interceptions": 4,
+            "fumble_recoveries": 2,
+            "sacks": 3,
+            "defensive_st_tds": 8
+          },
+          "data_notes": [
+            "Sack discrepancy: aggregated=2, PBP=3 (using PBP)"
+          ]
         },
         {
           "name": "Mike Vrabel",
@@ -1665,14 +1692,14 @@
           "on_bye": false
         }
       ],
-      "total_score": 30.0,
+      "total_score": 53.0,
       "avatar": "images/avatars/SLS/2026-w0.png",
       "projection_ready": true,
-      "projected_total": 98.6,
+      "projected_total": 115.0,
       "win_probability": 0.99,
-      "starters_remaining": 6,
+      "starters_remaining": 5,
       "pregame_total": 85.4,
-      "score_rank": 5
+      "score_rank": 4
     },
     {
       "name": "If You Ain't First You're Last",
@@ -1954,15 +1981,21 @@
           "name": "Denver Broncos",
           "nfl_team": "DEN",
           "position": "D/ST",
-          "score": 0.0,
-          "found": false,
+          "score": 5.0,
+          "found": true,
           "starter": true,
           "projected_points": 6.6,
           "nfl_opponent": "PIT",
           "nfl_is_home": false,
           "kickoff": "2026-11-27T20:00:00+00:00",
           "game_final": true,
-          "on_bye": false
+          "on_bye": false,
+          "breakdown": {
+            "points_allowed": 0,
+            "fumble_recoveries": 2,
+            "sacks": 1,
+            "safeties": 2
+          }
         },
         {
           "name": "Sean McVay",
@@ -2083,12 +2116,12 @@
           "on_bye": false
         }
       ],
-      "total_score": 17.0,
+      "total_score": 22.0,
       "avatar": "images/avatars/AST/2026-w0.png",
       "projection_ready": true,
-      "projected_total": 75.4,
-      "win_probability": 0.01,
-      "starters_remaining": 7,
+      "projected_total": 73.8,
+      "win_probability": 0.1041,
+      "starters_remaining": 6,
       "pregame_total": 75.6,
       "score_rank": 7
     },
@@ -2325,15 +2358,19 @@
           "name": "Wil Lutz",
           "nfl_team": "DEN",
           "position": "K",
-          "score": 0.0,
-          "found": false,
+          "score": 2.0,
+          "found": true,
           "starter": true,
           "projected_points": 6.2,
           "nfl_opponent": "PIT",
           "nfl_is_home": false,
           "kickoff": "2026-11-27T20:00:00+00:00",
           "game_final": true,
-          "on_bye": false
+          "on_bye": false,
+          "breakdown": {
+            "fg_40_49": 3,
+            "fg_missed": -1
+          }
         },
         {
           "name": "Matt Gay",
@@ -2499,11 +2536,11 @@
           "on_bye": false
         }
       ],
-      "total_score": 29.0,
+      "total_score": 31.0,
       "projection_ready": true,
-      "projected_total": 77.6,
-      "win_probability": 0.0514,
-      "starters_remaining": 7,
+      "projected_total": 73.4,
+      "win_probability": 0.0338,
+      "starters_remaining": 6,
       "pregame_total": 74.8,
       "score_rank": 6
     },
@@ -3454,15 +3491,18 @@
           "name": "Jaylen Warren",
           "nfl_team": "PIT",
           "position": "RB",
-          "score": 0.0,
-          "found": false,
+          "score": 4.0,
+          "found": true,
           "starter": true,
           "projected_points": 9.1,
           "nfl_opponent": "DEN",
           "nfl_is_home": true,
           "kickoff": "2026-11-27T20:00:00+00:00",
           "game_final": true,
-          "on_bye": false
+          "on_bye": false,
+          "breakdown": {
+            "rushing_yards": 4
+          }
         },
         {
           "name": "Jeremiyah Love",
@@ -3765,12 +3805,12 @@
           "on_bye": false
         }
       ],
-      "total_score": 5.0,
+      "total_score": 9.0,
       "avatar": "images/avatars/GSA/2026-w10.png",
       "projection_ready": true,
-      "projected_total": 56.7,
-      "win_probability": 0.0515,
-      "starters_remaining": 7,
+      "projected_total": 50.8,
+      "win_probability": 0.0226,
+      "starters_remaining": 6,
       "pregame_total": 79.8,
       "score_rank": 9
     },
@@ -3861,15 +3901,19 @@
           "name": "Jonah Coleman",
           "nfl_team": "DEN",
           "position": "RB",
-          "score": 0.0,
-          "found": false,
+          "score": 6.0,
+          "found": true,
           "starter": true,
           "projected_points": 10.6,
           "nfl_opponent": "PIT",
           "nfl_is_home": false,
           "kickoff": "2026-11-27T20:00:00+00:00",
           "game_final": true,
-          "on_bye": false
+          "on_bye": false,
+          "breakdown": {
+            "rushing_yards": 2,
+            "receiving_yards": 4
+          }
         },
         {
           "name": "TreVeyon Henderson",
@@ -3957,15 +4001,18 @@
           "name": "Germie Bernard",
           "nfl_team": "PIT",
           "position": "WR",
-          "score": 0.0,
-          "found": false,
+          "score": 5.0,
+          "found": true,
           "starter": false,
           "projected_points": 6.0,
           "nfl_opponent": "DEN",
           "nfl_is_home": true,
           "kickoff": "2026-11-27T20:00:00+00:00",
           "game_final": true,
-          "on_bye": false
+          "on_bye": false,
+          "breakdown": {
+            "receiving_yards": 5
+          }
         },
         {
           "name": "Sam LaPorta",
@@ -4132,15 +4179,20 @@
           "name": "Denver Broncos",
           "nfl_team": "DEN",
           "position": "OL",
-          "score": 0.0,
-          "found": false,
+          "score": -1.0,
+          "found": true,
           "starter": true,
           "projected_points": 1.6,
           "nfl_opponent": "PIT",
           "nfl_is_home": false,
           "kickoff": "2026-11-27T20:00:00+00:00",
           "game_final": true,
-          "on_bye": false
+          "on_bye": false,
+          "breakdown": {
+            "passing_yards": 1,
+            "rushing_yards": 1,
+            "sacks_allowed": -3
+          }
         }
       ],
       "taxi_squad": [
@@ -4198,13 +4250,13 @@
           "on_bye": false
         }
       ],
-      "total_score": 66.0,
+      "total_score": 71.0,
       "projection_ready": true,
-      "projected_total": 103.2,
-      "win_probability": 0.9486,
-      "starters_remaining": 5,
+      "projected_total": 96.0,
+      "win_probability": 0.9662,
+      "starters_remaining": 3,
       "pregame_total": 75.4,
-      "score_rank": 2
+      "score_rank": 1
     }
   ],
   "has_scores": true,
@@ -4300,15 +4352,18 @@
             "name": "Jaylen Warren",
             "nfl_team": "PIT",
             "position": "RB",
-            "score": 0.0,
-            "found": false,
+            "score": 4.0,
+            "found": true,
             "starter": true,
             "projected_points": 9.1,
             "nfl_opponent": "DEN",
             "nfl_is_home": true,
             "kickoff": "2026-11-27T20:00:00+00:00",
             "game_final": true,
-            "on_bye": false
+            "on_bye": false,
+            "breakdown": {
+              "rushing_yards": 4
+            }
           },
           {
             "name": "Jeremiyah Love",
@@ -4611,12 +4666,12 @@
             "on_bye": false
           }
         ],
-        "total_score": 5.0,
+        "total_score": 9.0,
         "avatar": "images/avatars/GSA/2026-w10.png",
         "projection_ready": true,
-        "projected_total": 56.7,
-        "win_probability": 0.0515,
-        "starters_remaining": 7,
+        "projected_total": 50.8,
+        "win_probability": 0.0226,
+        "starters_remaining": 6,
         "pregame_total": 79.8,
         "score_rank": 9
       },
@@ -4748,15 +4803,18 @@
             "name": "Jaylen Waddle",
             "nfl_team": "DEN",
             "position": "WR",
-            "score": 0.0,
-            "found": false,
+            "score": 5.0,
+            "found": true,
             "starter": false,
             "projected_points": 5.6,
             "nfl_opponent": "PIT",
             "nfl_is_home": false,
             "kickoff": "2026-11-27T20:00:00+00:00",
             "game_final": true,
-            "on_bye": false
+            "on_bye": false,
+            "breakdown": {
+              "receiving_yards": 5
+            }
           },
           {
             "name": "Ladd McConkey",
@@ -5033,7 +5091,7 @@
         "avatar": "images/avatars/CWR/2026-w1.png",
         "projection_ready": true,
         "projected_total": 85.1,
-        "win_probability": 0.9485,
+        "win_probability": 0.9774,
         "starters_remaining": 9,
         "pregame_total": 85.1,
         "score_rank": 10
@@ -5273,15 +5331,19 @@
             "name": "Wil Lutz",
             "nfl_team": "DEN",
             "position": "K",
-            "score": 0.0,
-            "found": false,
+            "score": 2.0,
+            "found": true,
             "starter": true,
             "projected_points": 6.2,
             "nfl_opponent": "PIT",
             "nfl_is_home": false,
             "kickoff": "2026-11-27T20:00:00+00:00",
             "game_final": true,
-            "on_bye": false
+            "on_bye": false,
+            "breakdown": {
+              "fg_40_49": 3,
+              "fg_missed": -1
+            }
           },
           {
             "name": "Matt Gay",
@@ -5447,11 +5509,11 @@
             "on_bye": false
           }
         ],
-        "total_score": 29.0,
+        "total_score": 31.0,
         "projection_ready": true,
-        "projected_total": 77.6,
-        "win_probability": 0.0514,
-        "starters_remaining": 7,
+        "projected_total": 73.4,
+        "win_probability": 0.0338,
+        "starters_remaining": 6,
         "pregame_total": 74.8,
         "score_rank": 6
       },
@@ -5542,15 +5604,19 @@
             "name": "Jonah Coleman",
             "nfl_team": "DEN",
             "position": "RB",
-            "score": 0.0,
-            "found": false,
+            "score": 6.0,
+            "found": true,
             "starter": true,
             "projected_points": 10.6,
             "nfl_opponent": "PIT",
             "nfl_is_home": false,
             "kickoff": "2026-11-27T20:00:00+00:00",
             "game_final": true,
-            "on_bye": false
+            "on_bye": false,
+            "breakdown": {
+              "rushing_yards": 2,
+              "receiving_yards": 4
+            }
           },
           {
             "name": "TreVeyon Henderson",
@@ -5638,15 +5704,18 @@
             "name": "Germie Bernard",
             "nfl_team": "PIT",
             "position": "WR",
-            "score": 0.0,
-            "found": false,
+            "score": 5.0,
+            "found": true,
             "starter": false,
             "projected_points": 6.0,
             "nfl_opponent": "DEN",
             "nfl_is_home": true,
             "kickoff": "2026-11-27T20:00:00+00:00",
             "game_final": true,
-            "on_bye": false
+            "on_bye": false,
+            "breakdown": {
+              "receiving_yards": 5
+            }
           },
           {
             "name": "Sam LaPorta",
@@ -5813,15 +5882,20 @@
             "name": "Denver Broncos",
             "nfl_team": "DEN",
             "position": "OL",
-            "score": 0.0,
-            "found": false,
+            "score": -1.0,
+            "found": true,
             "starter": true,
             "projected_points": 1.6,
             "nfl_opponent": "PIT",
             "nfl_is_home": false,
             "kickoff": "2026-11-27T20:00:00+00:00",
             "game_final": true,
-            "on_bye": false
+            "on_bye": false,
+            "breakdown": {
+              "passing_yards": 1,
+              "rushing_yards": 1,
+              "sacks_allowed": -3
+            }
           }
         ],
         "taxi_squad": [
@@ -5879,13 +5953,13 @@
             "on_bye": false
           }
         ],
-        "total_score": 66.0,
+        "total_score": 71.0,
         "projection_ready": true,
-        "projected_total": 103.2,
-        "win_probability": 0.9486,
-        "starters_remaining": 5,
+        "projected_total": 96.0,
+        "win_probability": 0.9662,
+        "starters_remaining": 3,
         "pregame_total": 75.4,
-        "score_rank": 2
+        "score_rank": 1
       }
     },
     {
@@ -6010,15 +6084,19 @@
             "name": "DK Metcalf",
             "nfl_team": "PIT",
             "position": "WR",
-            "score": 0.0,
-            "found": false,
+            "score": 9.0,
+            "found": true,
             "starter": false,
             "projected_points": 6.0,
             "nfl_opponent": "DEN",
             "nfl_is_home": true,
             "kickoff": "2026-11-27T20:00:00+00:00",
             "game_final": true,
-            "on_bye": false
+            "on_bye": false,
+            "breakdown": {
+              "receiving_yards": 3,
+              "touchdowns": 6
+            }
           },
           {
             "name": "Zay Flowers",
@@ -6118,7 +6196,7 @@
             "nfl_team": "PIT",
             "position": "TE",
             "score": 0.0,
-            "found": false,
+            "found": true,
             "starter": false,
             "projected_points": 4.7,
             "nfl_opponent": "DEN",
@@ -6319,7 +6397,7 @@
         "win_probability": 0.01,
         "starters_remaining": 2,
         "pregame_total": 85.0,
-        "score_rank": 4
+        "score_rank": 5
       },
       "team2": {
         "name": "Burrow my Dicker in my Strange Nabers til it Hurts",
@@ -6594,15 +6672,25 @@
             "name": "Pittsburgh Steelers",
             "nfl_team": "PIT",
             "position": "D/ST",
-            "score": 0.0,
-            "found": false,
+            "score": 23.0,
+            "found": true,
             "starter": true,
             "projected_points": 6.6,
             "nfl_opponent": "DEN",
             "nfl_is_home": true,
             "kickoff": "2026-11-27T20:00:00+00:00",
             "game_final": true,
-            "on_bye": false
+            "on_bye": false,
+            "breakdown": {
+              "points_allowed": 6,
+              "interceptions": 4,
+              "fumble_recoveries": 2,
+              "sacks": 3,
+              "defensive_st_tds": 8
+            },
+            "data_notes": [
+              "Sack discrepancy: aggregated=2, PBP=3 (using PBP)"
+            ]
           },
           {
             "name": "Mike Vrabel",
@@ -6720,14 +6808,14 @@
             "on_bye": false
           }
         ],
-        "total_score": 30.0,
+        "total_score": 53.0,
         "avatar": "images/avatars/SLS/2026-w0.png",
         "projection_ready": true,
-        "projected_total": 98.6,
+        "projected_total": 115.0,
         "win_probability": 0.99,
-        "starters_remaining": 6,
+        "starters_remaining": 5,
         "pregame_total": 85.4,
-        "score_rank": 5
+        "score_rank": 4
       }
     },
     {
@@ -6769,15 +6857,20 @@
             "name": "Bo Nix",
             "nfl_team": "DEN",
             "position": "QB",
-            "score": 0.0,
-            "found": false,
+            "score": -8.0,
+            "found": true,
             "starter": true,
             "projected_points": 17.0,
             "nfl_opponent": "PIT",
             "nfl_is_home": false,
             "kickoff": "2026-11-27T20:00:00+00:00",
             "game_final": true,
-            "on_bye": false
+            "on_bye": false,
+            "breakdown": {
+              "passing_yards": 6,
+              "turnovers": -6,
+              "turnover_tds": -8
+            }
           },
           {
             "name": "Jahmyr Gibbs",
@@ -6991,15 +7084,20 @@
             "name": "Chris Boswell",
             "nfl_team": "PIT",
             "position": "K",
-            "score": 0.0,
-            "found": false,
+            "score": 8.0,
+            "found": true,
             "starter": false,
             "projected_points": 6.2,
             "nfl_opponent": "DEN",
             "nfl_is_home": true,
             "kickoff": "2026-11-27T20:00:00+00:00",
             "game_final": true,
-            "on_bye": false
+            "on_bye": false,
+            "breakdown": {
+              "pat_made": 3,
+              "fg_30_39": 2,
+              "fg_40_49": 3
+            }
           },
           {
             "name": "Minnesota Vikings",
@@ -7137,13 +7235,13 @@
             "on_bye": false
           }
         ],
-        "total_score": 74.0,
+        "total_score": 66.0,
         "projection_ready": true,
-        "projected_total": 115.3,
-        "win_probability": 0.99,
-        "starters_remaining": 5,
+        "projected_total": 90.3,
+        "win_probability": 0.8959,
+        "starters_remaining": 4,
         "pregame_total": 89.6,
-        "score_rank": 1
+        "score_rank": 2
       },
       "team2": {
         "name": "If You Ain't First You're Last",
@@ -7425,15 +7523,21 @@
             "name": "Denver Broncos",
             "nfl_team": "DEN",
             "position": "D/ST",
-            "score": 0.0,
-            "found": false,
+            "score": 5.0,
+            "found": true,
             "starter": true,
             "projected_points": 6.6,
             "nfl_opponent": "PIT",
             "nfl_is_home": false,
             "kickoff": "2026-11-27T20:00:00+00:00",
             "game_final": true,
-            "on_bye": false
+            "on_bye": false,
+            "breakdown": {
+              "points_allowed": 0,
+              "fumble_recoveries": 2,
+              "sacks": 1,
+              "safeties": 2
+            }
           },
           {
             "name": "Sean McVay",
@@ -7554,12 +7658,12 @@
             "on_bye": false
           }
         ],
-        "total_score": 17.0,
+        "total_score": 22.0,
         "avatar": "images/avatars/AST/2026-w0.png",
         "projection_ready": true,
-        "projected_total": 75.4,
-        "win_probability": 0.01,
-        "starters_remaining": 7,
+        "projected_total": 73.8,
+        "win_probability": 0.1041,
+        "starters_remaining": 6,
         "pregame_total": 75.6,
         "score_rank": 7
       }
