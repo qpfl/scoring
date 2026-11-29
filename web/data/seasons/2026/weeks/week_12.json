@@ -1,6 +1,6 @@
 {
   "week": 12,
-  "scored_at": "2026-11-29T15:51:14.652669+00:00",
+  "scored_at": "2026-11-29T17:00:36.657393+00:00",
   "teams": [
     {
       "name": "2 Billion Dollar Pitts",
@@ -1009,7 +1009,7 @@
           "position": "WR",
           "score": 0.0,
           "found": false,
-          "starter": true,
+          "starter": false,
           "projected_points": 7.7,
           "nfl_opponent": "NE",
           "nfl_is_home": true,
@@ -1041,7 +1041,7 @@
           "position": "WR",
           "score": 0.0,
           "found": false,
-          "starter": false,
+          "starter": true,
           "projected_points": 5.8,
           "nfl_opponent": "TEN",
           "nfl_is_home": true,
@@ -1277,10 +1277,10 @@
       "total_score": 0.0,
       "avatar": "images/avatars/CWR/2026-w1.png",
       "projection_ready": true,
-      "projected_total": 85.1,
-      "win_probability": 0.9774,
+      "projected_total": 83.1,
+      "win_probability": 0.9726,
       "starters_remaining": 9,
-      "pregame_total": 85.1,
+      "pregame_total": 83.1,
       "score_rank": 10
     },
     {
@@ -3809,7 +3809,7 @@
       "avatar": "images/avatars/GSA/2026-w10.png",
       "projection_ready": true,
       "projected_total": 50.8,
-      "win_probability": 0.0226,
+      "win_probability": 0.0274,
       "starters_remaining": 6,
       "pregame_total": 79.8,
       "score_rank": 9
@@ -4670,7 +4670,7 @@
         "avatar": "images/avatars/GSA/2026-w10.png",
         "projection_ready": true,
         "projected_total": 50.8,
-        "win_probability": 0.0226,
+        "win_probability": 0.0274,
         "starters_remaining": 6,
         "pregame_total": 79.8,
         "score_rank": 9
@@ -4822,7 +4822,7 @@
             "position": "WR",
             "score": 0.0,
             "found": false,
-            "starter": true,
+            "starter": false,
             "projected_points": 7.7,
             "nfl_opponent": "NE",
             "nfl_is_home": true,
@@ -4854,7 +4854,7 @@
             "position": "WR",
             "score": 0.0,
             "found": false,
-            "starter": false,
+            "starter": true,
             "projected_points": 5.8,
             "nfl_opponent": "TEN",
             "nfl_is_home": true,
@@ -5090,10 +5090,10 @@
         "total_score": 0.0,
         "avatar": "images/avatars/CWR/2026-w1.png",
         "projection_ready": true,
-        "projected_total": 85.1,
-        "win_probability": 0.9774,
+        "projected_total": 83.1,
+        "win_probability": 0.9726,
         "starters_remaining": 9,
-        "pregame_total": 85.1,
+        "pregame_total": 83.1,
         "score_rank": 10
       }
     },
