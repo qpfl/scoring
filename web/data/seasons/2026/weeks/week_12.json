@@ -1,6 +1,6 @@
 {
   "week": 12,
-  "scored_at": "2026-11-28T22:22:35.761195+00:00",
+  "scored_at": "2026-11-29T04:14:02.398843+00:00",
   "teams": [
     {
       "name": "2 Billion Dollar Pitts",
@@ -2980,7 +2980,7 @@
       "total_score": 57.0,
       "projection_ready": true,
       "projected_total": 70.2,
-      "win_probability": 0.9529,
+      "win_probability": 0.8911,
       "starters_remaining": 2,
       "pregame_total": 81.6,
       "score_rank": 3
@@ -3176,7 +3176,7 @@
           "position": "TE",
           "score": 0.0,
           "found": false,
-          "starter": false,
+          "starter": true,
           "projected_points": 8.1,
           "nfl_opponent": "CLE",
           "nfl_is_home": false,
@@ -3190,7 +3190,7 @@
           "position": "TE",
           "score": 0.0,
           "found": false,
-          "starter": true,
+          "starter": false,
           "projected_points": 4.4,
           "nfl_opponent": "ARI",
           "nfl_is_home": false,
@@ -3396,10 +3396,10 @@
       ],
       "total_score": 10.0,
       "projection_ready": true,
-      "projected_total": 52.1,
-      "win_probability": 0.0471,
+      "projected_total": 56.4,
+      "win_probability": 0.1089,
       "starters_remaining": 7,
-      "pregame_total": 76.3,
+      "pregame_total": 80.6,
       "score_rank": 8
     },
     {
@@ -8105,7 +8105,7 @@
         "total_score": 57.0,
         "projection_ready": true,
         "projected_total": 70.2,
-        "win_probability": 0.9529,
+        "win_probability": 0.8911,
         "starters_remaining": 2,
         "pregame_total": 81.6,
         "score_rank": 3
@@ -8301,7 +8301,7 @@
             "position": "TE",
             "score": 0.0,
             "found": false,
-            "starter": false,
+            "starter": true,
             "projected_points": 8.1,
             "nfl_opponent": "CLE",
             "nfl_is_home": false,
@@ -8315,7 +8315,7 @@
             "position": "TE",
             "score": 0.0,
             "found": false,
-            "starter": true,
+            "starter": false,
             "projected_points": 4.4,
             "nfl_opponent": "ARI",
             "nfl_is_home": false,
@@ -8521,10 +8521,10 @@
         ],
         "total_score": 10.0,
         "projection_ready": true,
-        "projected_total": 52.1,
-        "win_probability": 0.0471,
+        "projected_total": 56.4,
+        "win_probability": 0.1089,
         "starters_remaining": 7,
-        "pregame_total": 76.3,
+        "pregame_total": 80.6,
         "score_rank": 8
       }
     }
