@@ -243,11 +243,16 @@
             "RPA",
             "AYP"
           ],
-          "template": "Matthew Stafford faces former team {team:AYP} (26 starts, 531 points there, 2020-2024). Averages 13.5 in 2 starts against them. On the bench for now.",
-          "notability": 0.58,
+          "template": "Derrick Henry faces former team {team:AYP} (15 starts, 218 points there, 2024-2025). Averages 17.8 in 14 starts against them.",
+          "notability": 0.625,
           "tags": [
-            "bench"
-          ]
+            "starter"
+          ],
+          "check": {
+            "type": "win",
+            "team": "RPA",
+            "expect": true
+          }
         },
         {
           "id": "pre_revenge",
@@ -256,8 +261,8 @@
             "RPA",
             "AYP"
           ],
-          "template": "Derrick Henry faces former team {team:AYP} (15 starts, 218 points there, 2024-2025). Averages 17.8 in 14 starts against them. On the bench for now.",
-          "notability": 0.525,
+          "template": "Matthew Stafford faces former team {team:AYP} (26 starts, 531 points there, 2020-2024). Averages 13.5 in 2 starts against them. On the bench for now.",
+          "notability": 0.58,
           "tags": [
             "bench"
           ]
@@ -873,5 +878,5 @@
     "AST": "Anagh",
     "WJK": "Bill"
   },
-  "generated_at": "2026-11-29T14:36:04.230231+00:00"
+  "generated_at": "2026-11-29T15:51:25.717430+00:00"
 }

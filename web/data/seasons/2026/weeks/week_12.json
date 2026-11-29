@@ -1,6 +1,6 @@
 {
   "week": 12,
-  "scored_at": "2026-11-29T14:35:50.237091+00:00",
+  "scored_at": "2026-11-29T15:51:14.652669+00:00",
   "teams": [
     {
       "name": "2 Billion Dollar Pitts",
@@ -2202,7 +2202,7 @@
           "position": "RB",
           "score": 0.0,
           "found": false,
-          "starter": false,
+          "starter": true,
           "projected_points": 10.7,
           "nfl_opponent": "HOU",
           "nfl_is_home": false,
@@ -2216,7 +2216,7 @@
           "position": "RB",
           "score": 0.0,
           "found": false,
-          "starter": true,
+          "starter": false,
           "projected_points": 5.7,
           "nfl_opponent": "SF",
           "nfl_is_home": false,
@@ -2538,10 +2538,10 @@
       ],
       "total_score": 31.0,
       "projection_ready": true,
-      "projected_total": 73.4,
-      "win_probability": 0.0338,
+      "projected_total": 79.3,
+      "win_probability": 0.0923,
       "starters_remaining": 6,
-      "pregame_total": 74.8,
+      "pregame_total": 80.7,
       "score_rank": 6
     },
     {
@@ -4253,7 +4253,7 @@
       "total_score": 71.0,
       "projection_ready": true,
       "projected_total": 96.0,
-      "win_probability": 0.9662,
+      "win_probability": 0.9077,
       "starters_remaining": 3,
       "pregame_total": 75.3,
       "score_rank": 1
@@ -5175,7 +5175,7 @@
             "position": "RB",
             "score": 0.0,
             "found": false,
-            "starter": false,
+            "starter": true,
             "projected_points": 10.7,
             "nfl_opponent": "HOU",
             "nfl_is_home": false,
@@ -5189,7 +5189,7 @@
             "position": "RB",
             "score": 0.0,
             "found": false,
-            "starter": true,
+            "starter": false,
             "projected_points": 5.7,
             "nfl_opponent": "SF",
             "nfl_is_home": false,
@@ -5511,10 +5511,10 @@
         ],
         "total_score": 31.0,
         "projection_ready": true,
-        "projected_total": 73.4,
-        "win_probability": 0.0338,
+        "projected_total": 79.3,
+        "win_probability": 0.0923,
         "starters_remaining": 6,
-        "pregame_total": 74.8,
+        "pregame_total": 80.7,
         "score_rank": 6
       },
       "team2": {
@@ -5956,7 +5956,7 @@
         "total_score": 71.0,
         "projection_ready": true,
         "projected_total": 96.0,
-        "win_probability": 0.9662,
+        "win_probability": 0.9077,
         "starters_remaining": 3,
         "pregame_total": 75.3,
         "score_rank": 1
