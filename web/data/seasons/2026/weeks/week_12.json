@@ -1,6 +1,6 @@
 {
   "week": 12,
-  "scored_at": "2026-11-29T18:01:25.884657+00:00",
+  "scored_at": "2026-11-29T21:59:14.100029+00:00",
   "teams": [
     {
       "name": "2 Billion Dollar Pitts",
@@ -51,7 +51,7 @@
           "nfl_opponent": "MIN",
           "nfl_is_home": false,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false
         },
         {
@@ -97,7 +97,7 @@
           "nfl_opponent": "CIN",
           "nfl_is_home": false,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false
         },
         {
@@ -148,7 +148,7 @@
           "nfl_opponent": "HOU",
           "nfl_is_home": false,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false
         },
         {
@@ -210,7 +210,7 @@
           "nfl_opponent": "MIN",
           "nfl_is_home": false,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false
         },
         {
@@ -269,7 +269,7 @@
           "nfl_opponent": "NYJ",
           "nfl_is_home": true,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false,
           "unavailable_reason": "practice_squad"
         },
@@ -306,7 +306,7 @@
           "nfl_opponent": "CIN",
           "nfl_is_home": false,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false
         },
         {
@@ -369,7 +369,7 @@
           "nfl_opponent": "HOU",
           "nfl_is_home": false,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false
         }
       ],
@@ -454,7 +454,7 @@
           "nfl_opponent": "IND",
           "nfl_is_home": false,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false,
           "unavailable_reason": "ir"
         },
@@ -469,7 +469,7 @@
           "nfl_opponent": "JAX",
           "nfl_is_home": false,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false
         },
         {
@@ -605,7 +605,7 @@
           "nfl_opponent": "JAX",
           "nfl_is_home": false,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false
         },
         {
@@ -629,7 +629,7 @@
           "score": 0.0,
           "found": false,
           "starter": false,
-          "projected_points": 0.0,
+          "projected_points": 9.3,
           "nfl_opponent": "WAS",
           "nfl_is_home": true,
           "kickoff": "2026-11-29T21:25:00+00:00",
@@ -677,7 +677,7 @@
           "nfl_opponent": "MIA",
           "nfl_is_home": false,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false
         },
         {
@@ -729,7 +729,7 @@
           "nfl_opponent": "ATL",
           "nfl_is_home": true,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false
         },
         {
@@ -750,15 +750,18 @@
           "name": "Kevin O\u2019Connell",
           "nfl_team": "MIN",
           "position": "HC",
-          "score": 0.0,
-          "found": false,
+          "score": 3,
+          "found": true,
           "starter": false,
           "projected_points": 2.1,
           "nfl_opponent": "ATL",
           "nfl_is_home": true,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
-          "on_bye": false
+          "game_final": true,
+          "on_bye": false,
+          "breakdown": {
+            "win_margin_10-19": 3
+          }
         },
         {
           "name": "Brian Schottenheimer",
@@ -818,7 +821,7 @@
           "position": "QB",
           "score": 0.0,
           "found": false,
-          "projected_points": 0.0,
+          "projected_points": 19.7,
           "nfl_opponent": "WAS",
           "nfl_is_home": true,
           "kickoff": "2026-11-29T21:25:00+00:00",
@@ -836,7 +839,7 @@
           "nfl_opponent": "BAL",
           "nfl_is_home": true,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false,
           "unavailable_reason": "ir"
         },
@@ -850,7 +853,7 @@
           "nfl_opponent": "JAX",
           "nfl_is_home": false,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false
         }
       ],
@@ -878,7 +881,7 @@
           "nfl_opponent": "HOU",
           "nfl_is_home": false,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false,
           "unavailable_reason": "ir"
         },
@@ -893,7 +896,7 @@
           "nfl_opponent": "TEN",
           "nfl_is_home": true,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false
         },
         {
@@ -927,7 +930,7 @@
           "nfl_opponent": "MIN",
           "nfl_is_home": false,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false
         },
         {
@@ -941,7 +944,7 @@
           "nfl_opponent": "NYG",
           "nfl_is_home": true,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false
         },
         {
@@ -955,7 +958,7 @@
           "nfl_opponent": "MIA",
           "nfl_is_home": false,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false
         },
         {
@@ -983,7 +986,7 @@
           "nfl_opponent": "MIN",
           "nfl_is_home": false,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false
         },
         {
@@ -1046,7 +1049,7 @@
           "nfl_opponent": "TEN",
           "nfl_is_home": true,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false
         },
         {
@@ -1060,7 +1063,7 @@
           "nfl_opponent": "NYG",
           "nfl_is_home": true,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false
         },
         {
@@ -1074,7 +1077,7 @@
           "nfl_opponent": "IND",
           "nfl_is_home": false,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false
         },
         {
@@ -1102,7 +1105,7 @@
           "nfl_opponent": "BAL",
           "nfl_is_home": true,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false
         },
         {
@@ -1116,7 +1119,7 @@
           "nfl_opponent": "TEN",
           "nfl_is_home": true,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false
         },
         {
@@ -1130,7 +1133,7 @@
           "nfl_opponent": "BAL",
           "nfl_is_home": true,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false
         },
         {
@@ -1196,7 +1199,7 @@
           "nfl_opponent": "TEN",
           "nfl_is_home": true,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false
         },
         {
@@ -1257,7 +1260,7 @@
           "nfl_opponent": "TEN",
           "nfl_is_home": true,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false
         },
         {
@@ -1270,7 +1273,7 @@
           "nfl_opponent": "NYJ",
           "nfl_is_home": true,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false
         }
       ],
@@ -1299,7 +1302,7 @@
           "nfl_opponent": "NO",
           "nfl_is_home": true,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false
         },
         {
@@ -1313,7 +1316,7 @@
           "nfl_opponent": "NYG",
           "nfl_is_home": true,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false,
           "unavailable_reason": "not_on_roster"
         },
@@ -1376,7 +1379,7 @@
           "nfl_opponent": "MIA",
           "nfl_is_home": false,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false
         },
         {
@@ -1405,7 +1408,7 @@
           "nfl_opponent": "NO",
           "nfl_is_home": true,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false,
           "unavailable_reason": "out"
         },
@@ -1420,7 +1423,7 @@
           "nfl_opponent": "BAL",
           "nfl_is_home": true,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false
         },
         {
@@ -1434,7 +1437,7 @@
           "nfl_opponent": "IND",
           "nfl_is_home": false,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false
         },
         {
@@ -1458,7 +1461,7 @@
           "score": 0.0,
           "found": false,
           "starter": false,
-          "projected_points": 0.0,
+          "projected_points": 7.3,
           "nfl_opponent": "SEA",
           "nfl_is_home": true,
           "kickoff": "2026-11-29T21:25:00+00:00",
@@ -1508,7 +1511,7 @@
           "nfl_opponent": "TEN",
           "nfl_is_home": true,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false
         },
         {
@@ -1522,7 +1525,7 @@
           "nfl_opponent": "ATL",
           "nfl_is_home": true,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false
         },
         {
@@ -1650,7 +1653,7 @@
           "nfl_opponent": "HOU",
           "nfl_is_home": false,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false
         },
         {
@@ -1663,7 +1666,7 @@
           "nfl_opponent": "NYJ",
           "nfl_is_home": true,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false
         },
         {
@@ -1676,7 +1679,7 @@
           "nfl_opponent": "BAL",
           "nfl_is_home": true,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false
         },
         {
@@ -1718,7 +1721,7 @@
           "nfl_opponent": "ATL",
           "nfl_is_home": true,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false,
           "unavailable_reason": "backup"
         },
@@ -1761,7 +1764,7 @@
           "nfl_opponent": "IND",
           "nfl_is_home": false,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false
         },
         {
@@ -1775,7 +1778,7 @@
           "nfl_opponent": "JAX",
           "nfl_is_home": false,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false
         },
         {
@@ -1803,7 +1806,7 @@
           "nfl_opponent": "NYG",
           "nfl_is_home": true,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false,
           "unavailable_reason": "out"
         },
@@ -1909,7 +1912,7 @@
           "nfl_opponent": "CIN",
           "nfl_is_home": false,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false,
           "unavailable_reason": "out"
         },
@@ -1924,7 +1927,7 @@
           "nfl_opponent": "ATL",
           "nfl_is_home": true,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false
         },
         {
@@ -2019,15 +2022,18 @@
           "name": "Jesse Minter",
           "nfl_team": "BAL",
           "position": "HC",
-          "score": 0.0,
-          "found": false,
+          "score": -1,
+          "found": true,
           "starter": false,
           "projected_points": -1.1,
           "nfl_opponent": "HOU",
           "nfl_is_home": false,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
-          "on_bye": false
+          "game_final": true,
+          "on_bye": false,
+          "breakdown": {
+            "loss_margin_<10": -1
+          }
         },
         {
           "name": "Dallas Cowboys",
@@ -2059,7 +2065,7 @@
           "nfl_opponent": "ATL",
           "nfl_is_home": true,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false
         }
       ],
@@ -2074,7 +2080,7 @@
           "nfl_opponent": "ATL",
           "nfl_is_home": true,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false
         },
         {
@@ -2180,7 +2186,7 @@
           "nfl_opponent": "IND",
           "nfl_is_home": false,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false
         },
         {
@@ -2208,7 +2214,7 @@
           "nfl_opponent": "HOU",
           "nfl_is_home": false,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false
         },
         {
@@ -2251,7 +2257,7 @@
           "nfl_opponent": "ATL",
           "nfl_is_home": true,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false
         },
         {
@@ -2293,7 +2299,7 @@
           "nfl_opponent": "CIN",
           "nfl_is_home": false,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false
         },
         {
@@ -2338,7 +2344,7 @@
           "nfl_opponent": "MIA",
           "nfl_is_home": false,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false
         },
         {
@@ -2436,15 +2442,18 @@
           "name": "Zac Taylor",
           "nfl_team": "CIN",
           "position": "HC",
-          "score": 0.0,
-          "found": false,
+          "score": 3,
+          "found": true,
           "starter": true,
           "projected_points": 2.5,
           "nfl_opponent": "NO",
           "nfl_is_home": true,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
-          "on_bye": false
+          "game_final": true,
+          "on_bye": false,
+          "breakdown": {
+            "win_margin_10-19": 3
+          }
         },
         {
           "name": "Green Bay Packers",
@@ -2476,7 +2485,7 @@
           "nfl_opponent": "MIN",
           "nfl_is_home": false,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false
         }
       ],
@@ -2491,7 +2500,7 @@
           "nfl_opponent": "ATL",
           "nfl_is_home": true,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false
         },
         {
@@ -2533,15 +2542,15 @@
           "nfl_opponent": "NO",
           "nfl_is_home": true,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false
         }
       ],
-      "total_score": 31.0,
+      "total_score": 34.0,
       "projection_ready": true,
-      "projected_total": 79.3,
-      "win_probability": 0.0923,
-      "starters_remaining": 6,
+      "projected_total": 79.8,
+      "win_probability": 0.095,
+      "starters_remaining": 5,
       "pregame_total": 80.7,
       "score_rank": 6
     },
@@ -2594,7 +2603,7 @@
           "nfl_opponent": "BAL",
           "nfl_is_home": true,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false
         },
         {
@@ -2641,7 +2650,7 @@
           "nfl_opponent": "NYJ",
           "nfl_is_home": true,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false
         },
         {
@@ -2655,7 +2664,7 @@
           "nfl_opponent": "NYJ",
           "nfl_is_home": true,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false,
           "unavailable_reason": "ir"
         },
@@ -2688,7 +2697,7 @@
           "nfl_opponent": "CIN",
           "nfl_is_home": false,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false
         },
         {
@@ -2822,15 +2831,18 @@
           "name": "DeMeco Ryans",
           "nfl_team": "HOU",
           "position": "HC",
-          "score": 0.0,
-          "found": false,
+          "score": 2,
+          "found": true,
           "starter": true,
           "projected_points": 2.1,
           "nfl_opponent": "BAL",
           "nfl_is_home": true,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
-          "on_bye": false
+          "game_final": true,
+          "on_bye": false,
+          "breakdown": {
+            "win_margin_<10": 2
+          }
         },
         {
           "name": "Mike McCarthy",
@@ -2947,7 +2959,7 @@
           "nfl_opponent": "BAL",
           "nfl_is_home": true,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false
         },
         {
@@ -2960,7 +2972,7 @@
           "nfl_opponent": "BAL",
           "nfl_is_home": true,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false,
           "unavailable_reason": "ir"
         },
@@ -2978,11 +2990,11 @@
           "on_bye": false
         }
       ],
-      "total_score": 57.0,
+      "total_score": 59.0,
       "projection_ready": true,
-      "projected_total": 70.2,
-      "win_probability": 0.8911,
-      "starters_remaining": 2,
+      "projected_total": 70.1,
+      "win_probability": 0.2744,
+      "starters_remaining": 1,
       "pregame_total": 81.6,
       "score_rank": 3
     },
@@ -2998,7 +3010,7 @@
           "score": 0.0,
           "found": false,
           "starter": true,
-          "projected_points": 0.0,
+          "projected_points": 21.8,
           "nfl_opponent": "SEA",
           "nfl_is_home": true,
           "kickoff": "2026-11-29T21:25:00+00:00",
@@ -3017,7 +3029,7 @@
           "nfl_opponent": "NYJ",
           "nfl_is_home": true,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false,
           "unavailable_reason": "ir"
         },
@@ -3028,7 +3040,7 @@
           "score": 0.0,
           "found": false,
           "starter": false,
-          "projected_points": 0.0,
+          "projected_points": 14.5,
           "nfl_opponent": "NE",
           "nfl_is_home": true,
           "kickoff": "2026-11-29T21:05:00+00:00",
@@ -3075,7 +3087,7 @@
           "nfl_opponent": "NO",
           "nfl_is_home": true,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false
         },
         {
@@ -3089,7 +3101,7 @@
           "nfl_opponent": "ATL",
           "nfl_is_home": true,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false
         },
         {
@@ -3121,7 +3133,7 @@
           "nfl_opponent": "TEN",
           "nfl_is_home": true,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false
         },
         {
@@ -3152,7 +3164,7 @@
           "nfl_opponent": "MIA",
           "nfl_is_home": false,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false,
           "unavailable_reason": "out"
         },
@@ -3223,7 +3235,7 @@
           "nfl_opponent": "HOU",
           "nfl_is_home": false,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false,
           "unavailable_reason": "ir"
         },
@@ -3266,15 +3278,18 @@
           "name": "John Harbaugh",
           "nfl_team": "NYG",
           "position": "HC",
-          "score": 0.0,
-          "found": false,
+          "score": 2,
+          "found": true,
           "starter": true,
           "projected_points": 2.0,
           "nfl_opponent": "IND",
           "nfl_is_home": false,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
-          "on_bye": false
+          "game_final": true,
+          "on_bye": false,
+          "breakdown": {
+            "win_margin_<10": 2
+          }
         },
         {
           "name": "Jacksonville Jaguars",
@@ -3287,7 +3302,7 @@
           "nfl_opponent": "TEN",
           "nfl_is_home": true,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false
         },
         {
@@ -3335,7 +3350,7 @@
           "nfl_opponent": "BAL",
           "nfl_is_home": true,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false
         }
       ],
@@ -3394,10 +3409,10 @@
           "on_bye": false
         }
       ],
-      "total_score": 10.0,
+      "total_score": 12.0,
       "projection_ready": true,
-      "projected_total": 56.4,
-      "win_probability": 0.1089,
+      "projected_total": 78.2,
+      "win_probability": 0.7256,
       "starters_remaining": 7,
       "pregame_total": 80.6,
       "score_rank": 8
@@ -3455,7 +3470,7 @@
           "nfl_opponent": "CIN",
           "nfl_is_home": false,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false
         },
         {
@@ -3511,7 +3526,7 @@
           "score": 0.0,
           "found": false,
           "starter": false,
-          "projected_points": 0.0,
+          "projected_points": 7.3,
           "nfl_opponent": "WAS",
           "nfl_is_home": true,
           "kickoff": "2026-11-29T21:25:00+00:00",
@@ -3530,7 +3545,7 @@
           "nfl_opponent": "NO",
           "nfl_is_home": true,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false
         },
         {
@@ -3544,7 +3559,7 @@
           "nfl_opponent": "MIA",
           "nfl_is_home": false,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false
         },
         {
@@ -3554,7 +3569,7 @@
           "score": 0.0,
           "found": false,
           "starter": false,
-          "projected_points": 0.0,
+          "projected_points": 5.5,
           "nfl_opponent": "LAC",
           "nfl_is_home": false,
           "kickoff": "2026-11-29T21:05:00+00:00",
@@ -3587,7 +3602,7 @@
           "nfl_opponent": "BAL",
           "nfl_is_home": true,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false
         },
         {
@@ -3615,7 +3630,7 @@
           "nfl_opponent": "NO",
           "nfl_is_home": true,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false
         },
         {
@@ -3629,7 +3644,7 @@
           "nfl_opponent": "HOU",
           "nfl_is_home": false,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false
         },
         {
@@ -3643,7 +3658,7 @@
           "nfl_opponent": "NO",
           "nfl_is_home": true,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false
         },
         {
@@ -3657,7 +3672,7 @@
           "nfl_opponent": "NYG",
           "nfl_is_home": true,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false
         },
         {
@@ -3775,7 +3790,7 @@
           "nfl_opponent": "HOU",
           "nfl_is_home": false,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false
         },
         {
@@ -3801,7 +3816,7 @@
           "nfl_opponent": "IND",
           "nfl_is_home": false,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false
         }
       ],
@@ -3826,7 +3841,7 @@
           "score": 0.0,
           "found": false,
           "starter": false,
-          "projected_points": 0.0,
+          "projected_points": 18.6,
           "nfl_opponent": "LAC",
           "nfl_is_home": false,
           "kickoff": "2026-11-29T21:05:00+00:00",
@@ -3893,7 +3908,7 @@
           "nfl_opponent": "TEN",
           "nfl_is_home": true,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false
         },
         {
@@ -3921,7 +3936,7 @@
           "score": 0.0,
           "found": false,
           "starter": false,
-          "projected_points": 0.0,
+          "projected_points": 5.4,
           "nfl_opponent": "LAC",
           "nfl_is_home": false,
           "kickoff": "2026-11-29T21:05:00+00:00",
@@ -4102,7 +4117,7 @@
           "nfl_opponent": "HOU",
           "nfl_is_home": false,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false
         },
         {
@@ -4145,15 +4160,18 @@
           "name": "Liam Coen",
           "nfl_team": "JAC",
           "position": "HC",
-          "score": 0.0,
-          "found": false,
+          "score": 3,
+          "found": true,
           "starter": true,
           "projected_points": 3.0,
           "nfl_opponent": "TEN",
           "nfl_is_home": true,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
-          "on_bye": false
+          "game_final": true,
+          "on_bye": false,
+          "breakdown": {
+            "win_margin_10-19": 3
+          }
         },
         {
           "name": "Philadelphia Eagles",
@@ -4232,7 +4250,7 @@
           "nfl_opponent": "TEN",
           "nfl_is_home": true,
           "kickoff": "2026-11-29T18:00:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false
         },
         {
@@ -4249,11 +4267,11 @@
           "on_bye": false
         }
       ],
-      "total_score": 71.0,
+      "total_score": 74.0,
       "projection_ready": true,
       "projected_total": 96.0,
-      "win_probability": 0.9077,
-      "starters_remaining": 3,
+      "win_probability": 0.905,
+      "starters_remaining": 2,
       "pregame_total": 75.3,
       "score_rank": 1
     }
@@ -4315,7 +4333,7 @@
             "nfl_opponent": "CIN",
             "nfl_is_home": false,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false
           },
           {
@@ -4371,7 +4389,7 @@
             "score": 0.0,
             "found": false,
             "starter": false,
-            "projected_points": 0.0,
+            "projected_points": 7.3,
             "nfl_opponent": "WAS",
             "nfl_is_home": true,
             "kickoff": "2026-11-29T21:25:00+00:00",
@@ -4390,7 +4408,7 @@
             "nfl_opponent": "NO",
             "nfl_is_home": true,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false
           },
           {
@@ -4404,7 +4422,7 @@
             "nfl_opponent": "MIA",
             "nfl_is_home": false,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false
           },
           {
@@ -4414,7 +4432,7 @@
             "score": 0.0,
             "found": false,
             "starter": false,
-            "projected_points": 0.0,
+            "projected_points": 5.5,
             "nfl_opponent": "LAC",
             "nfl_is_home": false,
             "kickoff": "2026-11-29T21:05:00+00:00",
@@ -4447,7 +4465,7 @@
             "nfl_opponent": "BAL",
             "nfl_is_home": true,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false
           },
           {
@@ -4475,7 +4493,7 @@
             "nfl_opponent": "NO",
             "nfl_is_home": true,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false
           },
           {
@@ -4489,7 +4507,7 @@
             "nfl_opponent": "HOU",
             "nfl_is_home": false,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false
           },
           {
@@ -4503,7 +4521,7 @@
             "nfl_opponent": "NO",
             "nfl_is_home": true,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false
           },
           {
@@ -4517,7 +4535,7 @@
             "nfl_opponent": "NYG",
             "nfl_is_home": true,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false
           },
           {
@@ -4635,7 +4653,7 @@
             "nfl_opponent": "HOU",
             "nfl_is_home": false,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false
           },
           {
@@ -4661,7 +4679,7 @@
             "nfl_opponent": "IND",
             "nfl_is_home": false,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false
           }
         ],
@@ -4690,7 +4708,7 @@
             "nfl_opponent": "HOU",
             "nfl_is_home": false,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false,
             "unavailable_reason": "ir"
           },
@@ -4705,7 +4723,7 @@
             "nfl_opponent": "TEN",
             "nfl_is_home": true,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false
           },
           {
@@ -4739,7 +4757,7 @@
             "nfl_opponent": "MIN",
             "nfl_is_home": false,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false
           },
           {
@@ -4753,7 +4771,7 @@
             "nfl_opponent": "NYG",
             "nfl_is_home": true,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false
           },
           {
@@ -4767,7 +4785,7 @@
             "nfl_opponent": "MIA",
             "nfl_is_home": false,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false
           },
           {
@@ -4795,7 +4813,7 @@
             "nfl_opponent": "MIN",
             "nfl_is_home": false,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false
           },
           {
@@ -4858,7 +4876,7 @@
             "nfl_opponent": "TEN",
             "nfl_is_home": true,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false
           },
           {
@@ -4872,7 +4890,7 @@
             "nfl_opponent": "NYG",
             "nfl_is_home": true,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false
           },
           {
@@ -4886,7 +4904,7 @@
             "nfl_opponent": "IND",
             "nfl_is_home": false,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false
           },
           {
@@ -4914,7 +4932,7 @@
             "nfl_opponent": "BAL",
             "nfl_is_home": true,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false
           },
           {
@@ -4928,7 +4946,7 @@
             "nfl_opponent": "TEN",
             "nfl_is_home": true,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false
           },
           {
@@ -4942,7 +4960,7 @@
             "nfl_opponent": "BAL",
             "nfl_is_home": true,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false
           },
           {
@@ -5008,7 +5026,7 @@
             "nfl_opponent": "TEN",
             "nfl_is_home": true,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false
           },
           {
@@ -5069,7 +5087,7 @@
             "nfl_opponent": "TEN",
             "nfl_is_home": true,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false
           },
           {
@@ -5082,7 +5100,7 @@
             "nfl_opponent": "NYJ",
             "nfl_is_home": true,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false
           }
         ],
@@ -5151,7 +5169,7 @@
             "nfl_opponent": "IND",
             "nfl_is_home": false,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false
           },
           {
@@ -5179,7 +5197,7 @@
             "nfl_opponent": "HOU",
             "nfl_is_home": false,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false
           },
           {
@@ -5222,7 +5240,7 @@
             "nfl_opponent": "ATL",
             "nfl_is_home": true,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false
           },
           {
@@ -5264,7 +5282,7 @@
             "nfl_opponent": "CIN",
             "nfl_is_home": false,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false
           },
           {
@@ -5309,7 +5327,7 @@
             "nfl_opponent": "MIA",
             "nfl_is_home": false,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false
           },
           {
@@ -5407,15 +5425,18 @@
             "name": "Zac Taylor",
             "nfl_team": "CIN",
             "position": "HC",
-            "score": 0.0,
-            "found": false,
+            "score": 3,
+            "found": true,
             "starter": true,
             "projected_points": 2.5,
             "nfl_opponent": "NO",
             "nfl_is_home": true,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
-            "on_bye": false
+            "game_final": true,
+            "on_bye": false,
+            "breakdown": {
+              "win_margin_10-19": 3
+            }
           },
           {
             "name": "Green Bay Packers",
@@ -5447,7 +5468,7 @@
             "nfl_opponent": "MIN",
             "nfl_is_home": false,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false
           }
         ],
@@ -5462,7 +5483,7 @@
             "nfl_opponent": "ATL",
             "nfl_is_home": true,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false
           },
           {
@@ -5504,15 +5525,15 @@
             "nfl_opponent": "NO",
             "nfl_is_home": true,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false
           }
         ],
-        "total_score": 31.0,
+        "total_score": 34.0,
         "projection_ready": true,
-        "projected_total": 79.3,
-        "win_probability": 0.0923,
-        "starters_remaining": 6,
+        "projected_total": 79.8,
+        "win_probability": 0.095,
+        "starters_remaining": 5,
         "pregame_total": 80.7,
         "score_rank": 6
       },
@@ -5528,7 +5549,7 @@
             "score": 0.0,
             "found": false,
             "starter": false,
-            "projected_points": 0.0,
+            "projected_points": 18.6,
             "nfl_opponent": "LAC",
             "nfl_is_home": false,
             "kickoff": "2026-11-29T21:05:00+00:00",
@@ -5595,7 +5616,7 @@
             "nfl_opponent": "TEN",
             "nfl_is_home": true,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false
           },
           {
@@ -5623,7 +5644,7 @@
             "score": 0.0,
             "found": false,
             "starter": false,
-            "projected_points": 0.0,
+            "projected_points": 5.4,
             "nfl_opponent": "LAC",
             "nfl_is_home": false,
             "kickoff": "2026-11-29T21:05:00+00:00",
@@ -5804,7 +5825,7 @@
             "nfl_opponent": "HOU",
             "nfl_is_home": false,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false
           },
           {
@@ -5847,15 +5868,18 @@
             "name": "Liam Coen",
             "nfl_team": "JAC",
             "position": "HC",
-            "score": 0.0,
-            "found": false,
+            "score": 3,
+            "found": true,
             "starter": true,
             "projected_points": 3.0,
             "nfl_opponent": "TEN",
             "nfl_is_home": true,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
-            "on_bye": false
+            "game_final": true,
+            "on_bye": false,
+            "breakdown": {
+              "win_margin_10-19": 3
+            }
           },
           {
             "name": "Philadelphia Eagles",
@@ -5934,7 +5958,7 @@
             "nfl_opponent": "TEN",
             "nfl_is_home": true,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false
           },
           {
@@ -5951,11 +5975,11 @@
             "on_bye": false
           }
         ],
-        "total_score": 71.0,
+        "total_score": 74.0,
         "projection_ready": true,
         "projected_total": 96.0,
-        "win_probability": 0.9077,
-        "starters_remaining": 3,
+        "win_probability": 0.905,
+        "starters_remaining": 2,
         "pregame_total": 75.3,
         "score_rank": 1
       }
@@ -6010,7 +6034,7 @@
             "nfl_opponent": "MIN",
             "nfl_is_home": false,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false
           },
           {
@@ -6056,7 +6080,7 @@
             "nfl_opponent": "CIN",
             "nfl_is_home": false,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false
           },
           {
@@ -6107,7 +6131,7 @@
             "nfl_opponent": "HOU",
             "nfl_is_home": false,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false
           },
           {
@@ -6169,7 +6193,7 @@
             "nfl_opponent": "MIN",
             "nfl_is_home": false,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false
           },
           {
@@ -6228,7 +6252,7 @@
             "nfl_opponent": "NYJ",
             "nfl_is_home": true,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false,
             "unavailable_reason": "practice_squad"
           },
@@ -6265,7 +6289,7 @@
             "nfl_opponent": "CIN",
             "nfl_is_home": false,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false
           },
           {
@@ -6328,7 +6352,7 @@
             "nfl_opponent": "HOU",
             "nfl_is_home": false,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false
           }
         ],
@@ -6413,7 +6437,7 @@
             "nfl_opponent": "NO",
             "nfl_is_home": true,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false
           },
           {
@@ -6427,7 +6451,7 @@
             "nfl_opponent": "NYG",
             "nfl_is_home": true,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false,
             "unavailable_reason": "not_on_roster"
           },
@@ -6490,7 +6514,7 @@
             "nfl_opponent": "MIA",
             "nfl_is_home": false,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false
           },
           {
@@ -6519,7 +6543,7 @@
             "nfl_opponent": "NO",
             "nfl_is_home": true,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false,
             "unavailable_reason": "out"
           },
@@ -6534,7 +6558,7 @@
             "nfl_opponent": "BAL",
             "nfl_is_home": true,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false
           },
           {
@@ -6548,7 +6572,7 @@
             "nfl_opponent": "IND",
             "nfl_is_home": false,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false
           },
           {
@@ -6572,7 +6596,7 @@
             "score": 0.0,
             "found": false,
             "starter": false,
-            "projected_points": 0.0,
+            "projected_points": 7.3,
             "nfl_opponent": "SEA",
             "nfl_is_home": true,
             "kickoff": "2026-11-29T21:25:00+00:00",
@@ -6622,7 +6646,7 @@
             "nfl_opponent": "TEN",
             "nfl_is_home": true,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false
           },
           {
@@ -6636,7 +6660,7 @@
             "nfl_opponent": "ATL",
             "nfl_is_home": true,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false
           },
           {
@@ -6764,7 +6788,7 @@
             "nfl_opponent": "HOU",
             "nfl_is_home": false,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false
           },
           {
@@ -6777,7 +6801,7 @@
             "nfl_opponent": "NYJ",
             "nfl_is_home": true,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false
           },
           {
@@ -6790,7 +6814,7 @@
             "nfl_opponent": "BAL",
             "nfl_is_home": true,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false
           },
           {
@@ -6834,7 +6858,7 @@
             "nfl_opponent": "IND",
             "nfl_is_home": false,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false,
             "unavailable_reason": "ir"
           },
@@ -6849,7 +6873,7 @@
             "nfl_opponent": "JAX",
             "nfl_is_home": false,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false
           },
           {
@@ -6985,7 +7009,7 @@
             "nfl_opponent": "JAX",
             "nfl_is_home": false,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false
           },
           {
@@ -7009,7 +7033,7 @@
             "score": 0.0,
             "found": false,
             "starter": false,
-            "projected_points": 0.0,
+            "projected_points": 9.3,
             "nfl_opponent": "WAS",
             "nfl_is_home": true,
             "kickoff": "2026-11-29T21:25:00+00:00",
@@ -7057,7 +7081,7 @@
             "nfl_opponent": "MIA",
             "nfl_is_home": false,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false
           },
           {
@@ -7109,7 +7133,7 @@
             "nfl_opponent": "ATL",
             "nfl_is_home": true,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false
           },
           {
@@ -7130,15 +7154,18 @@
             "name": "Kevin O\u2019Connell",
             "nfl_team": "MIN",
             "position": "HC",
-            "score": 0.0,
-            "found": false,
+            "score": 3,
+            "found": true,
             "starter": false,
             "projected_points": 2.1,
             "nfl_opponent": "ATL",
             "nfl_is_home": true,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
-            "on_bye": false
+            "game_final": true,
+            "on_bye": false,
+            "breakdown": {
+              "win_margin_10-19": 3
+            }
           },
           {
             "name": "Brian Schottenheimer",
@@ -7198,7 +7225,7 @@
             "position": "QB",
             "score": 0.0,
             "found": false,
-            "projected_points": 0.0,
+            "projected_points": 19.7,
             "nfl_opponent": "WAS",
             "nfl_is_home": true,
             "kickoff": "2026-11-29T21:25:00+00:00",
@@ -7216,7 +7243,7 @@
             "nfl_opponent": "BAL",
             "nfl_is_home": true,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false,
             "unavailable_reason": "ir"
           },
@@ -7230,7 +7257,7 @@
             "nfl_opponent": "JAX",
             "nfl_is_home": false,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false
           }
         ],
@@ -7258,7 +7285,7 @@
             "nfl_opponent": "ATL",
             "nfl_is_home": true,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false,
             "unavailable_reason": "backup"
           },
@@ -7301,7 +7328,7 @@
             "nfl_opponent": "IND",
             "nfl_is_home": false,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false
           },
           {
@@ -7315,7 +7342,7 @@
             "nfl_opponent": "JAX",
             "nfl_is_home": false,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false
           },
           {
@@ -7343,7 +7370,7 @@
             "nfl_opponent": "NYG",
             "nfl_is_home": true,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false,
             "unavailable_reason": "out"
           },
@@ -7449,7 +7476,7 @@
             "nfl_opponent": "CIN",
             "nfl_is_home": false,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false,
             "unavailable_reason": "out"
           },
@@ -7464,7 +7491,7 @@
             "nfl_opponent": "ATL",
             "nfl_is_home": true,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false
           },
           {
@@ -7559,15 +7586,18 @@
             "name": "Jesse Minter",
             "nfl_team": "BAL",
             "position": "HC",
-            "score": 0.0,
-            "found": false,
+            "score": -1,
+            "found": true,
             "starter": false,
             "projected_points": -1.1,
             "nfl_opponent": "HOU",
             "nfl_is_home": false,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
-            "on_bye": false
+            "game_final": true,
+            "on_bye": false,
+            "breakdown": {
+              "loss_margin_<10": -1
+            }
           },
           {
             "name": "Dallas Cowboys",
@@ -7599,7 +7629,7 @@
             "nfl_opponent": "ATL",
             "nfl_is_home": true,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false
           }
         ],
@@ -7614,7 +7644,7 @@
             "nfl_opponent": "ATL",
             "nfl_is_home": true,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false
           },
           {
@@ -7717,7 +7747,7 @@
             "nfl_opponent": "BAL",
             "nfl_is_home": true,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false
           },
           {
@@ -7764,7 +7794,7 @@
             "nfl_opponent": "NYJ",
             "nfl_is_home": true,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false
           },
           {
@@ -7778,7 +7808,7 @@
             "nfl_opponent": "NYJ",
             "nfl_is_home": true,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false,
             "unavailable_reason": "ir"
           },
@@ -7811,7 +7841,7 @@
             "nfl_opponent": "CIN",
             "nfl_is_home": false,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false
           },
           {
@@ -7945,15 +7975,18 @@
             "name": "DeMeco Ryans",
             "nfl_team": "HOU",
             "position": "HC",
-            "score": 0.0,
-            "found": false,
+            "score": 2,
+            "found": true,
             "starter": true,
             "projected_points": 2.1,
             "nfl_opponent": "BAL",
             "nfl_is_home": true,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
-            "on_bye": false
+            "game_final": true,
+            "on_bye": false,
+            "breakdown": {
+              "win_margin_<10": 2
+            }
           },
           {
             "name": "Mike McCarthy",
@@ -8070,7 +8103,7 @@
             "nfl_opponent": "BAL",
             "nfl_is_home": true,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false
           },
           {
@@ -8083,7 +8116,7 @@
             "nfl_opponent": "BAL",
             "nfl_is_home": true,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false,
             "unavailable_reason": "ir"
           },
@@ -8101,11 +8134,11 @@
             "on_bye": false
           }
         ],
-        "total_score": 57.0,
+        "total_score": 59.0,
         "projection_ready": true,
-        "projected_total": 70.2,
-        "win_probability": 0.8911,
-        "starters_remaining": 2,
+        "projected_total": 70.1,
+        "win_probability": 0.2744,
+        "starters_remaining": 1,
         "pregame_total": 81.6,
         "score_rank": 3
       },
@@ -8121,7 +8154,7 @@
             "score": 0.0,
             "found": false,
             "starter": true,
-            "projected_points": 0.0,
+            "projected_points": 21.8,
             "nfl_opponent": "SEA",
             "nfl_is_home": true,
             "kickoff": "2026-11-29T21:25:00+00:00",
@@ -8140,7 +8173,7 @@
             "nfl_opponent": "NYJ",
             "nfl_is_home": true,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false,
             "unavailable_reason": "ir"
           },
@@ -8151,7 +8184,7 @@
             "score": 0.0,
             "found": false,
             "starter": false,
-            "projected_points": 0.0,
+            "projected_points": 14.5,
             "nfl_opponent": "NE",
             "nfl_is_home": true,
             "kickoff": "2026-11-29T21:05:00+00:00",
@@ -8198,7 +8231,7 @@
             "nfl_opponent": "NO",
             "nfl_is_home": true,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false
           },
           {
@@ -8212,7 +8245,7 @@
             "nfl_opponent": "ATL",
             "nfl_is_home": true,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false
           },
           {
@@ -8244,7 +8277,7 @@
             "nfl_opponent": "TEN",
             "nfl_is_home": true,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false
           },
           {
@@ -8275,7 +8308,7 @@
             "nfl_opponent": "MIA",
             "nfl_is_home": false,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false,
             "unavailable_reason": "out"
           },
@@ -8346,7 +8379,7 @@
             "nfl_opponent": "HOU",
             "nfl_is_home": false,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false,
             "unavailable_reason": "ir"
           },
@@ -8389,15 +8422,18 @@
             "name": "John Harbaugh",
             "nfl_team": "NYG",
             "position": "HC",
-            "score": 0.0,
-            "found": false,
+            "score": 2,
+            "found": true,
             "starter": true,
             "projected_points": 2.0,
             "nfl_opponent": "IND",
             "nfl_is_home": false,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
-            "on_bye": false
+            "game_final": true,
+            "on_bye": false,
+            "breakdown": {
+              "win_margin_<10": 2
+            }
           },
           {
             "name": "Jacksonville Jaguars",
@@ -8410,7 +8446,7 @@
             "nfl_opponent": "TEN",
             "nfl_is_home": true,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false
           },
           {
@@ -8458,7 +8494,7 @@
             "nfl_opponent": "BAL",
             "nfl_is_home": true,
             "kickoff": "2026-11-29T18:00:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false
           }
         ],
@@ -8517,10 +8553,10 @@
             "on_bye": false
           }
         ],
-        "total_score": 10.0,
+        "total_score": 12.0,
         "projection_ready": true,
-        "projected_total": 56.4,
-        "win_probability": 0.1089,
+        "projected_total": 78.2,
+        "win_probability": 0.7256,
         "starters_remaining": 7,
         "pregame_total": 80.6,
         "score_rank": 8
