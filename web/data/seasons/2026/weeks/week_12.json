@@ -1,6 +1,6 @@
 {
   "week": 12,
-  "scored_at": "2026-11-30T06:56:17.024703+00:00",
+  "scored_at": "2026-11-30T08:02:02.900230+00:00",
   "teams": [
     {
       "name": "2 Billion Dollar Pitts",
@@ -300,10 +300,10 @@
           "kickoff": "2026-11-29T18:00:00+00:00",
           "game_final": true,
           "on_bye": false,
-          "unavailable_reason": "practice_squad",
           "breakdown": {
             "fg_30_39": 4
-          }
+          },
+          "unavailable_reason": "practice_squad"
         },
         {
           "name": "Chicago Bears",
@@ -3508,7 +3508,8 @@
           "nfl_is_home": true,
           "kickoff": "2026-11-29T18:00:00+00:00",
           "game_final": true,
-          "on_bye": false
+          "on_bye": false,
+          "unavailable_reason": "game_day_inactive"
         },
         {
           "name": "Matthew Golden",
@@ -4377,7 +4378,8 @@
           "nfl_is_home": true,
           "kickoff": "2026-11-29T18:00:00+00:00",
           "game_final": true,
-          "on_bye": false
+          "on_bye": false,
+          "unavailable_reason": "game_day_inactive"
         },
         {
           "name": "Jonah Coleman",
@@ -6310,7 +6312,8 @@
             "nfl_is_home": true,
             "kickoff": "2026-11-29T18:00:00+00:00",
             "game_final": true,
-            "on_bye": false
+            "on_bye": false,
+            "unavailable_reason": "game_day_inactive"
           },
           {
             "name": "Jonah Coleman",
@@ -6989,10 +6992,10 @@
             "kickoff": "2026-11-29T18:00:00+00:00",
             "game_final": true,
             "on_bye": false,
-            "unavailable_reason": "practice_squad",
             "breakdown": {
               "fg_30_39": 4
-            }
+            },
+            "unavailable_reason": "practice_squad"
           },
           {
             "name": "Chicago Bears",
@@ -9214,7 +9217,8 @@
             "nfl_is_home": true,
             "kickoff": "2026-11-29T18:00:00+00:00",
             "game_final": true,
-            "on_bye": false
+            "on_bye": false,
+            "unavailable_reason": "game_day_inactive"
           },
           {
             "name": "Matthew Golden",
