@@ -1,6 +1,6 @@
 {
   "week": 12,
-  "scored_at": "2026-11-30T03:34:52.006779+00:00",
+  "scored_at": "2026-11-30T06:56:17.024703+00:00",
   "teams": [
     {
       "name": "2 Billion Dollar Pitts",
@@ -674,7 +674,7 @@
           "nfl_opponent": "LV",
           "nfl_is_home": true,
           "kickoff": "2026-11-30T01:20:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false
         },
         {
@@ -1611,15 +1611,18 @@
           "name": "KC Concepcion",
           "nfl_team": "CLE",
           "position": "WR",
-          "score": 0.0,
-          "found": false,
+          "score": 6.0,
+          "found": true,
           "starter": false,
           "projected_points": 5.7,
           "nfl_opponent": "LV",
           "nfl_is_home": true,
           "kickoff": "2026-11-30T01:20:00+00:00",
-          "game_final": false,
-          "on_bye": false
+          "game_final": true,
+          "on_bye": false,
+          "breakdown": {
+            "receiving_yards": 6
+          }
         },
         {
           "name": "De'Zhaun Stribling",
@@ -1640,15 +1643,18 @@
           "name": "Harold Fannin Jr.",
           "nfl_team": "CLE",
           "position": "TE",
-          "score": 0.0,
-          "found": false,
+          "score": 5.0,
+          "found": true,
           "starter": false,
           "projected_points": 5.9,
           "nfl_opponent": "LV",
           "nfl_is_home": true,
           "kickoff": "2026-11-30T01:20:00+00:00",
-          "game_final": false,
-          "on_bye": false
+          "game_final": true,
+          "on_bye": false,
+          "breakdown": {
+            "receiving_yards": 5
+          }
         },
         {
           "name": "Colston Loveland",
@@ -1783,15 +1789,18 @@
           "name": "Todd Monken",
           "nfl_team": "CLE",
           "position": "HC",
-          "score": 0.0,
-          "found": false,
+          "score": -1,
+          "found": true,
           "starter": false,
           "projected_points": 2.1,
           "nfl_opponent": "LV",
           "nfl_is_home": true,
           "kickoff": "2026-11-30T01:20:00+00:00",
-          "game_final": false,
-          "on_bye": false
+          "game_final": true,
+          "on_bye": false,
+          "breakdown": {
+            "loss_margin_<10": -1
+          }
         },
         {
           "name": "Detroit Lions",
@@ -1887,14 +1896,19 @@
           "name": "Andre Szmyt",
           "nfl_team": "CLE",
           "position": "K",
-          "score": 0.0,
-          "found": false,
+          "score": 6.0,
+          "found": true,
           "projected_points": 6.4,
           "nfl_opponent": "LV",
           "nfl_is_home": true,
           "kickoff": "2026-11-30T01:20:00+00:00",
-          "game_final": false,
-          "on_bye": false
+          "game_final": true,
+          "on_bye": false,
+          "breakdown": {
+            "pat_made": 1,
+            "fg_30_39": 2,
+            "fg_40_49": 3
+          }
         }
       ],
       "total_score": 94.0,
@@ -1944,15 +1958,20 @@
           "name": "Fernando Mendoza",
           "nfl_team": "LV",
           "position": "QB",
-          "score": 0.0,
-          "found": false,
+          "score": 13.0,
+          "found": true,
           "starter": false,
           "projected_points": 16.4,
           "nfl_opponent": "CLE",
           "nfl_is_home": false,
           "kickoff": "2026-11-30T01:20:00+00:00",
-          "game_final": false,
-          "on_bye": false
+          "game_final": true,
+          "on_bye": false,
+          "breakdown": {
+            "passing_yards": 6,
+            "rushing_yards": 1,
+            "touchdowns": 6
+          }
         },
         {
           "name": "Cam Skattebo",
@@ -2571,15 +2590,18 @@
           "name": "Tre Tucker",
           "nfl_team": "LV",
           "position": "WR",
-          "score": 0.0,
-          "found": false,
+          "score": 2.0,
+          "found": true,
           "starter": false,
           "projected_points": 5.6,
           "nfl_opponent": "CLE",
           "nfl_is_home": false,
           "kickoff": "2026-11-30T01:20:00+00:00",
-          "game_final": false,
-          "on_bye": false
+          "game_final": true,
+          "on_bye": false,
+          "breakdown": {
+            "receiving_yards": 2
+          }
         },
         {
           "name": "Dalton Kincaid",
@@ -2619,15 +2641,19 @@
           "name": "Michael Mayer",
           "nfl_team": "LV",
           "position": "TE",
-          "score": 0.0,
-          "found": false,
+          "score": 13.0,
+          "found": true,
           "starter": false,
           "projected_points": 4.1,
           "nfl_opponent": "CLE",
           "nfl_is_home": false,
           "kickoff": "2026-11-30T01:20:00+00:00",
-          "game_final": false,
-          "on_bye": false
+          "game_final": true,
+          "on_bye": false,
+          "breakdown": {
+            "receiving_yards": 7,
+            "touchdowns": 6
+          }
         },
         {
           "name": "Wil Lutz",
@@ -2651,15 +2677,21 @@
           "name": "Matt Gay",
           "nfl_team": "LV",
           "position": "K",
-          "score": 0.0,
-          "found": false,
+          "score": 10.0,
+          "found": true,
           "starter": false,
           "projected_points": 6.5,
           "nfl_opponent": "CLE",
           "nfl_is_home": false,
           "kickoff": "2026-11-30T01:20:00+00:00",
-          "game_final": false,
-          "on_bye": false
+          "game_final": true,
+          "on_bye": false,
+          "breakdown": {
+            "pat_made": 1,
+            "fg_30_39": 2,
+            "fg_40_49": 3,
+            "fg_50_59": 4
+          }
         },
         {
           "name": "Los Angeles Chargers",
@@ -2918,15 +2950,19 @@
           "name": "Ashton Jeanty",
           "nfl_team": "LV",
           "position": "RB",
-          "score": 0.0,
-          "found": false,
+          "score": 10.0,
+          "found": true,
           "starter": true,
           "projected_points": 10.2,
           "nfl_opponent": "CLE",
           "nfl_is_home": false,
           "kickoff": "2026-11-30T01:20:00+00:00",
-          "game_final": false,
-          "on_bye": false
+          "game_final": true,
+          "on_bye": false,
+          "breakdown": {
+            "rushing_yards": 4,
+            "receiving_yards": 6
+          }
         },
         {
           "name": "D'Andre Swift",
@@ -3263,12 +3299,12 @@
           "nfl_team": "CLE",
           "position": "QB",
           "score": 0.0,
-          "found": false,
+          "found": true,
           "projected_points": 17.6,
           "nfl_opponent": "LV",
           "nfl_is_home": true,
           "kickoff": "2026-11-30T01:20:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false,
           "unavailable_reason": "backup"
         },
@@ -3317,11 +3353,11 @@
           "on_bye": false
         }
       ],
-      "total_score": 59.0,
+      "total_score": 69.0,
       "projection_ready": true,
-      "projected_total": 70.1,
+      "projected_total": 69.0,
       "win_probability": 0.99,
-      "starters_remaining": 1,
+      "starters_remaining": 0,
       "pregame_total": 81.6,
       "score_rank": 6
     },
@@ -3393,15 +3429,19 @@
           "name": "Quinshon Judkins",
           "nfl_team": "CLE",
           "position": "RB",
-          "score": 0.0,
-          "found": false,
+          "score": 6.0,
+          "found": true,
           "starter": true,
           "projected_points": 9.1,
           "nfl_opponent": "LV",
           "nfl_is_home": true,
           "kickoff": "2026-11-30T01:20:00+00:00",
-          "game_final": false,
-          "on_bye": false
+          "game_final": true,
+          "on_bye": false,
+          "breakdown": {
+            "rushing_yards": 4,
+            "receiving_yards": 2
+          }
         },
         {
           "name": "Chase Brown",
@@ -3530,7 +3570,7 @@
           "nfl_opponent": "CLE",
           "nfl_is_home": false,
           "kickoff": "2026-11-30T01:20:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false
         },
         {
@@ -3676,15 +3716,20 @@
           "name": "Las Vegas Raiders",
           "nfl_team": "LV",
           "position": "OL",
-          "score": 0.0,
-          "found": false,
+          "score": -4.0,
+          "found": true,
           "starter": false,
           "projected_points": 1.6,
           "nfl_opponent": "CLE",
           "nfl_is_home": false,
           "kickoff": "2026-11-30T01:20:00+00:00",
-          "game_final": false,
-          "on_bye": false
+          "game_final": true,
+          "on_bye": false,
+          "breakdown": {
+            "passing_yards": 1,
+            "rushing_yards": 1,
+            "sacks_allowed": -6
+          }
         },
         {
           "name": "Houston Texans",
@@ -3764,11 +3809,11 @@
           "on_bye": false
         }
       ],
-      "total_score": 14.0,
+      "total_score": 20.0,
       "projection_ready": true,
-      "projected_total": 43.4,
+      "projected_total": 31.5,
       "win_probability": 0.01,
-      "starters_remaining": 3,
+      "starters_remaining": 1,
       "pregame_total": 80.6,
       "score_rank": 10
     },
@@ -5885,15 +5930,18 @@
             "name": "Tre Tucker",
             "nfl_team": "LV",
             "position": "WR",
-            "score": 0.0,
-            "found": false,
+            "score": 2.0,
+            "found": true,
             "starter": false,
             "projected_points": 5.6,
             "nfl_opponent": "CLE",
             "nfl_is_home": false,
             "kickoff": "2026-11-30T01:20:00+00:00",
-            "game_final": false,
-            "on_bye": false
+            "game_final": true,
+            "on_bye": false,
+            "breakdown": {
+              "receiving_yards": 2
+            }
           },
           {
             "name": "Dalton Kincaid",
@@ -5933,15 +5981,19 @@
             "name": "Michael Mayer",
             "nfl_team": "LV",
             "position": "TE",
-            "score": 0.0,
-            "found": false,
+            "score": 13.0,
+            "found": true,
             "starter": false,
             "projected_points": 4.1,
             "nfl_opponent": "CLE",
             "nfl_is_home": false,
             "kickoff": "2026-11-30T01:20:00+00:00",
-            "game_final": false,
-            "on_bye": false
+            "game_final": true,
+            "on_bye": false,
+            "breakdown": {
+              "receiving_yards": 7,
+              "touchdowns": 6
+            }
           },
           {
             "name": "Wil Lutz",
@@ -5965,15 +6017,21 @@
             "name": "Matt Gay",
             "nfl_team": "LV",
             "position": "K",
-            "score": 0.0,
-            "found": false,
+            "score": 10.0,
+            "found": true,
             "starter": false,
             "projected_points": 6.5,
             "nfl_opponent": "CLE",
             "nfl_is_home": false,
             "kickoff": "2026-11-30T01:20:00+00:00",
-            "game_final": false,
-            "on_bye": false
+            "game_final": true,
+            "on_bye": false,
+            "breakdown": {
+              "pat_made": 1,
+              "fg_30_39": 2,
+              "fg_40_49": 3,
+              "fg_50_59": 4
+            }
           },
           {
             "name": "Los Angeles Chargers",
@@ -7285,15 +7343,18 @@
             "name": "KC Concepcion",
             "nfl_team": "CLE",
             "position": "WR",
-            "score": 0.0,
-            "found": false,
+            "score": 6.0,
+            "found": true,
             "starter": false,
             "projected_points": 5.7,
             "nfl_opponent": "LV",
             "nfl_is_home": true,
             "kickoff": "2026-11-30T01:20:00+00:00",
-            "game_final": false,
-            "on_bye": false
+            "game_final": true,
+            "on_bye": false,
+            "breakdown": {
+              "receiving_yards": 6
+            }
           },
           {
             "name": "De'Zhaun Stribling",
@@ -7314,15 +7375,18 @@
             "name": "Harold Fannin Jr.",
             "nfl_team": "CLE",
             "position": "TE",
-            "score": 0.0,
-            "found": false,
+            "score": 5.0,
+            "found": true,
             "starter": false,
             "projected_points": 5.9,
             "nfl_opponent": "LV",
             "nfl_is_home": true,
             "kickoff": "2026-11-30T01:20:00+00:00",
-            "game_final": false,
-            "on_bye": false
+            "game_final": true,
+            "on_bye": false,
+            "breakdown": {
+              "receiving_yards": 5
+            }
           },
           {
             "name": "Colston Loveland",
@@ -7457,15 +7521,18 @@
             "name": "Todd Monken",
             "nfl_team": "CLE",
             "position": "HC",
-            "score": 0.0,
-            "found": false,
+            "score": -1,
+            "found": true,
             "starter": false,
             "projected_points": 2.1,
             "nfl_opponent": "LV",
             "nfl_is_home": true,
             "kickoff": "2026-11-30T01:20:00+00:00",
-            "game_final": false,
-            "on_bye": false
+            "game_final": true,
+            "on_bye": false,
+            "breakdown": {
+              "loss_margin_<10": -1
+            }
           },
           {
             "name": "Detroit Lions",
@@ -7561,14 +7628,19 @@
             "name": "Andre Szmyt",
             "nfl_team": "CLE",
             "position": "K",
-            "score": 0.0,
-            "found": false,
+            "score": 6.0,
+            "found": true,
             "projected_points": 6.4,
             "nfl_opponent": "LV",
             "nfl_is_home": true,
             "kickoff": "2026-11-30T01:20:00+00:00",
-            "game_final": false,
-            "on_bye": false
+            "game_final": true,
+            "on_bye": false,
+            "breakdown": {
+              "pat_made": 1,
+              "fg_30_39": 2,
+              "fg_40_49": 3
+            }
           }
         ],
         "total_score": 94.0,
@@ -7775,7 +7847,7 @@
             "nfl_opponent": "LV",
             "nfl_is_home": true,
             "kickoff": "2026-11-30T01:20:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false
           },
           {
@@ -8084,15 +8156,20 @@
             "name": "Fernando Mendoza",
             "nfl_team": "LV",
             "position": "QB",
-            "score": 0.0,
-            "found": false,
+            "score": 13.0,
+            "found": true,
             "starter": false,
             "projected_points": 16.4,
             "nfl_opponent": "CLE",
             "nfl_is_home": false,
             "kickoff": "2026-11-30T01:20:00+00:00",
-            "game_final": false,
-            "on_bye": false
+            "game_final": true,
+            "on_bye": false,
+            "breakdown": {
+              "passing_yards": 6,
+              "rushing_yards": 1,
+              "touchdowns": 6
+            }
           },
           {
             "name": "Cam Skattebo",
@@ -8579,15 +8656,19 @@
             "name": "Ashton Jeanty",
             "nfl_team": "LV",
             "position": "RB",
-            "score": 0.0,
-            "found": false,
+            "score": 10.0,
+            "found": true,
             "starter": true,
             "projected_points": 10.2,
             "nfl_opponent": "CLE",
             "nfl_is_home": false,
             "kickoff": "2026-11-30T01:20:00+00:00",
-            "game_final": false,
-            "on_bye": false
+            "game_final": true,
+            "on_bye": false,
+            "breakdown": {
+              "rushing_yards": 4,
+              "receiving_yards": 6
+            }
           },
           {
             "name": "D'Andre Swift",
@@ -8924,12 +9005,12 @@
             "nfl_team": "CLE",
             "position": "QB",
             "score": 0.0,
-            "found": false,
+            "found": true,
             "projected_points": 17.6,
             "nfl_opponent": "LV",
             "nfl_is_home": true,
             "kickoff": "2026-11-30T01:20:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false,
             "unavailable_reason": "backup"
           },
@@ -8978,11 +9059,11 @@
             "on_bye": false
           }
         ],
-        "total_score": 59.0,
+        "total_score": 69.0,
         "projection_ready": true,
-        "projected_total": 70.1,
+        "projected_total": 69.0,
         "win_probability": 0.99,
-        "starters_remaining": 1,
+        "starters_remaining": 0,
         "pregame_total": 81.6,
         "score_rank": 6
       },
@@ -9054,15 +9135,19 @@
             "name": "Quinshon Judkins",
             "nfl_team": "CLE",
             "position": "RB",
-            "score": 0.0,
-            "found": false,
+            "score": 6.0,
+            "found": true,
             "starter": true,
             "projected_points": 9.1,
             "nfl_opponent": "LV",
             "nfl_is_home": true,
             "kickoff": "2026-11-30T01:20:00+00:00",
-            "game_final": false,
-            "on_bye": false
+            "game_final": true,
+            "on_bye": false,
+            "breakdown": {
+              "rushing_yards": 4,
+              "receiving_yards": 2
+            }
           },
           {
             "name": "Chase Brown",
@@ -9191,7 +9276,7 @@
             "nfl_opponent": "CLE",
             "nfl_is_home": false,
             "kickoff": "2026-11-30T01:20:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false
           },
           {
@@ -9337,15 +9422,20 @@
             "name": "Las Vegas Raiders",
             "nfl_team": "LV",
             "position": "OL",
-            "score": 0.0,
-            "found": false,
+            "score": -4.0,
+            "found": true,
             "starter": false,
             "projected_points": 1.6,
             "nfl_opponent": "CLE",
             "nfl_is_home": false,
             "kickoff": "2026-11-30T01:20:00+00:00",
-            "game_final": false,
-            "on_bye": false
+            "game_final": true,
+            "on_bye": false,
+            "breakdown": {
+              "passing_yards": 1,
+              "rushing_yards": 1,
+              "sacks_allowed": -6
+            }
           },
           {
             "name": "Houston Texans",
@@ -9425,11 +9515,11 @@
             "on_bye": false
           }
         ],
-        "total_score": 14.0,
+        "total_score": 20.0,
         "projection_ready": true,
-        "projected_total": 43.4,
+        "projected_total": 31.5,
         "win_probability": 0.01,
-        "starters_remaining": 3,
+        "starters_remaining": 1,
         "pregame_total": 80.6,
         "score_rank": 10
       }
