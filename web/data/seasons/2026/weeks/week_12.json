@@ -1,6 +1,6 @@
 {
   "week": 12,
-  "scored_at": "2026-11-30T10:27:29.376170+00:00",
+  "scored_at": "2026-11-30T17:18:42.579931+00:00",
   "teams": [
     {
       "name": "2 Billion Dollar Pitts",
@@ -675,7 +675,8 @@
           "nfl_is_home": true,
           "kickoff": "2026-11-30T01:20:00+00:00",
           "game_final": true,
-          "on_bye": false
+          "on_bye": false,
+          "unavailable_reason": "game_day_inactive"
         },
         {
           "name": "Michael Wilson",
@@ -3572,7 +3573,8 @@
           "nfl_is_home": false,
           "kickoff": "2026-11-30T01:20:00+00:00",
           "game_final": true,
-          "on_bye": false
+          "on_bye": false,
+          "unavailable_reason": "game_day_inactive"
         },
         {
           "name": "Chig Okonkwo",
@@ -4718,7 +4720,8 @@
           "nfl_is_home": false,
           "kickoff": "2026-11-29T21:25:00+00:00",
           "game_final": true,
-          "on_bye": false
+          "on_bye": false,
+          "unavailable_reason": "game_day_inactive"
         },
         {
           "name": "Jakobi Meyers",
@@ -6652,7 +6655,8 @@
             "nfl_is_home": false,
             "kickoff": "2026-11-29T21:25:00+00:00",
             "game_final": true,
-            "on_bye": false
+            "on_bye": false,
+            "unavailable_reason": "game_day_inactive"
           },
           {
             "name": "Jakobi Meyers",
@@ -7851,7 +7855,8 @@
             "nfl_is_home": true,
             "kickoff": "2026-11-30T01:20:00+00:00",
             "game_final": true,
-            "on_bye": false
+            "on_bye": false,
+            "unavailable_reason": "game_day_inactive"
           },
           {
             "name": "Michael Wilson",
@@ -9281,7 +9286,8 @@
             "nfl_is_home": false,
             "kickoff": "2026-11-30T01:20:00+00:00",
             "game_final": true,
-            "on_bye": false
+            "on_bye": false,
+            "unavailable_reason": "game_day_inactive"
           },
           {
             "name": "Chig Okonkwo",
