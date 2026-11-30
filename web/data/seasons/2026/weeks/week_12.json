@@ -1,6 +1,6 @@
 {
   "week": 12,
-  "scored_at": "2026-11-30T01:36:12.999319+00:00",
+  "scored_at": "2026-11-30T03:23:38.840726+00:00",
   "teams": [
     {
       "name": "2 Billion Dollar Pitts",
@@ -64,15 +64,20 @@
           "name": "Christian McCaffrey",
           "nfl_team": "SF",
           "position": "RB",
-          "score": 0.0,
-          "found": false,
+          "score": 13.0,
+          "found": true,
           "starter": true,
           "projected_points": 13.3,
           "nfl_opponent": "SEA",
           "nfl_is_home": true,
           "kickoff": "2026-11-29T21:25:00+00:00",
           "game_final": true,
-          "on_bye": false
+          "on_bye": false,
+          "breakdown": {
+            "rushing_yards": 5,
+            "receiving_yards": 2,
+            "touchdowns": 6
+          }
         },
         {
           "name": "James Cook III",
@@ -203,15 +208,18 @@
           "name": "Mike Evans",
           "nfl_team": "SF",
           "position": "WR",
-          "score": 0.0,
-          "found": false,
+          "score": 3.0,
+          "found": true,
           "starter": false,
           "projected_points": 7.8,
           "nfl_opponent": "SEA",
           "nfl_is_home": true,
           "kickoff": "2026-11-29T21:25:00+00:00",
           "game_final": true,
-          "on_bye": false
+          "on_bye": false,
+          "breakdown": {
+            "receiving_yards": 3
+          }
         },
         {
           "name": "Kyle Pitts",
@@ -265,15 +273,19 @@
           "name": "Jason Myers",
           "nfl_team": "SEA",
           "position": "K",
-          "score": 0.0,
-          "found": false,
+          "score": 5.0,
+          "found": true,
           "starter": true,
           "projected_points": 6.2,
           "nfl_opponent": "SF",
           "nfl_is_home": false,
           "kickoff": "2026-11-29T21:25:00+00:00",
           "game_final": true,
-          "on_bye": false
+          "on_bye": false,
+          "breakdown": {
+            "pat_made": 2,
+            "fg_40_49": 3
+          }
         },
         {
           "name": "Daniel Carlson",
@@ -460,14 +472,14 @@
           "on_bye": false
         }
       ],
-      "total_score": 34.0,
+      "total_score": 52.0,
       "avatar": "images/avatars/CGK/2026-w1.png",
       "projection_ready": true,
-      "projected_total": 54.8,
+      "projected_total": 52.0,
       "win_probability": 0.01,
-      "starters_remaining": 2,
+      "starters_remaining": 0,
       "pregame_total": 85.0,
-      "score_rank": 8
+      "score_rank": 7
     },
     {
       "name": "Drunk Darts Don't Count",
@@ -569,15 +581,19 @@
           "name": "Zach Charbonnet",
           "nfl_team": "SEA",
           "position": "RB",
-          "score": 0.0,
-          "found": false,
+          "score": 6.0,
+          "found": true,
           "starter": false,
           "projected_points": 6.9,
           "nfl_opponent": "SF",
           "nfl_is_home": false,
           "kickoff": "2026-11-29T21:25:00+00:00",
           "game_final": true,
-          "on_bye": false
+          "on_bye": false,
+          "breakdown": {
+            "rushing_yards": 5,
+            "receiving_yards": 1
+          }
         },
         {
           "name": "Emmett Johnson",
@@ -680,15 +696,19 @@
           "name": "Trey McBride",
           "nfl_team": "ARI",
           "position": "TE",
-          "score": 0.0,
-          "found": false,
+          "score": 12.0,
+          "found": true,
           "starter": true,
           "projected_points": 8.9,
           "nfl_opponent": "WAS",
           "nfl_is_home": true,
           "kickoff": "2026-11-29T21:25:00+00:00",
           "game_final": true,
-          "on_bye": false
+          "on_bye": false,
+          "breakdown": {
+            "receiving_yards": 6,
+            "touchdowns": 6
+          }
         },
         {
           "name": "Terrance Ferguson",
@@ -782,15 +802,21 @@
           "name": "New England Patriots",
           "nfl_team": "NE",
           "position": "D/ST",
-          "score": 0.0,
-          "found": false,
+          "score": 12.0,
+          "found": true,
           "starter": false,
           "projected_points": 6.6,
           "nfl_opponent": "LAC",
           "nfl_is_home": false,
           "kickoff": "2026-11-29T21:05:00+00:00",
           "game_final": true,
-          "on_bye": false
+          "on_bye": false,
+          "breakdown": {
+            "points_allowed": 4,
+            "interceptions": 2,
+            "fumble_recoveries": 4,
+            "sacks": 2
+          }
         },
         {
           "name": "Kevin O\u2019Connell",
@@ -830,15 +856,20 @@
           "name": "San Francisco 49ers",
           "nfl_team": "SF",
           "position": "OL",
-          "score": 0.0,
-          "found": false,
+          "score": 3.0,
+          "found": true,
           "starter": true,
           "projected_points": 1.6,
           "nfl_opponent": "SEA",
           "nfl_is_home": true,
           "kickoff": "2026-11-29T21:25:00+00:00",
           "game_final": true,
-          "on_bye": false
+          "on_bye": false,
+          "breakdown": {
+            "passing_yards": 2,
+            "rushing_yards": 2,
+            "sacks_allowed": -1
+          }
         },
         {
           "name": "Los Angeles Rams",
@@ -906,11 +937,11 @@
           }
         }
       ],
-      "total_score": 97.0,
+      "total_score": 112.0,
       "projection_ready": true,
-      "projected_total": 108.3,
+      "projected_total": 112.0,
       "win_probability": 0.99,
-      "starters_remaining": 2,
+      "starters_remaining": 0,
       "pregame_total": 89.6,
       "score_rank": 1
     },
@@ -1031,15 +1062,20 @@
           "name": "Rhamondre Stevenson",
           "nfl_team": "NE",
           "position": "RB",
-          "score": 0.0,
-          "found": false,
+          "score": 37.0,
+          "found": true,
           "starter": false,
           "projected_points": 8.0,
           "nfl_opponent": "LAC",
           "nfl_is_home": false,
           "kickoff": "2026-11-29T21:05:00+00:00",
           "game_final": true,
-          "on_bye": false
+          "on_bye": false,
+          "breakdown": {
+            "rushing_yards": 10,
+            "receiving_yards": 3,
+            "touchdowns": 24
+          }
         },
         {
           "name": "Drake London",
@@ -1079,15 +1115,18 @@
           "name": "Ladd McConkey",
           "nfl_team": "LAC",
           "position": "WR",
-          "score": 0.0,
-          "found": false,
+          "score": 3.0,
+          "found": true,
           "starter": false,
           "projected_points": 7.7,
           "nfl_opponent": "NE",
           "nfl_is_home": true,
           "kickoff": "2026-11-29T21:05:00+00:00",
           "game_final": true,
-          "on_bye": false
+          "on_bye": false,
+          "breakdown": {
+            "receiving_yards": 3
+          }
         },
         {
           "name": "Rome Odunze",
@@ -1160,7 +1199,7 @@
           "nfl_team": "LAC",
           "position": "TE",
           "score": 0.0,
-          "found": false,
+          "found": true,
           "starter": false,
           "projected_points": 3.4,
           "nfl_opponent": "NE",
@@ -1340,14 +1379,18 @@
           "name": "Kimani Vidal",
           "nfl_team": "LAC",
           "position": "RB",
-          "score": 0.0,
-          "found": false,
+          "score": 3.0,
+          "found": true,
           "projected_points": 8.6,
           "nfl_opponent": "NE",
           "nfl_is_home": true,
           "kickoff": "2026-11-29T21:05:00+00:00",
           "game_final": true,
-          "on_bye": false
+          "on_bye": false,
+          "breakdown": {
+            "rushing_yards": 1,
+            "receiving_yards": 2
+          }
         },
         {
           "name": "Travis Hunter",
@@ -1390,10 +1433,10 @@
       "avatar": "images/avatars/CWR/2026-w1.png",
       "projection_ready": true,
       "projected_total": 71.0,
-      "win_probability": 0.99,
+      "win_probability": 1.0,
       "starters_remaining": 0,
       "pregame_total": 83.1,
-      "score_rank": 4
+      "score_rank": 5
     },
     {
       "name": "Burrow my Dicker in my Strange Nabers til it Hurts",
@@ -1662,29 +1705,38 @@
           "name": "Cameron Dicker",
           "nfl_team": "LAC",
           "position": "K",
-          "score": 0.0,
-          "found": false,
+          "score": 2.0,
+          "found": true,
           "starter": false,
           "projected_points": 6.1,
           "nfl_opponent": "NE",
           "nfl_is_home": true,
           "kickoff": "2026-11-29T21:05:00+00:00",
           "game_final": true,
-          "on_bye": false
+          "on_bye": false,
+          "breakdown": {
+            "pat_made": 1,
+            "fg_1_29": 1
+          }
         },
         {
           "name": "Seattle Seahawks",
           "nfl_team": "SEA",
           "position": "D/ST",
-          "score": 0.0,
-          "found": false,
+          "score": 3.0,
+          "found": true,
           "starter": false,
           "projected_points": 6.6,
           "nfl_opponent": "SF",
           "nfl_is_home": false,
           "kickoff": "2026-11-29T21:25:00+00:00",
           "game_final": true,
-          "on_bye": false
+          "on_bye": false,
+          "breakdown": {
+            "points_allowed": 0,
+            "interceptions": 2,
+            "sacks": 1
+          }
         },
         {
           "name": "Pittsburgh Steelers",
@@ -1764,15 +1816,20 @@
           "name": "New England Patriots",
           "nfl_team": "NE",
           "position": "OL",
-          "score": 0.0,
-          "found": false,
+          "score": 2.0,
+          "found": true,
           "starter": false,
           "projected_points": 1.6,
           "nfl_opponent": "LAC",
           "nfl_is_home": false,
           "kickoff": "2026-11-29T21:05:00+00:00",
           "game_final": true,
-          "on_bye": false
+          "on_bye": false,
+          "breakdown": {
+            "passing_yards": 1,
+            "rushing_yards": 3,
+            "sacks_allowed": -2
+          }
         }
       ],
       "taxi_squad": [
@@ -1847,7 +1904,7 @@
       "win_probability": 0.99,
       "starters_remaining": 1,
       "pregame_total": 85.4,
-      "score_rank": 2
+      "score_rank": 3
     },
     {
       "name": "If You Ain't First You're Last",
@@ -1938,7 +1995,7 @@
           "nfl_team": "SF",
           "position": "RB",
           "score": 0.0,
-          "found": false,
+          "found": true,
           "starter": false,
           "projected_points": 5.2,
           "nfl_opponent": "SEA",
@@ -2012,15 +2069,18 @@
           "name": "Quentin Johnston",
           "nfl_team": "LAC",
           "position": "WR",
-          "score": 0.0,
-          "found": false,
+          "score": 2.0,
+          "found": true,
           "starter": false,
           "projected_points": 5.9,
           "nfl_opponent": "NE",
           "nfl_is_home": true,
           "kickoff": "2026-11-29T21:05:00+00:00",
           "game_final": true,
-          "on_bye": false
+          "on_bye": false,
+          "breakdown": {
+            "receiving_yards": 2
+          }
         },
         {
           "name": "Josh Downs",
@@ -2109,15 +2169,21 @@
           "name": "Eddy Pineiro",
           "nfl_team": "SF",
           "position": "K",
-          "score": 0.0,
-          "found": false,
+          "score": 4.0,
+          "found": true,
           "starter": false,
           "projected_points": 4.8,
           "nfl_opponent": "SEA",
           "nfl_is_home": true,
           "kickoff": "2026-11-29T21:25:00+00:00",
           "game_final": true,
-          "on_bye": false
+          "on_bye": false,
+          "breakdown": {
+            "pat_made": 2,
+            "fg_1_29": 1,
+            "fg_30_39": 2,
+            "fg_missed": -1
+          }
         },
         {
           "name": "Buffalo Bills",
@@ -2253,27 +2319,34 @@
           "name": "Bam Knight",
           "nfl_team": "ARI",
           "position": "RB",
-          "score": 0.0,
-          "found": false,
+          "score": 5.0,
+          "found": true,
           "projected_points": 9.5,
           "nfl_opponent": "WAS",
           "nfl_is_home": true,
           "kickoff": "2026-11-29T21:25:00+00:00",
           "game_final": true,
-          "on_bye": false
+          "on_bye": false,
+          "breakdown": {
+            "rushing_yards": 5
+          }
         },
         {
           "name": "Deebo Samuel",
           "nfl_team": "SF",
           "position": "WR",
-          "score": 0.0,
-          "found": false,
+          "score": 10.0,
+          "found": true,
           "projected_points": 6.2,
           "nfl_opponent": "SEA",
           "nfl_is_home": true,
           "kickoff": "2026-11-29T21:25:00+00:00",
           "game_final": true,
-          "on_bye": false
+          "on_bye": false,
+          "breakdown": {
+            "rushing_yards": 2,
+            "receiving_yards": 8
+          }
         },
         {
           "name": "Darren Waller",
@@ -2296,7 +2369,7 @@
       "win_probability": 0.01,
       "starters_remaining": 2,
       "pregame_total": 75.6,
-      "score_rank": 6
+      "score_rank": 8
     },
     {
       "name": "OmaRyan it's So Big",
@@ -2364,15 +2437,20 @@
           "name": "Omarion Hampton",
           "nfl_team": "LAC",
           "position": "RB",
-          "score": 0.0,
-          "found": false,
+          "score": 17.0,
+          "found": true,
           "starter": true,
           "projected_points": 7.3,
           "nfl_opponent": "NE",
           "nfl_is_home": true,
           "kickoff": "2026-11-29T21:05:00+00:00",
           "game_final": true,
-          "on_bye": false
+          "on_bye": false,
+          "breakdown": {
+            "rushing_yards": 10,
+            "receiving_yards": 1,
+            "touchdowns": 6
+          }
         },
         {
           "name": "Derrick Henry",
@@ -2395,15 +2473,18 @@
           "name": "Jadarian Price",
           "nfl_team": "SEA",
           "position": "RB",
-          "score": 0.0,
-          "found": false,
+          "score": 2.0,
+          "found": true,
           "starter": false,
           "projected_points": 5.7,
           "nfl_opponent": "SF",
           "nfl_is_home": false,
           "kickoff": "2026-11-29T21:25:00+00:00",
           "game_final": true,
-          "on_bye": false
+          "on_bye": false,
+          "breakdown": {
+            "rushing_yards": 2
+          }
         },
         {
           "name": "J.K. Dobbins",
@@ -2441,15 +2522,19 @@
           "name": "Jaxon Smith-Njigba",
           "nfl_team": "SEA",
           "position": "WR",
-          "score": 0.0,
-          "found": false,
+          "score": 19.0,
+          "found": true,
           "starter": true,
           "projected_points": 12.2,
           "nfl_opponent": "SF",
           "nfl_is_home": false,
           "kickoff": "2026-11-29T21:25:00+00:00",
           "game_final": true,
-          "on_bye": false
+          "on_bye": false,
+          "breakdown": {
+            "receiving_yards": 13,
+            "touchdowns": 6
+          }
         },
         {
           "name": "Chris Godwin Sr.",
@@ -2581,28 +2666,40 @@
           "nfl_team": "LAC",
           "position": "D/ST",
           "score": 0.0,
-          "found": false,
+          "found": true,
           "starter": true,
           "projected_points": 6.6,
           "nfl_opponent": "NE",
           "nfl_is_home": true,
           "kickoff": "2026-11-29T21:05:00+00:00",
           "game_final": true,
-          "on_bye": false
+          "on_bye": false,
+          "breakdown": {
+            "points_allowed": -4,
+            "interceptions": 2,
+            "sacks": 2
+          }
         },
         {
           "name": "Washington Commanders",
           "nfl_team": "WAS",
           "position": "D/ST",
-          "score": 0.0,
-          "found": false,
+          "score": 19.0,
+          "found": true,
           "starter": false,
           "projected_points": 6.6,
           "nfl_opponent": "ARI",
           "nfl_is_home": false,
           "kickoff": "2026-11-29T21:25:00+00:00",
           "game_final": true,
-          "on_bye": false
+          "on_bye": false,
+          "breakdown": {
+            "points_allowed": 2,
+            "interceptions": 8,
+            "fumble_recoveries": 4,
+            "sacks": 1,
+            "defensive_st_tds": 4
+          }
         },
         {
           "name": "Matt LaFleur",
@@ -2700,14 +2797,17 @@
           "name": "Stefon Diggs",
           "nfl_team": "WAS",
           "position": "WR",
-          "score": 0.0,
-          "found": false,
+          "score": 6.0,
+          "found": true,
           "projected_points": 6.3,
           "nfl_opponent": "ARI",
           "nfl_is_home": false,
           "kickoff": "2026-11-29T21:25:00+00:00",
           "game_final": true,
-          "on_bye": false
+          "on_bye": false,
+          "breakdown": {
+            "receiving_yards": 6
+          }
         },
         {
           "name": "Tyler Higbee",
@@ -2744,13 +2844,13 @@
           }
         }
       ],
-      "total_score": 49.0,
+      "total_score": 85.0,
       "projection_ready": true,
-      "projected_total": 76.1,
-      "win_probability": 0.0238,
-      "starters_remaining": 3,
+      "projected_total": 85.0,
+      "win_probability": 0.0,
+      "starters_remaining": 0,
       "pregame_total": 80.7,
-      "score_rank": 7
+      "score_rank": 4
     },
     {
       "name": "Sydney Sweeney has Great Jean(ty)s",
@@ -2780,15 +2880,20 @@
           "name": "Jayden Daniels",
           "nfl_team": "WAS",
           "position": "QB",
-          "score": 0.0,
-          "found": false,
+          "score": 6.0,
+          "found": true,
           "starter": false,
           "projected_points": 19.7,
           "nfl_opponent": "ARI",
           "nfl_is_home": false,
           "kickoff": "2026-11-29T21:25:00+00:00",
           "game_final": true,
-          "on_bye": false
+          "on_bye": false,
+          "breakdown": {
+            "passing_yards": 6,
+            "rushing_yards": 2,
+            "turnovers": -2
+          }
         },
         {
           "name": "C.J. Stroud",
@@ -2993,15 +3098,18 @@
           "name": "Eli Raridon",
           "nfl_team": "NE",
           "position": "TE",
-          "score": 0.0,
-          "found": false,
+          "score": 6.0,
+          "found": true,
           "starter": false,
           "projected_points": 4.3,
           "nfl_opponent": "LAC",
           "nfl_is_home": false,
           "kickoff": "2026-11-29T21:05:00+00:00",
           "game_final": true,
-          "on_bye": false
+          "on_bye": false,
+          "breakdown": {
+            "receiving_yards": 6
+          }
         },
         {
           "name": "Chase McLaughlin",
@@ -3094,15 +3202,20 @@
           "name": "Los Angeles Chargers",
           "nfl_team": "LAC",
           "position": "OL",
-          "score": 0.0,
-          "found": false,
+          "score": 1.0,
+          "found": true,
           "starter": false,
           "projected_points": 1.6,
           "nfl_opponent": "NE",
           "nfl_is_home": true,
           "kickoff": "2026-11-29T21:05:00+00:00",
           "game_final": true,
-          "on_bye": false
+          "on_bye": false,
+          "breakdown": {
+            "passing_yards": 1,
+            "rushing_yards": 2,
+            "sacks_allowed": -2
+          }
         },
         {
           "name": "Green Bay Packers",
@@ -3207,10 +3320,10 @@
       "total_score": 59.0,
       "projection_ready": true,
       "projected_total": 70.1,
-      "win_probability": 0.5354,
+      "win_probability": 0.99,
       "starters_remaining": 1,
       "pregame_total": 81.6,
-      "score_rank": 5
+      "score_rank": 6
     },
     {
       "name": "Austin Bowers",
@@ -3393,15 +3506,18 @@
           "name": "Antonio Williams",
           "nfl_team": "WAS",
           "position": "WR",
-          "score": 0.0,
-          "found": false,
+          "score": 3.0,
+          "found": true,
           "starter": true,
           "projected_points": 6.8,
           "nfl_opponent": "ARI",
           "nfl_is_home": false,
           "kickoff": "2026-11-29T21:25:00+00:00",
           "game_final": true,
-          "on_bye": false
+          "on_bye": false,
+          "breakdown": {
+            "receiving_yards": 3
+          }
         },
         {
           "name": "Brock Bowers",
@@ -3421,29 +3537,35 @@
           "name": "Chig Okonkwo",
           "nfl_team": "WAS",
           "position": "TE",
-          "score": 0.0,
-          "found": false,
+          "score": 2.0,
+          "found": true,
           "starter": false,
           "projected_points": 4.4,
           "nfl_opponent": "ARI",
           "nfl_is_home": false,
           "kickoff": "2026-11-29T21:25:00+00:00",
           "game_final": true,
-          "on_bye": false
+          "on_bye": false,
+          "breakdown": {
+            "receiving_yards": 2
+          }
         },
         {
           "name": "AJ Barner",
           "nfl_team": "SEA",
           "position": "TE",
-          "score": 0.0,
-          "found": false,
+          "score": 1.0,
+          "found": true,
           "starter": false,
           "projected_points": 4.3,
           "nfl_opponent": "SF",
           "nfl_is_home": false,
           "kickoff": "2026-11-29T21:25:00+00:00",
           "game_final": true,
-          "on_bye": false
+          "on_bye": false,
+          "breakdown": {
+            "receiving_yards": 1
+          }
         },
         {
           "name": "Tyler Loop",
@@ -3603,14 +3725,17 @@
           "name": "Rachaad White",
           "nfl_team": "WAS",
           "position": "RB",
-          "score": 0.0,
-          "found": false,
+          "score": 1.0,
+          "found": true,
           "projected_points": 9.0,
           "nfl_opponent": "ARI",
           "nfl_is_home": false,
           "kickoff": "2026-11-29T21:25:00+00:00",
           "game_final": true,
-          "on_bye": false
+          "on_bye": false,
+          "breakdown": {
+            "rushing_yards": 1
+          }
         },
         {
           "name": "Keon Coleman",
@@ -3639,11 +3764,11 @@
           "on_bye": false
         }
       ],
-      "total_score": 11.0,
+      "total_score": 14.0,
       "projection_ready": true,
-      "projected_total": 69.0,
-      "win_probability": 0.4646,
-      "starters_remaining": 5,
+      "projected_total": 43.4,
+      "win_probability": 0.01,
+      "starters_remaining": 3,
       "pregame_total": 80.6,
       "score_rank": 10
     },
@@ -3856,15 +3981,19 @@
           "name": "George Kittle",
           "nfl_team": "SF",
           "position": "TE",
-          "score": 0.0,
-          "found": false,
+          "score": 11.0,
+          "found": true,
           "starter": true,
           "projected_points": 7.5,
           "nfl_opponent": "SEA",
           "nfl_is_home": true,
           "kickoff": "2026-11-29T21:25:00+00:00",
           "game_final": true,
-          "on_bye": false
+          "on_bye": false,
+          "breakdown": {
+            "receiving_yards": 5,
+            "touchdowns": 6
+          }
         },
         {
           "name": "Mike Gesicki",
@@ -3943,15 +4072,20 @@
           "name": "San Francisco 49ers",
           "nfl_team": "SF",
           "position": "D/ST",
-          "score": 0.0,
-          "found": false,
+          "score": 15.0,
+          "found": true,
           "starter": true,
           "projected_points": 6.6,
           "nfl_opponent": "SEA",
           "nfl_is_home": true,
           "kickoff": "2026-11-29T21:25:00+00:00",
           "game_final": true,
-          "on_bye": false
+          "on_bye": false,
+          "breakdown": {
+            "points_allowed": 2,
+            "interceptions": 4,
+            "sacks": 9
+          }
         },
         {
           "name": "Tampa Bay Buccaneers",
@@ -4005,29 +4139,39 @@
           "name": "Seattle Seahawks",
           "nfl_team": "SEA",
           "position": "OL",
-          "score": 0.0,
-          "found": false,
+          "score": -6.0,
+          "found": true,
           "starter": false,
           "projected_points": 1.6,
           "nfl_opponent": "SF",
           "nfl_is_home": false,
           "kickoff": "2026-11-29T21:25:00+00:00",
           "game_final": true,
-          "on_bye": false
+          "on_bye": false,
+          "breakdown": {
+            "passing_yards": 1,
+            "rushing_yards": 2,
+            "sacks_allowed": -9
+          }
         },
         {
           "name": "Washington Commanders",
           "nfl_team": "WAS",
           "position": "OL",
-          "score": 0.0,
-          "found": false,
+          "score": 1.0,
+          "found": true,
           "starter": true,
           "projected_points": 1.6,
           "nfl_opponent": "ARI",
           "nfl_is_home": false,
           "kickoff": "2026-11-29T21:25:00+00:00",
           "game_final": true,
-          "on_bye": false
+          "on_bye": false,
+          "breakdown": {
+            "passing_yards": 1,
+            "rushing_yards": 1,
+            "sacks_allowed": -1
+          }
         }
       ],
       "taxi_squad": [
@@ -4035,14 +4179,18 @@
           "name": "Jacory Croskey-Merritt",
           "nfl_team": "WAS",
           "position": "RB",
-          "score": 0.0,
-          "found": false,
+          "score": 13.0,
+          "found": true,
           "projected_points": 6.8,
           "nfl_opponent": "ARI",
           "nfl_is_home": false,
           "kickoff": "2026-11-29T21:25:00+00:00",
           "game_final": true,
-          "on_bye": false
+          "on_bye": false,
+          "breakdown": {
+            "rushing_yards": 1,
+            "touchdowns": 12
+          }
         },
         {
           "name": "Ja'Kobi Lane",
@@ -4089,12 +4237,12 @@
           }
         }
       ],
-      "total_score": 22.0,
+      "total_score": 49.0,
       "avatar": "images/avatars/GSA/2026-w10.png",
       "projection_ready": true,
-      "projected_total": 38.1,
-      "win_probability": 0.01,
-      "starters_remaining": 3,
+      "projected_total": 49.0,
+      "win_probability": 0.0,
+      "starters_remaining": 0,
       "pregame_total": 79.8,
       "score_rank": 9
     },
@@ -4122,15 +4270,21 @@
           "name": "Sam Darnold",
           "nfl_team": "SEA",
           "position": "QB",
-          "score": 0.0,
-          "found": false,
+          "score": 18.0,
+          "found": true,
           "starter": true,
           "projected_points": 15.4,
           "nfl_opponent": "SF",
           "nfl_is_home": false,
           "kickoff": "2026-11-29T21:25:00+00:00",
           "game_final": true,
-          "on_bye": false
+          "on_bye": false,
+          "breakdown": {
+            "passing_yards": 8,
+            "rushing_yards": 2,
+            "touchdowns": 12,
+            "turnovers": -4
+          }
         },
         {
           "name": "Ty Simpson",
@@ -4319,15 +4473,18 @@
           "name": "Hunter Henry",
           "nfl_team": "NE",
           "position": "TE",
-          "score": 0.0,
-          "found": false,
+          "score": 3.0,
+          "found": true,
           "starter": false,
           "projected_points": 4.6,
           "nfl_opponent": "LAC",
           "nfl_is_home": false,
           "kickoff": "2026-11-29T21:05:00+00:00",
           "game_final": true,
-          "on_bye": false
+          "on_bye": false,
+          "breakdown": {
+            "receiving_yards": 3
+          }
         },
         {
           "name": "Eli Stowers",
@@ -4365,15 +4522,18 @@
           "name": "Andy Borregales",
           "nfl_team": "NE",
           "position": "K",
-          "score": 0.0,
-          "found": false,
+          "score": 5.0,
+          "found": true,
           "starter": false,
           "projected_points": 5.0,
           "nfl_opponent": "LAC",
           "nfl_is_home": false,
           "kickoff": "2026-11-29T21:05:00+00:00",
           "game_final": true,
-          "on_bye": false
+          "on_bye": false,
+          "breakdown": {
+            "pat_made": 5
+          }
         },
         {
           "name": "Baltimore Ravens",
@@ -4543,13 +4703,13 @@
           "on_bye": false
         }
       ],
-      "total_score": 82.0,
+      "total_score": 100.0,
       "projection_ready": true,
-      "projected_total": 97.4,
-      "win_probability": 0.9762,
-      "starters_remaining": 1,
+      "projected_total": 100.0,
+      "win_probability": 1.0,
+      "starters_remaining": 0,
       "pregame_total": 75.3,
-      "score_rank": 3
+      "score_rank": 2
     }
   ],
   "has_scores": true,
@@ -4765,15 +4925,19 @@
             "name": "George Kittle",
             "nfl_team": "SF",
             "position": "TE",
-            "score": 0.0,
-            "found": false,
+            "score": 11.0,
+            "found": true,
             "starter": true,
             "projected_points": 7.5,
             "nfl_opponent": "SEA",
             "nfl_is_home": true,
             "kickoff": "2026-11-29T21:25:00+00:00",
             "game_final": true,
-            "on_bye": false
+            "on_bye": false,
+            "breakdown": {
+              "receiving_yards": 5,
+              "touchdowns": 6
+            }
           },
           {
             "name": "Mike Gesicki",
@@ -4852,15 +5016,20 @@
             "name": "San Francisco 49ers",
             "nfl_team": "SF",
             "position": "D/ST",
-            "score": 0.0,
-            "found": false,
+            "score": 15.0,
+            "found": true,
             "starter": true,
             "projected_points": 6.6,
             "nfl_opponent": "SEA",
             "nfl_is_home": true,
             "kickoff": "2026-11-29T21:25:00+00:00",
             "game_final": true,
-            "on_bye": false
+            "on_bye": false,
+            "breakdown": {
+              "points_allowed": 2,
+              "interceptions": 4,
+              "sacks": 9
+            }
           },
           {
             "name": "Tampa Bay Buccaneers",
@@ -4914,29 +5083,39 @@
             "name": "Seattle Seahawks",
             "nfl_team": "SEA",
             "position": "OL",
-            "score": 0.0,
-            "found": false,
+            "score": -6.0,
+            "found": true,
             "starter": false,
             "projected_points": 1.6,
             "nfl_opponent": "SF",
             "nfl_is_home": false,
             "kickoff": "2026-11-29T21:25:00+00:00",
             "game_final": true,
-            "on_bye": false
+            "on_bye": false,
+            "breakdown": {
+              "passing_yards": 1,
+              "rushing_yards": 2,
+              "sacks_allowed": -9
+            }
           },
           {
             "name": "Washington Commanders",
             "nfl_team": "WAS",
             "position": "OL",
-            "score": 0.0,
-            "found": false,
+            "score": 1.0,
+            "found": true,
             "starter": true,
             "projected_points": 1.6,
             "nfl_opponent": "ARI",
             "nfl_is_home": false,
             "kickoff": "2026-11-29T21:25:00+00:00",
             "game_final": true,
-            "on_bye": false
+            "on_bye": false,
+            "breakdown": {
+              "passing_yards": 1,
+              "rushing_yards": 1,
+              "sacks_allowed": -1
+            }
           }
         ],
         "taxi_squad": [
@@ -4944,14 +5123,18 @@
             "name": "Jacory Croskey-Merritt",
             "nfl_team": "WAS",
             "position": "RB",
-            "score": 0.0,
-            "found": false,
+            "score": 13.0,
+            "found": true,
             "projected_points": 6.8,
             "nfl_opponent": "ARI",
             "nfl_is_home": false,
             "kickoff": "2026-11-29T21:25:00+00:00",
             "game_final": true,
-            "on_bye": false
+            "on_bye": false,
+            "breakdown": {
+              "rushing_yards": 1,
+              "touchdowns": 12
+            }
           },
           {
             "name": "Ja'Kobi Lane",
@@ -4998,12 +5181,12 @@
             }
           }
         ],
-        "total_score": 22.0,
+        "total_score": 49.0,
         "avatar": "images/avatars/GSA/2026-w10.png",
         "projection_ready": true,
-        "projected_total": 38.1,
-        "win_probability": 0.01,
-        "starters_remaining": 3,
+        "projected_total": 49.0,
+        "win_probability": 0.0,
+        "starters_remaining": 0,
         "pregame_total": 79.8,
         "score_rank": 9
       },
@@ -5124,15 +5307,20 @@
             "name": "Rhamondre Stevenson",
             "nfl_team": "NE",
             "position": "RB",
-            "score": 0.0,
-            "found": false,
+            "score": 37.0,
+            "found": true,
             "starter": false,
             "projected_points": 8.0,
             "nfl_opponent": "LAC",
             "nfl_is_home": false,
             "kickoff": "2026-11-29T21:05:00+00:00",
             "game_final": true,
-            "on_bye": false
+            "on_bye": false,
+            "breakdown": {
+              "rushing_yards": 10,
+              "receiving_yards": 3,
+              "touchdowns": 24
+            }
           },
           {
             "name": "Drake London",
@@ -5172,15 +5360,18 @@
             "name": "Ladd McConkey",
             "nfl_team": "LAC",
             "position": "WR",
-            "score": 0.0,
-            "found": false,
+            "score": 3.0,
+            "found": true,
             "starter": false,
             "projected_points": 7.7,
             "nfl_opponent": "NE",
             "nfl_is_home": true,
             "kickoff": "2026-11-29T21:05:00+00:00",
             "game_final": true,
-            "on_bye": false
+            "on_bye": false,
+            "breakdown": {
+              "receiving_yards": 3
+            }
           },
           {
             "name": "Rome Odunze",
@@ -5253,7 +5444,7 @@
             "nfl_team": "LAC",
             "position": "TE",
             "score": 0.0,
-            "found": false,
+            "found": true,
             "starter": false,
             "projected_points": 3.4,
             "nfl_opponent": "NE",
@@ -5433,14 +5624,18 @@
             "name": "Kimani Vidal",
             "nfl_team": "LAC",
             "position": "RB",
-            "score": 0.0,
-            "found": false,
+            "score": 3.0,
+            "found": true,
             "projected_points": 8.6,
             "nfl_opponent": "NE",
             "nfl_is_home": true,
             "kickoff": "2026-11-29T21:05:00+00:00",
             "game_final": true,
-            "on_bye": false
+            "on_bye": false,
+            "breakdown": {
+              "rushing_yards": 1,
+              "receiving_yards": 2
+            }
           },
           {
             "name": "Travis Hunter",
@@ -5483,10 +5678,10 @@
         "avatar": "images/avatars/CWR/2026-w1.png",
         "projection_ready": true,
         "projected_total": 71.0,
-        "win_probability": 0.99,
+        "win_probability": 1.0,
         "starters_remaining": 0,
         "pregame_total": 83.1,
-        "score_rank": 4
+        "score_rank": 5
       }
     },
     {
@@ -5556,15 +5751,20 @@
             "name": "Omarion Hampton",
             "nfl_team": "LAC",
             "position": "RB",
-            "score": 0.0,
-            "found": false,
+            "score": 17.0,
+            "found": true,
             "starter": true,
             "projected_points": 7.3,
             "nfl_opponent": "NE",
             "nfl_is_home": true,
             "kickoff": "2026-11-29T21:05:00+00:00",
             "game_final": true,
-            "on_bye": false
+            "on_bye": false,
+            "breakdown": {
+              "rushing_yards": 10,
+              "receiving_yards": 1,
+              "touchdowns": 6
+            }
           },
           {
             "name": "Derrick Henry",
@@ -5587,15 +5787,18 @@
             "name": "Jadarian Price",
             "nfl_team": "SEA",
             "position": "RB",
-            "score": 0.0,
-            "found": false,
+            "score": 2.0,
+            "found": true,
             "starter": false,
             "projected_points": 5.7,
             "nfl_opponent": "SF",
             "nfl_is_home": false,
             "kickoff": "2026-11-29T21:25:00+00:00",
             "game_final": true,
-            "on_bye": false
+            "on_bye": false,
+            "breakdown": {
+              "rushing_yards": 2
+            }
           },
           {
             "name": "J.K. Dobbins",
@@ -5633,15 +5836,19 @@
             "name": "Jaxon Smith-Njigba",
             "nfl_team": "SEA",
             "position": "WR",
-            "score": 0.0,
-            "found": false,
+            "score": 19.0,
+            "found": true,
             "starter": true,
             "projected_points": 12.2,
             "nfl_opponent": "SF",
             "nfl_is_home": false,
             "kickoff": "2026-11-29T21:25:00+00:00",
             "game_final": true,
-            "on_bye": false
+            "on_bye": false,
+            "breakdown": {
+              "receiving_yards": 13,
+              "touchdowns": 6
+            }
           },
           {
             "name": "Chris Godwin Sr.",
@@ -5773,28 +5980,40 @@
             "nfl_team": "LAC",
             "position": "D/ST",
             "score": 0.0,
-            "found": false,
+            "found": true,
             "starter": true,
             "projected_points": 6.6,
             "nfl_opponent": "NE",
             "nfl_is_home": true,
             "kickoff": "2026-11-29T21:05:00+00:00",
             "game_final": true,
-            "on_bye": false
+            "on_bye": false,
+            "breakdown": {
+              "points_allowed": -4,
+              "interceptions": 2,
+              "sacks": 2
+            }
           },
           {
             "name": "Washington Commanders",
             "nfl_team": "WAS",
             "position": "D/ST",
-            "score": 0.0,
-            "found": false,
+            "score": 19.0,
+            "found": true,
             "starter": false,
             "projected_points": 6.6,
             "nfl_opponent": "ARI",
             "nfl_is_home": false,
             "kickoff": "2026-11-29T21:25:00+00:00",
             "game_final": true,
-            "on_bye": false
+            "on_bye": false,
+            "breakdown": {
+              "points_allowed": 2,
+              "interceptions": 8,
+              "fumble_recoveries": 4,
+              "sacks": 1,
+              "defensive_st_tds": 4
+            }
           },
           {
             "name": "Matt LaFleur",
@@ -5892,14 +6111,17 @@
             "name": "Stefon Diggs",
             "nfl_team": "WAS",
             "position": "WR",
-            "score": 0.0,
-            "found": false,
+            "score": 6.0,
+            "found": true,
             "projected_points": 6.3,
             "nfl_opponent": "ARI",
             "nfl_is_home": false,
             "kickoff": "2026-11-29T21:25:00+00:00",
             "game_final": true,
-            "on_bye": false
+            "on_bye": false,
+            "breakdown": {
+              "receiving_yards": 6
+            }
           },
           {
             "name": "Tyler Higbee",
@@ -5936,13 +6158,13 @@
             }
           }
         ],
-        "total_score": 49.0,
+        "total_score": 85.0,
         "projection_ready": true,
-        "projected_total": 76.1,
-        "win_probability": 0.0238,
-        "starters_remaining": 3,
+        "projected_total": 85.0,
+        "win_probability": 0.0,
+        "starters_remaining": 0,
         "pregame_total": 80.7,
-        "score_rank": 7
+        "score_rank": 4
       },
       "team2": {
         "name": "Tuten my a**hole",
@@ -5968,15 +6190,21 @@
             "name": "Sam Darnold",
             "nfl_team": "SEA",
             "position": "QB",
-            "score": 0.0,
-            "found": false,
+            "score": 18.0,
+            "found": true,
             "starter": true,
             "projected_points": 15.4,
             "nfl_opponent": "SF",
             "nfl_is_home": false,
             "kickoff": "2026-11-29T21:25:00+00:00",
             "game_final": true,
-            "on_bye": false
+            "on_bye": false,
+            "breakdown": {
+              "passing_yards": 8,
+              "rushing_yards": 2,
+              "touchdowns": 12,
+              "turnovers": -4
+            }
           },
           {
             "name": "Ty Simpson",
@@ -6165,15 +6393,18 @@
             "name": "Hunter Henry",
             "nfl_team": "NE",
             "position": "TE",
-            "score": 0.0,
-            "found": false,
+            "score": 3.0,
+            "found": true,
             "starter": false,
             "projected_points": 4.6,
             "nfl_opponent": "LAC",
             "nfl_is_home": false,
             "kickoff": "2026-11-29T21:05:00+00:00",
             "game_final": true,
-            "on_bye": false
+            "on_bye": false,
+            "breakdown": {
+              "receiving_yards": 3
+            }
           },
           {
             "name": "Eli Stowers",
@@ -6211,15 +6442,18 @@
             "name": "Andy Borregales",
             "nfl_team": "NE",
             "position": "K",
-            "score": 0.0,
-            "found": false,
+            "score": 5.0,
+            "found": true,
             "starter": false,
             "projected_points": 5.0,
             "nfl_opponent": "LAC",
             "nfl_is_home": false,
             "kickoff": "2026-11-29T21:05:00+00:00",
             "game_final": true,
-            "on_bye": false
+            "on_bye": false,
+            "breakdown": {
+              "pat_made": 5
+            }
           },
           {
             "name": "Baltimore Ravens",
@@ -6389,13 +6623,13 @@
             "on_bye": false
           }
         ],
-        "total_score": 82.0,
+        "total_score": 100.0,
         "projection_ready": true,
-        "projected_total": 97.4,
-        "win_probability": 0.9762,
-        "starters_remaining": 1,
+        "projected_total": 100.0,
+        "win_probability": 1.0,
+        "starters_remaining": 0,
         "pregame_total": 75.3,
-        "score_rank": 3
+        "score_rank": 2
       }
     },
     {
@@ -6461,15 +6695,20 @@
             "name": "Christian McCaffrey",
             "nfl_team": "SF",
             "position": "RB",
-            "score": 0.0,
-            "found": false,
+            "score": 13.0,
+            "found": true,
             "starter": true,
             "projected_points": 13.3,
             "nfl_opponent": "SEA",
             "nfl_is_home": true,
             "kickoff": "2026-11-29T21:25:00+00:00",
             "game_final": true,
-            "on_bye": false
+            "on_bye": false,
+            "breakdown": {
+              "rushing_yards": 5,
+              "receiving_yards": 2,
+              "touchdowns": 6
+            }
           },
           {
             "name": "James Cook III",
@@ -6600,15 +6839,18 @@
             "name": "Mike Evans",
             "nfl_team": "SF",
             "position": "WR",
-            "score": 0.0,
-            "found": false,
+            "score": 3.0,
+            "found": true,
             "starter": false,
             "projected_points": 7.8,
             "nfl_opponent": "SEA",
             "nfl_is_home": true,
             "kickoff": "2026-11-29T21:25:00+00:00",
             "game_final": true,
-            "on_bye": false
+            "on_bye": false,
+            "breakdown": {
+              "receiving_yards": 3
+            }
           },
           {
             "name": "Kyle Pitts",
@@ -6662,15 +6904,19 @@
             "name": "Jason Myers",
             "nfl_team": "SEA",
             "position": "K",
-            "score": 0.0,
-            "found": false,
+            "score": 5.0,
+            "found": true,
             "starter": true,
             "projected_points": 6.2,
             "nfl_opponent": "SF",
             "nfl_is_home": false,
             "kickoff": "2026-11-29T21:25:00+00:00",
             "game_final": true,
-            "on_bye": false
+            "on_bye": false,
+            "breakdown": {
+              "pat_made": 2,
+              "fg_40_49": 3
+            }
           },
           {
             "name": "Daniel Carlson",
@@ -6857,14 +7103,14 @@
             "on_bye": false
           }
         ],
-        "total_score": 34.0,
+        "total_score": 52.0,
         "avatar": "images/avatars/CGK/2026-w1.png",
         "projection_ready": true,
-        "projected_total": 54.8,
+        "projected_total": 52.0,
         "win_probability": 0.01,
-        "starters_remaining": 2,
+        "starters_remaining": 0,
         "pregame_total": 85.0,
-        "score_rank": 8
+        "score_rank": 7
       },
       "team2": {
         "name": "Burrow my Dicker in my Strange Nabers til it Hurts",
@@ -7133,29 +7379,38 @@
             "name": "Cameron Dicker",
             "nfl_team": "LAC",
             "position": "K",
-            "score": 0.0,
-            "found": false,
+            "score": 2.0,
+            "found": true,
             "starter": false,
             "projected_points": 6.1,
             "nfl_opponent": "NE",
             "nfl_is_home": true,
             "kickoff": "2026-11-29T21:05:00+00:00",
             "game_final": true,
-            "on_bye": false
+            "on_bye": false,
+            "breakdown": {
+              "pat_made": 1,
+              "fg_1_29": 1
+            }
           },
           {
             "name": "Seattle Seahawks",
             "nfl_team": "SEA",
             "position": "D/ST",
-            "score": 0.0,
-            "found": false,
+            "score": 3.0,
+            "found": true,
             "starter": false,
             "projected_points": 6.6,
             "nfl_opponent": "SF",
             "nfl_is_home": false,
             "kickoff": "2026-11-29T21:25:00+00:00",
             "game_final": true,
-            "on_bye": false
+            "on_bye": false,
+            "breakdown": {
+              "points_allowed": 0,
+              "interceptions": 2,
+              "sacks": 1
+            }
           },
           {
             "name": "Pittsburgh Steelers",
@@ -7235,15 +7490,20 @@
             "name": "New England Patriots",
             "nfl_team": "NE",
             "position": "OL",
-            "score": 0.0,
-            "found": false,
+            "score": 2.0,
+            "found": true,
             "starter": false,
             "projected_points": 1.6,
             "nfl_opponent": "LAC",
             "nfl_is_home": false,
             "kickoff": "2026-11-29T21:05:00+00:00",
             "game_final": true,
-            "on_bye": false
+            "on_bye": false,
+            "breakdown": {
+              "passing_yards": 1,
+              "rushing_yards": 3,
+              "sacks_allowed": -2
+            }
           }
         ],
         "taxi_squad": [
@@ -7318,7 +7578,7 @@
         "win_probability": 0.99,
         "starters_remaining": 1,
         "pregame_total": 85.4,
-        "score_rank": 2
+        "score_rank": 3
       }
     },
     {
@@ -7422,15 +7682,19 @@
             "name": "Zach Charbonnet",
             "nfl_team": "SEA",
             "position": "RB",
-            "score": 0.0,
-            "found": false,
+            "score": 6.0,
+            "found": true,
             "starter": false,
             "projected_points": 6.9,
             "nfl_opponent": "SF",
             "nfl_is_home": false,
             "kickoff": "2026-11-29T21:25:00+00:00",
             "game_final": true,
-            "on_bye": false
+            "on_bye": false,
+            "breakdown": {
+              "rushing_yards": 5,
+              "receiving_yards": 1
+            }
           },
           {
             "name": "Emmett Johnson",
@@ -7533,15 +7797,19 @@
             "name": "Trey McBride",
             "nfl_team": "ARI",
             "position": "TE",
-            "score": 0.0,
-            "found": false,
+            "score": 12.0,
+            "found": true,
             "starter": true,
             "projected_points": 8.9,
             "nfl_opponent": "WAS",
             "nfl_is_home": true,
             "kickoff": "2026-11-29T21:25:00+00:00",
             "game_final": true,
-            "on_bye": false
+            "on_bye": false,
+            "breakdown": {
+              "receiving_yards": 6,
+              "touchdowns": 6
+            }
           },
           {
             "name": "Terrance Ferguson",
@@ -7635,15 +7903,21 @@
             "name": "New England Patriots",
             "nfl_team": "NE",
             "position": "D/ST",
-            "score": 0.0,
-            "found": false,
+            "score": 12.0,
+            "found": true,
             "starter": false,
             "projected_points": 6.6,
             "nfl_opponent": "LAC",
             "nfl_is_home": false,
             "kickoff": "2026-11-29T21:05:00+00:00",
             "game_final": true,
-            "on_bye": false
+            "on_bye": false,
+            "breakdown": {
+              "points_allowed": 4,
+              "interceptions": 2,
+              "fumble_recoveries": 4,
+              "sacks": 2
+            }
           },
           {
             "name": "Kevin O\u2019Connell",
@@ -7683,15 +7957,20 @@
             "name": "San Francisco 49ers",
             "nfl_team": "SF",
             "position": "OL",
-            "score": 0.0,
-            "found": false,
+            "score": 3.0,
+            "found": true,
             "starter": true,
             "projected_points": 1.6,
             "nfl_opponent": "SEA",
             "nfl_is_home": true,
             "kickoff": "2026-11-29T21:25:00+00:00",
             "game_final": true,
-            "on_bye": false
+            "on_bye": false,
+            "breakdown": {
+              "passing_yards": 2,
+              "rushing_yards": 2,
+              "sacks_allowed": -1
+            }
           },
           {
             "name": "Los Angeles Rams",
@@ -7759,11 +8038,11 @@
             }
           }
         ],
-        "total_score": 97.0,
+        "total_score": 112.0,
         "projection_ready": true,
-        "projected_total": 108.3,
+        "projected_total": 112.0,
         "win_probability": 0.99,
-        "starters_remaining": 2,
+        "starters_remaining": 0,
         "pregame_total": 89.6,
         "score_rank": 1
       },
@@ -7856,7 +8135,7 @@
             "nfl_team": "SF",
             "position": "RB",
             "score": 0.0,
-            "found": false,
+            "found": true,
             "starter": false,
             "projected_points": 5.2,
             "nfl_opponent": "SEA",
@@ -7930,15 +8209,18 @@
             "name": "Quentin Johnston",
             "nfl_team": "LAC",
             "position": "WR",
-            "score": 0.0,
-            "found": false,
+            "score": 2.0,
+            "found": true,
             "starter": false,
             "projected_points": 5.9,
             "nfl_opponent": "NE",
             "nfl_is_home": true,
             "kickoff": "2026-11-29T21:05:00+00:00",
             "game_final": true,
-            "on_bye": false
+            "on_bye": false,
+            "breakdown": {
+              "receiving_yards": 2
+            }
           },
           {
             "name": "Josh Downs",
@@ -8027,15 +8309,21 @@
             "name": "Eddy Pineiro",
             "nfl_team": "SF",
             "position": "K",
-            "score": 0.0,
-            "found": false,
+            "score": 4.0,
+            "found": true,
             "starter": false,
             "projected_points": 4.8,
             "nfl_opponent": "SEA",
             "nfl_is_home": true,
             "kickoff": "2026-11-29T21:25:00+00:00",
             "game_final": true,
-            "on_bye": false
+            "on_bye": false,
+            "breakdown": {
+              "pat_made": 2,
+              "fg_1_29": 1,
+              "fg_30_39": 2,
+              "fg_missed": -1
+            }
           },
           {
             "name": "Buffalo Bills",
@@ -8171,27 +8459,34 @@
             "name": "Bam Knight",
             "nfl_team": "ARI",
             "position": "RB",
-            "score": 0.0,
-            "found": false,
+            "score": 5.0,
+            "found": true,
             "projected_points": 9.5,
             "nfl_opponent": "WAS",
             "nfl_is_home": true,
             "kickoff": "2026-11-29T21:25:00+00:00",
             "game_final": true,
-            "on_bye": false
+            "on_bye": false,
+            "breakdown": {
+              "rushing_yards": 5
+            }
           },
           {
             "name": "Deebo Samuel",
             "nfl_team": "SF",
             "position": "WR",
-            "score": 0.0,
-            "found": false,
+            "score": 10.0,
+            "found": true,
             "projected_points": 6.2,
             "nfl_opponent": "SEA",
             "nfl_is_home": true,
             "kickoff": "2026-11-29T21:25:00+00:00",
             "game_final": true,
-            "on_bye": false
+            "on_bye": false,
+            "breakdown": {
+              "rushing_yards": 2,
+              "receiving_yards": 8
+            }
           },
           {
             "name": "Darren Waller",
@@ -8214,7 +8509,7 @@
         "win_probability": 0.01,
         "starters_remaining": 2,
         "pregame_total": 75.6,
-        "score_rank": 6
+        "score_rank": 8
       }
     },
     {
@@ -8246,15 +8541,20 @@
             "name": "Jayden Daniels",
             "nfl_team": "WAS",
             "position": "QB",
-            "score": 0.0,
-            "found": false,
+            "score": 6.0,
+            "found": true,
             "starter": false,
             "projected_points": 19.7,
             "nfl_opponent": "ARI",
             "nfl_is_home": false,
             "kickoff": "2026-11-29T21:25:00+00:00",
             "game_final": true,
-            "on_bye": false
+            "on_bye": false,
+            "breakdown": {
+              "passing_yards": 6,
+              "rushing_yards": 2,
+              "turnovers": -2
+            }
           },
           {
             "name": "C.J. Stroud",
@@ -8459,15 +8759,18 @@
             "name": "Eli Raridon",
             "nfl_team": "NE",
             "position": "TE",
-            "score": 0.0,
-            "found": false,
+            "score": 6.0,
+            "found": true,
             "starter": false,
             "projected_points": 4.3,
             "nfl_opponent": "LAC",
             "nfl_is_home": false,
             "kickoff": "2026-11-29T21:05:00+00:00",
             "game_final": true,
-            "on_bye": false
+            "on_bye": false,
+            "breakdown": {
+              "receiving_yards": 6
+            }
           },
           {
             "name": "Chase McLaughlin",
@@ -8560,15 +8863,20 @@
             "name": "Los Angeles Chargers",
             "nfl_team": "LAC",
             "position": "OL",
-            "score": 0.0,
-            "found": false,
+            "score": 1.0,
+            "found": true,
             "starter": false,
             "projected_points": 1.6,
             "nfl_opponent": "NE",
             "nfl_is_home": true,
             "kickoff": "2026-11-29T21:05:00+00:00",
             "game_final": true,
-            "on_bye": false
+            "on_bye": false,
+            "breakdown": {
+              "passing_yards": 1,
+              "rushing_yards": 2,
+              "sacks_allowed": -2
+            }
           },
           {
             "name": "Green Bay Packers",
@@ -8673,10 +8981,10 @@
         "total_score": 59.0,
         "projection_ready": true,
         "projected_total": 70.1,
-        "win_probability": 0.5354,
+        "win_probability": 0.99,
         "starters_remaining": 1,
         "pregame_total": 81.6,
-        "score_rank": 5
+        "score_rank": 6
       },
       "team2": {
         "name": "Austin Bowers",
@@ -8859,15 +9167,18 @@
             "name": "Antonio Williams",
             "nfl_team": "WAS",
             "position": "WR",
-            "score": 0.0,
-            "found": false,
+            "score": 3.0,
+            "found": true,
             "starter": true,
             "projected_points": 6.8,
             "nfl_opponent": "ARI",
             "nfl_is_home": false,
             "kickoff": "2026-11-29T21:25:00+00:00",
             "game_final": true,
-            "on_bye": false
+            "on_bye": false,
+            "breakdown": {
+              "receiving_yards": 3
+            }
           },
           {
             "name": "Brock Bowers",
@@ -8887,29 +9198,35 @@
             "name": "Chig Okonkwo",
             "nfl_team": "WAS",
             "position": "TE",
-            "score": 0.0,
-            "found": false,
+            "score": 2.0,
+            "found": true,
             "starter": false,
             "projected_points": 4.4,
             "nfl_opponent": "ARI",
             "nfl_is_home": false,
             "kickoff": "2026-11-29T21:25:00+00:00",
             "game_final": true,
-            "on_bye": false
+            "on_bye": false,
+            "breakdown": {
+              "receiving_yards": 2
+            }
           },
           {
             "name": "AJ Barner",
             "nfl_team": "SEA",
             "position": "TE",
-            "score": 0.0,
-            "found": false,
+            "score": 1.0,
+            "found": true,
             "starter": false,
             "projected_points": 4.3,
             "nfl_opponent": "SF",
             "nfl_is_home": false,
             "kickoff": "2026-11-29T21:25:00+00:00",
             "game_final": true,
-            "on_bye": false
+            "on_bye": false,
+            "breakdown": {
+              "receiving_yards": 1
+            }
           },
           {
             "name": "Tyler Loop",
@@ -9069,14 +9386,17 @@
             "name": "Rachaad White",
             "nfl_team": "WAS",
             "position": "RB",
-            "score": 0.0,
-            "found": false,
+            "score": 1.0,
+            "found": true,
             "projected_points": 9.0,
             "nfl_opponent": "ARI",
             "nfl_is_home": false,
             "kickoff": "2026-11-29T21:25:00+00:00",
             "game_final": true,
-            "on_bye": false
+            "on_bye": false,
+            "breakdown": {
+              "rushing_yards": 1
+            }
           },
           {
             "name": "Keon Coleman",
@@ -9105,11 +9425,11 @@
             "on_bye": false
           }
         ],
-        "total_score": 11.0,
+        "total_score": 14.0,
         "projection_ready": true,
-        "projected_total": 69.0,
-        "win_probability": 0.4646,
-        "starters_remaining": 5,
+        "projected_total": 43.4,
+        "win_probability": 0.01,
+        "starters_remaining": 3,
         "pregame_total": 80.6,
         "score_rank": 10
       }
