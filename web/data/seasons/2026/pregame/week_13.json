@@ -150,47 +150,7 @@
           "tags": []
         }
       ],
-      "revenge": [
-        {
-          "id": "pre_revenge",
-          "category": "player",
-          "subjects": [
-            "RPA",
-            "AST"
-          ],
-          "template": "Aaron Jones faces former team {team:AST} (63 starts, 686 points there, 2020-2025).",
-          "notability": 0.6,
-          "tags": [
-            "bench"
-          ]
-        },
-        {
-          "id": "pre_revenge",
-          "category": "player",
-          "subjects": [
-            "RPA",
-            "AST"
-          ],
-          "template": "Stefon Diggs faces former team {team:AST} (50 starts, 512 points there, 2021-2025). Averages 11 in 3 starts against them.",
-          "notability": 0.6,
-          "tags": [
-            "bench"
-          ]
-        },
-        {
-          "id": "pre_revenge",
-          "category": "player",
-          "subjects": [
-            "RPA",
-            "AST"
-          ],
-          "template": "Tyler Higbee faces former team {team:AST} (28 starts, 90 points there, 2020-2025).",
-          "notability": 0.59,
-          "tags": [
-            "bench"
-          ]
-        }
-      ],
+      "revenge": [],
       "records": [],
       "milestones": [],
       "series": {
@@ -331,6 +291,23 @@
           }
         },
         {
+          "id": "pre_player_hot",
+          "category": "player",
+          "subjects": [
+            "S/T"
+          ],
+          "template": "Jahmyr Gibbs has scored 20+ in 3 straight starts.",
+          "notability": 0.55,
+          "tags": [],
+          "check": {
+            "type": "player_points",
+            "team": "S/T",
+            "player": "Jahmyr Gibbs",
+            "position": "RB",
+            "min": 20
+          }
+        },
+        {
           "id": "pre_standings_top",
           "category": "team",
           "subjects": [
@@ -350,6 +327,26 @@
           ],
           "template": "A rematch of the 2025 Semi-Finals, which {team:S/T} won 88-72.",
           "notability": 0.5,
+          "tags": []
+        },
+        {
+          "id": "pre_player_leader",
+          "category": "player",
+          "subjects": [
+            "S/T"
+          ],
+          "template": "Jahmyr Gibbs leads all QPFL RB starters this season with 270 points.",
+          "notability": 0.45,
+          "tags": []
+        },
+        {
+          "id": "pre_player_leader",
+          "category": "player",
+          "subjects": [
+            "S/T"
+          ],
+          "template": "Trey McBride leads all QPFL TE starters this season with 107 points.",
+          "notability": 0.45,
           "tags": []
         },
         {
@@ -402,7 +399,29 @@
         }
       ],
       "revenge": [],
-      "records": [],
+      "records": [
+        {
+          "id": "pre_record_season",
+          "category": "player",
+          "subjects": [
+            "S/T"
+          ],
+          "template": "Jahmyr Gibbs is 5 points behind Dalvin Cook (2020) for 5th in single-season RB points, with 17.4 projected this week.",
+          "notability": 0.6,
+          "tags": [
+            "season",
+            "player-season-most-points-rb"
+          ],
+          "check": {
+            "type": "player_points",
+            "team": "S/T",
+            "player": "Jahmyr Gibbs",
+            "position": "RB",
+            "min": 5.0,
+            "over": true
+          }
+        }
+      ],
       "milestones": [
         {
           "id": "pre_milestone_owner_wins",
@@ -508,5 +527,5 @@
     "AST": "Anagh",
     "WJK": "Bill"
   },
-  "generated_at": "2026-12-01T06:25:24.723740+00:00"
+  "generated_at": "2026-12-01T13:51:34.079169+00:00"
 }
