@@ -231,10 +231,15 @@
             "WJK"
           ],
           "template": "DJ Moore faces former team {team:WJK} (64 starts, 573 points there, 2020-2026).",
-          "notability": 0.6,
+          "notability": 0.7,
           "tags": [
-            "bench"
-          ]
+            "starter"
+          ],
+          "check": {
+            "type": "win",
+            "team": "CGK",
+            "expect": true
+          }
         }
       ],
       "records": [],
@@ -252,6 +257,22 @@
             "type": "win",
             "team": "CGK",
             "expect": true
+          }
+        },
+        {
+          "id": "pre_milestone_starts",
+          "category": "player",
+          "subjects": [
+            "CGK"
+          ],
+          "template": "James Cook III is set for career start 50.",
+          "notability": 0.35,
+          "tags": [],
+          "check": {
+            "type": "player_start",
+            "team": "CGK",
+            "player": "James Cook III",
+            "position": "RB"
           }
         }
       ],
@@ -554,5 +575,5 @@
     "AST": "Anagh",
     "WJK": "Bill"
   },
-  "generated_at": "2026-12-01T19:24:58.186828+00:00"
+  "generated_at": "2026-12-01T19:30:25.926188+00:00"
 }
