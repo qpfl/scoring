@@ -13,6 +13,32 @@
       "bench_blunders": [
         {
           "season": 2026,
+          "week": 12,
+          "week_label": "Week 12",
+          "team": "S/T",
+          "team_name": "Drunk Darts Don't Count",
+          "owner_code": "S/T",
+          "owner": "Spencer Yoder & Tim Grazier",
+          "opponent": "AST",
+          "score": 112,
+          "opponent_score": 82,
+          "benched": {
+            "player": "Cam Ward",
+            "position": "QB",
+            "profile_key": "cam ward"
+          },
+          "benched_score": 26,
+          "started": {
+            "player": "Bo Nix",
+            "position": "QB",
+            "profile_key": "bo nix"
+          },
+          "started_score": -8,
+          "margin": 34,
+          "flipped": false
+        },
+        {
+          "season": 2026,
           "week": 10,
           "week_label": "Week 10",
           "team": "J/J",
@@ -61,6 +87,32 @@
           },
           "started_score": 2,
           "margin": 29,
+          "flipped": false
+        },
+        {
+          "season": 2026,
+          "week": 12,
+          "week_label": "Week 12",
+          "team": "CWR",
+          "team_name": "Ladds with Little Johnsons",
+          "owner_code": "CWR",
+          "owner": "Redacted Reardon & Jack Reardon",
+          "opponent": "GSA",
+          "score": 71,
+          "opponent_score": 49,
+          "benched": {
+            "player": "Jonathan Taylor",
+            "position": "RB",
+            "profile_key": "jonathan taylor"
+          },
+          "benched_score": 29,
+          "started": {
+            "player": "Breece Hall",
+            "position": "RB",
+            "profile_key": "breece hall"
+          },
+          "started_score": 2,
+          "margin": 27,
           "flipped": false
         },
         {
@@ -218,58 +270,6 @@
           "started_score": 9,
           "margin": 23,
           "flipped": false
-        },
-        {
-          "season": 2026,
-          "week": 1,
-          "week_label": "Week 1",
-          "team": "GSA",
-          "team_name": "Extra CroMahomes",
-          "owner_code": "GSA",
-          "owner": "Griff",
-          "opponent": "J/J",
-          "score": 108,
-          "opponent_score": 91,
-          "benched": {
-            "player": "Jalen Coker",
-            "position": "WR",
-            "profile_key": "jalen coker"
-          },
-          "benched_score": 25,
-          "started": {
-            "player": "A.J. Brown",
-            "position": "WR",
-            "profile_key": "a j brown"
-          },
-          "started_score": 2,
-          "margin": 23,
-          "flipped": false
-        },
-        {
-          "season": 2026,
-          "week": 1,
-          "week_label": "Week 1",
-          "team": "AST",
-          "team_name": "If You Ain't First You're Last",
-          "owner_code": "AST",
-          "owner": "Anagh",
-          "opponent": "CGK",
-          "score": 80,
-          "opponent_score": 89,
-          "benched": {
-            "player": "David Montgomery",
-            "position": "RB",
-            "profile_key": "david montgomery"
-          },
-          "benched_score": 25,
-          "started": {
-            "player": "Tony Pollard",
-            "position": "RB",
-            "profile_key": "tony pollard"
-          },
-          "started_score": 3,
-          "margin": 22,
-          "flipped": true
         }
       ],
       "bench_mvps": [
@@ -278,48 +278,64 @@
           "position": "QB",
           "profile_key": "c j stroud",
           "season": 2026,
-          "points": 215,
-          "games": 9
+          "points": 242,
+          "games": 10
         },
         {
           "player": "Tyler Shough",
           "position": "QB",
           "profile_key": "tyler shough",
           "season": 2026,
-          "points": 194,
-          "games": 9
-        },
-        {
-          "player": "Jared Goff",
-          "position": "QB",
-          "profile_key": "jared goff",
-          "season": 2026,
-          "points": 142,
-          "games": 6
-        },
-        {
-          "player": "Matthew Stafford",
-          "position": "QB",
-          "profile_key": "matthew stafford",
-          "season": 2026,
-          "points": 132,
-          "games": 6
-        },
-        {
-          "player": "Cam Ward",
-          "position": "QB",
-          "profile_key": "cam ward",
-          "season": 2026,
-          "points": 131,
-          "games": 9
+          "points": 208,
+          "games": 10
         },
         {
           "player": "Javonte Williams",
           "position": "RB",
           "profile_key": "javonte williams",
           "season": 2026,
-          "points": 130,
+          "points": 160,
+          "games": 10
+        },
+        {
+          "player": "Jared Goff",
+          "position": "QB",
+          "profile_key": "jared goff",
+          "season": 2026,
+          "points": 159,
+          "games": 7
+        },
+        {
+          "player": "Cam Ward",
+          "position": "QB",
+          "profile_key": "cam ward",
+          "season": 2026,
+          "points": 157,
+          "games": 10
+        },
+        {
+          "player": "Matthew Stafford",
+          "position": "QB",
+          "profile_key": "matthew stafford",
+          "season": 2026,
+          "points": 135,
+          "games": 7
+        },
+        {
+          "player": "Rhamondre Stevenson",
+          "position": "RB",
+          "profile_key": "rhamondre stevenson",
+          "season": 2026,
+          "points": 115,
           "games": 9
+        },
+        {
+          "player": "Jayden Daniels",
+          "position": "QB",
+          "profile_key": "jayden daniels",
+          "season": 2026,
+          "points": 114,
+          "games": 7
         },
         {
           "player": "Justin Herbert",
@@ -330,28 +346,12 @@
           "games": 9
         },
         {
-          "player": "Jayden Daniels",
-          "position": "QB",
-          "profile_key": "jayden daniels",
-          "season": 2026,
-          "points": 108,
-          "games": 6
-        },
-        {
           "player": "Trevor Lawrence",
           "position": "QB",
           "profile_key": "trevor lawrence",
           "season": 2026,
           "points": 103,
           "games": 5
-        },
-        {
-          "player": "Malik Willis",
-          "position": "QB",
-          "profile_key": "malik willis",
-          "season": 2026,
-          "points": 91,
-          "games": 7
         }
       ],
       "bench_games": [
@@ -370,6 +370,22 @@
           "position": "QB",
           "profile_key": "c j stroud",
           "points": 45
+        },
+        {
+          "season": 2026,
+          "week": 12,
+          "week_label": "Week 12",
+          "team": "CWR",
+          "team_name": "Ladds with Little Johnsons",
+          "owner_code": "CWR",
+          "owner": "Redacted Reardon & Jack Reardon",
+          "opponent": "GSA",
+          "score": 71,
+          "opponent_score": 49,
+          "player": "Rhamondre Stevenson",
+          "position": "RB",
+          "profile_key": "rhamondre stevenson",
+          "points": 37
         },
         {
           "season": 2026,
@@ -498,25 +514,41 @@
           "position": "QB",
           "profile_key": "drake maye",
           "points": 31
-        },
-        {
-          "season": 2026,
-          "week": 3,
-          "week_label": "Week 3",
-          "team": "AYP",
-          "team_name": "Tuten my a**hole",
-          "owner_code": "AYP",
-          "owner": "Arnav",
-          "opponent": "RPA",
-          "score": 46,
-          "opponent_score": 94,
-          "player": "Sam Darnold",
-          "position": "QB",
-          "profile_key": "sam darnold",
-          "points": 31
         }
       ],
       "ghost_starters": [
+        {
+          "season": 2026,
+          "week": 12,
+          "week_label": "Week 12",
+          "team": "S/T",
+          "team_name": "Drunk Darts Don't Count",
+          "owner_code": "S/T",
+          "owner": "Spencer Yoder & Tim Grazier",
+          "opponent": "AST",
+          "score": 112,
+          "opponent_score": 82,
+          "player": "Bo Nix",
+          "position": "QB",
+          "profile_key": "bo nix",
+          "points": -8
+        },
+        {
+          "season": 2026,
+          "week": 12,
+          "week_label": "Week 12",
+          "team": "SLS",
+          "team_name": "Burrow my Dicker in my Strange Nabers til it Hurts",
+          "owner_code": "SLS",
+          "owner": "Stephen",
+          "opponent": "CGK",
+          "score": 121,
+          "opponent_score": 52,
+          "player": "Colston Loveland",
+          "position": "TE",
+          "profile_key": "colston loveland",
+          "points": -2
+        },
         {
           "season": 2026,
           "week": 8,
@@ -548,6 +580,54 @@
           "position": "QB",
           "profile_key": "tyler shough",
           "points": -1
+        },
+        {
+          "season": 2026,
+          "week": 12,
+          "week_label": "Week 12",
+          "team": "GSA",
+          "team_name": "There is no Warren Ba Sing Se",
+          "owner_code": "GSA",
+          "owner": "Griff",
+          "opponent": "CWR",
+          "score": 49,
+          "opponent_score": 71,
+          "player": "Saquon Barkley",
+          "position": "RB",
+          "profile_key": "saquon barkley",
+          "points": 0
+        },
+        {
+          "season": 2026,
+          "week": 12,
+          "week_label": "Week 12",
+          "team": "CWR",
+          "team_name": "Ladds with Little Johnsons",
+          "owner_code": "CWR",
+          "owner": "Redacted Reardon & Jack Reardon",
+          "opponent": "GSA",
+          "score": 71,
+          "opponent_score": 49,
+          "player": "Brian Thomas Jr.",
+          "position": "WR",
+          "profile_key": "brian thomas",
+          "points": 0
+        },
+        {
+          "season": 2026,
+          "week": 12,
+          "week_label": "Week 12",
+          "team": "J/J",
+          "team_name": "Sydney Sweeney has Great Jean(ty)s",
+          "owner_code": "JDK",
+          "owner": "Joe Kuhl & Censored Ward",
+          "opponent": "WJK",
+          "score": 69,
+          "opponent_score": 59,
+          "player": "Tucker Kraft",
+          "position": "TE",
+          "profile_key": "tucker kraft",
+          "points": 0
         },
         {
           "season": 2026,
@@ -596,89 +676,41 @@
           "position": "TE",
           "profile_key": "tucker kraft",
           "points": 0
-        },
-        {
-          "season": 2026,
-          "week": 8,
-          "week_label": "Week 8",
-          "team": "CGK",
-          "team_name": "2 Billion Dollar Pitts",
-          "owner_code": "CGK",
-          "owner": "Connor Kaminska",
-          "opponent": "AYP",
-          "score": 71,
-          "opponent_score": 89,
-          "player": "Zay Flowers",
-          "position": "WR",
-          "profile_key": "zay flowers",
-          "points": 0
-        },
-        {
-          "season": 2026,
-          "week": 8,
-          "week_label": "Week 8",
-          "team": "CGK",
-          "team_name": "2 Billion Dollar Pitts",
-          "owner_code": "CGK",
-          "owner": "Connor Kaminska",
-          "opponent": "AYP",
-          "score": 71,
-          "opponent_score": 89,
-          "player": "Kyle Pitts",
-          "position": "TE",
-          "profile_key": "kyle pitts",
-          "points": 0
-        },
-        {
-          "season": 2026,
-          "week": 8,
-          "week_label": "Week 8",
-          "team": "CWR",
-          "team_name": "Ladds with Little Johnsons",
-          "owner_code": "CWR",
-          "owner": "Redacted Reardon & Jack Reardon",
-          "opponent": "S/T",
-          "score": 29,
-          "opponent_score": 100,
-          "player": "Lamar Jackson",
-          "position": "QB",
-          "profile_key": "lamar jackson",
-          "points": 0
-        },
-        {
-          "season": 2026,
-          "week": 8,
-          "week_label": "Week 8",
-          "team": "CWR",
-          "team_name": "Ladds with Little Johnsons",
-          "owner_code": "CWR",
-          "owner": "Redacted Reardon & Jack Reardon",
-          "opponent": "S/T",
-          "score": 29,
-          "opponent_score": 100,
-          "player": "Drake London",
-          "position": "WR",
-          "profile_key": "drake london",
-          "points": 0
-        },
-        {
-          "season": 2026,
-          "week": 8,
-          "week_label": "Week 8",
-          "team": "SLS",
-          "team_name": "Burrow my Dicker in my Strange Nabers til it Hurts",
-          "owner_code": "SLS",
-          "owner": "Stephen",
-          "opponent": "J/J",
-          "score": 141,
-          "opponent_score": 107,
-          "player": "Will Reichard",
-          "position": "K",
-          "profile_key": "will reichard",
-          "points": 0
         }
       ],
       "unavailable_starters": [
+        {
+          "season": 2026,
+          "week": 12,
+          "week_label": "Week 12",
+          "team": "WJK",
+          "team_name": "Austin Bowers",
+          "owner_code": "WJK",
+          "owner": "Bill",
+          "opponent": "J/J",
+          "score": 59,
+          "opponent_score": 69,
+          "player": "Brock Purdy",
+          "position": "QB",
+          "profile_key": "brock purdy",
+          "reason": "out"
+        },
+        {
+          "season": 2026,
+          "week": 12,
+          "week_label": "Week 12",
+          "team": "WJK",
+          "team_name": "Austin Bowers",
+          "owner_code": "WJK",
+          "owner": "Bill",
+          "opponent": "J/J",
+          "score": 59,
+          "opponent_score": 69,
+          "player": "Brock Bowers",
+          "position": "TE",
+          "profile_key": "brock bowers",
+          "reason": "game_day_inactive"
+        },
         {
           "season": 2026,
           "week": 11,
@@ -806,38 +838,6 @@
           "position": "RB",
           "profile_key": "kyle monangai",
           "reason": "out"
-        },
-        {
-          "season": 2026,
-          "week": 7,
-          "week_label": "Week 7",
-          "team": "AST",
-          "team_name": "If You Ain't First You're Last",
-          "owner_code": "AST",
-          "owner": "Anagh",
-          "opponent": "WJK",
-          "score": 87,
-          "opponent_score": 76,
-          "player": "Fernando Mendoza",
-          "position": "QB",
-          "profile_key": "fernando mendoza",
-          "reason": "backup"
-        },
-        {
-          "season": 2026,
-          "week": 5,
-          "week_label": "Week 5",
-          "team": "AYP",
-          "team_name": "Tuten my a**hole",
-          "owner_code": "AYP",
-          "owner": "Arnav",
-          "opponent": "AST",
-          "score": 97,
-          "opponent_score": 60,
-          "player": "Kyle Monangai",
-          "position": "RB",
-          "profile_key": "kyle monangai",
-          "reason": "out"
         }
       ],
       "unavailable_counts": [
@@ -850,17 +850,17 @@
         },
         {
           "season": 2026,
+          "owner_code": "WJK",
+          "owner": "Bill",
+          "team": "WJK",
+          "count": 4
+        },
+        {
+          "season": 2026,
           "owner_code": "AYP",
           "owner": "Arnav",
           "team": "AYP",
           "count": 3
-        },
-        {
-          "season": 2026,
-          "owner_code": "WJK",
-          "owner": "Bill",
-          "team": "WJK",
-          "count": 2
         },
         {
           "season": 2026,
@@ -991,8 +991,8 @@
           "owner": "Arnav",
           "team": "AYP",
           "count": 2,
-          "games": 11,
-          "rate": 0.182
+          "games": 12,
+          "rate": 0.167
         },
         {
           "season": 2026,
@@ -1000,8 +1000,8 @@
           "owner": "Joe Kuhl & Censored Ward",
           "team": "J/J",
           "count": 1,
-          "games": 11,
-          "rate": 0.091
+          "games": 12,
+          "rate": 0.083
         },
         {
           "season": 2026,
@@ -1009,8 +1009,8 @@
           "owner": "Redacted Reardon & Jack Reardon",
           "team": "CWR",
           "count": 1,
-          "games": 11,
-          "rate": 0.091
+          "games": 12,
+          "rate": 0.083
         },
         {
           "season": 2026,
@@ -1018,8 +1018,8 @@
           "owner": "Ryan A.",
           "team": "RPA",
           "count": 1,
-          "games": 11,
-          "rate": 0.091
+          "games": 12,
+          "rate": 0.083
         },
         {
           "season": 2026,
@@ -1027,7 +1027,7 @@
           "owner": "Anagh",
           "team": "AST",
           "count": 0,
-          "games": 11,
+          "games": 12,
           "rate": 0.0
         },
         {
@@ -1036,7 +1036,7 @@
           "owner": "Bill",
           "team": "WJK",
           "count": 0,
-          "games": 11,
+          "games": 12,
           "rate": 0.0
         },
         {
@@ -1045,7 +1045,7 @@
           "owner": "Connor Kaminska",
           "team": "CGK",
           "count": 0,
-          "games": 11,
+          "games": 12,
           "rate": 0.0
         },
         {
@@ -1054,7 +1054,7 @@
           "owner": "Griff",
           "team": "GSA",
           "count": 0,
-          "games": 11,
+          "games": 12,
           "rate": 0.0
         },
         {
@@ -1063,7 +1063,7 @@
           "owner": "Spencer Yoder & Tim Grazier",
           "team": "S/T",
           "count": 0,
-          "games": 11,
+          "games": 12,
           "rate": 0.0
         },
         {
@@ -1072,7 +1072,7 @@
           "owner": "Stephen",
           "team": "SLS",
           "count": 0,
-          "games": 11,
+          "games": 12,
           "rate": 0.0
         }
       ]
@@ -6971,6 +6971,32 @@
         "flipped": true
       },
       {
+        "season": 2026,
+        "week": 12,
+        "week_label": "Week 12",
+        "team": "S/T",
+        "team_name": "Drunk Darts Don't Count",
+        "owner_code": "S/T",
+        "owner": "Spencer Yoder & Tim Grazier",
+        "opponent": "AST",
+        "score": 112,
+        "opponent_score": 82,
+        "benched": {
+          "player": "Cam Ward",
+          "position": "QB",
+          "profile_key": "cam ward"
+        },
+        "benched_score": 26,
+        "started": {
+          "player": "Bo Nix",
+          "position": "QB",
+          "profile_key": "bo nix"
+        },
+        "started_score": -8,
+        "margin": 34,
+        "flipped": false
+      },
+      {
         "season": 2025,
         "week": 16,
         "week_label": "Semi-Finals",
@@ -7125,32 +7151,6 @@
         "started_score": 1,
         "margin": 30,
         "flipped": false
-      },
-      {
-        "season": 2020,
-        "week": 14,
-        "week_label": "Week 14",
-        "team": "MPA",
-        "team_name": "KiloCorp",
-        "owner_code": "MPA",
-        "owner": "Miles",
-        "opponent": "GSA",
-        "score": 45,
-        "opponent_score": 101,
-        "benched": {
-          "player": "Baker Mayfield",
-          "position": "QB",
-          "profile_key": "baker mayfield"
-        },
-        "benched_score": 33,
-        "started": {
-          "player": "Daniel Jones",
-          "position": "QB",
-          "profile_key": "daniel jones"
-        },
-        "started_score": 3,
-        "margin": 30,
-        "flipped": false
       }
     ],
     "bench_mvps": [
@@ -7166,8 +7166,8 @@
         "player": "Baker Mayfield",
         "position": "QB",
         "profile_key": "baker mayfield",
-        "points": 1329,
-        "games": 68,
+        "points": 1345,
+        "games": 69,
         "seasons": 6
       },
       {
@@ -7182,8 +7182,8 @@
         "player": "Jared Goff",
         "position": "QB",
         "profile_key": "jared goff",
-        "points": 1208,
-        "games": 61,
+        "points": 1225,
+        "games": 62,
         "seasons": 6
       },
       {
@@ -7214,8 +7214,8 @@
         "player": "Matthew Stafford",
         "position": "QB",
         "profile_key": "matthew stafford",
-        "points": 847,
-        "games": 44,
+        "points": 850,
+        "games": 45,
         "seasons": 7
       },
       {
@@ -7399,6 +7399,22 @@
     ],
     "ghost_starters": [
       {
+        "season": 2026,
+        "week": 12,
+        "week_label": "Week 12",
+        "team": "S/T",
+        "team_name": "Drunk Darts Don't Count",
+        "owner_code": "S/T",
+        "owner": "Spencer Yoder & Tim Grazier",
+        "opponent": "AST",
+        "score": 112,
+        "opponent_score": 82,
+        "player": "Bo Nix",
+        "position": "QB",
+        "profile_key": "bo nix",
+        "points": -8
+      },
+      {
         "season": 2025,
         "week": 6,
         "week_label": "Week 6",
@@ -7480,6 +7496,22 @@
       },
       {
         "season": 2026,
+        "week": 12,
+        "week_label": "Week 12",
+        "team": "SLS",
+        "team_name": "Burrow my Dicker in my Strange Nabers til it Hurts",
+        "owner_code": "SLS",
+        "owner": "Stephen",
+        "opponent": "CGK",
+        "score": 121,
+        "opponent_score": 52,
+        "player": "Colston Loveland",
+        "position": "TE",
+        "profile_key": "colston loveland",
+        "points": -2
+      },
+      {
+        "season": 2026,
         "week": 8,
         "week_label": "Week 8",
         "team": "CGK",
@@ -7525,41 +7557,41 @@
         "position": "QB",
         "profile_key": "spencer rattler",
         "points": -2
-      },
-      {
-        "season": 2022,
-        "week": 16,
-        "week_label": "Semi-Finals",
-        "team": "WJK",
-        "team_name": "Fantasy Football with Chinese Characteristics",
-        "owner_code": "WJK",
-        "owner": "Bill",
-        "opponent": "RPA",
-        "score": 58,
-        "opponent_score": 116,
-        "player": "Nick Folk",
-        "position": "K",
-        "profile_key": "nick folk",
-        "points": -2
-      },
-      {
-        "season": 2021,
-        "week": 11,
-        "week_label": "Week 11",
-        "team": "AYP",
-        "team_name": "The QPFL Affirmative Action Policy",
-        "owner_code": "AYP",
-        "owner": "Arnav",
-        "opponent": "JRW",
-        "score": 104,
-        "opponent_score": 39,
-        "player": "Younghoe Koo",
-        "position": "K",
-        "profile_key": "younghoe koo",
-        "points": -2
       }
     ],
     "unavailable_starters": [
+      {
+        "season": 2026,
+        "week": 12,
+        "week_label": "Week 12",
+        "team": "WJK",
+        "team_name": "Austin Bowers",
+        "owner_code": "WJK",
+        "owner": "Bill",
+        "opponent": "J/J",
+        "score": 59,
+        "opponent_score": 69,
+        "player": "Brock Purdy",
+        "position": "QB",
+        "profile_key": "brock purdy",
+        "reason": "out"
+      },
+      {
+        "season": 2026,
+        "week": 12,
+        "week_label": "Week 12",
+        "team": "WJK",
+        "team_name": "Austin Bowers",
+        "owner_code": "WJK",
+        "owner": "Bill",
+        "opponent": "J/J",
+        "score": 59,
+        "opponent_score": 69,
+        "player": "Brock Bowers",
+        "position": "TE",
+        "profile_key": "brock bowers",
+        "reason": "game_day_inactive"
+      },
       {
         "season": 2026,
         "week": 11,
@@ -7687,38 +7719,6 @@
         "position": "RB",
         "profile_key": "kyle monangai",
         "reason": "out"
-      },
-      {
-        "season": 2026,
-        "week": 7,
-        "week_label": "Week 7",
-        "team": "AST",
-        "team_name": "If You Ain't First You're Last",
-        "owner_code": "AST",
-        "owner": "Anagh",
-        "opponent": "WJK",
-        "score": 87,
-        "opponent_score": 76,
-        "player": "Fernando Mendoza",
-        "position": "QB",
-        "profile_key": "fernando mendoza",
-        "reason": "backup"
-      },
-      {
-        "season": 2026,
-        "week": 5,
-        "week_label": "Week 5",
-        "team": "AYP",
-        "team_name": "Tuten my a**hole",
-        "owner_code": "AYP",
-        "owner": "Arnav",
-        "opponent": "AST",
-        "score": 97,
-        "opponent_score": 60,
-        "player": "Kyle Monangai",
-        "position": "RB",
-        "profile_key": "kyle monangai",
-        "reason": "out"
       }
     ],
     "unavailable_counts": [
@@ -7726,7 +7726,7 @@
         "owner_code": "WJK",
         "owner": "Bill",
         "team": "WJK",
-        "count": 12,
+        "count": 14,
         "seasons": 6
       },
       {
@@ -7951,8 +7951,8 @@
         "owner": "Redacted Reardon & Jack Reardon",
         "team": "CWR",
         "count": 5,
-        "games": 109,
-        "rate": 0.046,
+        "games": 110,
+        "rate": 0.045,
         "seasons": 7
       },
       {
@@ -7960,8 +7960,8 @@
         "owner": "Arnav",
         "team": "AYP",
         "count": 4,
-        "games": 109,
-        "rate": 0.037,
+        "games": 110,
+        "rate": 0.036,
         "seasons": 7
       },
       {
@@ -7969,7 +7969,7 @@
         "owner": "Joe Kuhl & Censored Ward",
         "team": "J/J",
         "count": 3,
-        "games": 76,
+        "games": 77,
         "rate": 0.039,
         "seasons": 5
       },
@@ -7978,8 +7978,8 @@
         "owner": "Ryan A.",
         "team": "RPA",
         "count": 3,
-        "games": 92,
-        "rate": 0.033,
+        "games": 93,
+        "rate": 0.032,
         "seasons": 6
       },
       {
@@ -8005,8 +8005,8 @@
         "owner": "Spencer Yoder & Tim Grazier",
         "team": "S/T",
         "count": 2,
-        "games": 78,
-        "rate": 0.026,
+        "games": 79,
+        "rate": 0.025,
         "seasons": 5
       },
       {
@@ -8014,7 +8014,7 @@
         "owner": "Connor Kaminska",
         "team": "CGK",
         "count": 2,
-        "games": 111,
+        "games": 112,
         "rate": 0.018,
         "seasons": 7
       },
@@ -8023,7 +8023,7 @@
         "owner": "Stephen",
         "team": "SLS",
         "count": 1,
-        "games": 79,
+        "games": 80,
         "rate": 0.013,
         "seasons": 5
       },
@@ -8032,11 +8032,11 @@
         "owner": "Bill",
         "team": "WJK",
         "count": 1,
-        "games": 106,
+        "games": 107,
         "rate": 0.009,
         "seasons": 7
       }
     ]
   },
-  "updated_at": "2026-11-24T05:55:50.620381+00:00"
+  "updated_at": "2026-12-01T06:25:19.079346+00:00"
 }

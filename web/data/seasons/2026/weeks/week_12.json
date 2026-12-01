@@ -1,6 +1,6 @@
 {
   "week": 12,
-  "scored_at": "2026-11-30T22:45:28.288778+00:00",
+  "scored_at": "2026-12-01T06:25:12.963247+00:00",
   "teams": [
     {
       "name": "2 Billion Dollar Pitts",
@@ -30,15 +30,21 @@
           "name": "Baker Mayfield",
           "nfl_team": "TB",
           "position": "QB",
-          "score": 0.0,
-          "found": false,
+          "score": 16.0,
+          "found": true,
           "starter": false,
           "projected_points": 12.7,
           "nfl_opponent": "CAR",
           "nfl_is_home": true,
           "kickoff": "2026-12-01T01:15:00+00:00",
-          "game_final": false,
-          "on_bye": false
+          "game_final": true,
+          "on_bye": false,
+          "breakdown": {
+            "passing_yards": 12,
+            "rushing_yards": 2,
+            "touchdowns": 6,
+            "turnovers": -4
+          }
         },
         {
           "name": "Michael Penix Jr.",
@@ -476,10 +482,10 @@
       "avatar": "images/avatars/CGK/2026-w1.png",
       "projection_ready": true,
       "projected_total": 52.0,
-      "win_probability": 0.01,
+      "win_probability": 0.0,
       "starters_remaining": 0,
       "pregame_total": 85.0,
-      "score_rank": 7
+      "score_rank": 9
     },
     {
       "name": "Drunk Darts Don't Count",
@@ -941,10 +947,10 @@
       "total_score": 112.0,
       "projection_ready": true,
       "projected_total": 112.0,
-      "win_probability": 0.99,
+      "win_probability": 1.0,
       "starters_remaining": 0,
       "pregame_total": 89.6,
-      "score_rank": 1
+      "score_rank": 2
     },
     {
       "name": "Ladds with Little Johnsons",
@@ -1368,11 +1374,11 @@
           "position": "QB",
           "score": 0.0,
           "found": false,
-          "projected_points": 0.0,
+          "projected_points": 17.9,
           "nfl_opponent": "CAR",
           "nfl_is_home": true,
           "kickoff": "2026-12-01T01:15:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false,
           "unavailable_reason": "backup"
         },
@@ -1437,7 +1443,7 @@
       "win_probability": 1.0,
       "starters_remaining": 0,
       "pregame_total": 83.1,
-      "score_rank": 5
+      "score_rank": 6
     },
     {
       "name": "Burrow my Dicker in my Strange Nabers til it Hurts",
@@ -1497,15 +1503,20 @@
           "name": "Bucky Irving",
           "nfl_team": "TB",
           "position": "RB",
-          "score": 0.0,
-          "found": false,
+          "score": 27.0,
+          "found": true,
           "starter": true,
           "projected_points": 13.8,
           "nfl_opponent": "CAR",
           "nfl_is_home": true,
           "kickoff": "2026-12-01T01:15:00+00:00",
-          "game_final": false,
-          "on_bye": false
+          "game_final": true,
+          "on_bye": false,
+          "breakdown": {
+            "rushing_yards": 14,
+            "receiving_yards": 1,
+            "touchdowns": 12
+          }
         },
         {
           "name": "Blake Corum",
@@ -1912,14 +1923,14 @@
           }
         }
       ],
-      "total_score": 94.0,
+      "total_score": 121.0,
       "avatar": "images/avatars/SLS/2026-w0.png",
       "projection_ready": true,
-      "projected_total": 108.4,
-      "win_probability": 0.99,
-      "starters_remaining": 1,
+      "projected_total": 121.0,
+      "win_probability": 1.0,
+      "starters_remaining": 0,
       "pregame_total": 85.4,
-      "score_rank": 3
+      "score_rank": 1
     },
     {
       "name": "If You Ain't First You're Last",
@@ -1945,15 +1956,19 @@
           "name": "Bryce Young",
           "nfl_team": "CAR",
           "position": "QB",
-          "score": 0.0,
-          "found": false,
+          "score": 24.0,
+          "found": true,
           "starter": true,
           "projected_points": 16.8,
           "nfl_opponent": "TB",
           "nfl_is_home": false,
           "kickoff": "2026-12-01T01:15:00+00:00",
-          "game_final": false,
-          "on_bye": false
+          "game_final": true,
+          "on_bye": false,
+          "breakdown": {
+            "passing_yards": 12,
+            "touchdowns": 12
+          }
         },
         {
           "name": "Fernando Mendoza",
@@ -2060,15 +2075,18 @@
           "name": "Tetairoa McMillan",
           "nfl_team": "CAR",
           "position": "WR",
-          "score": 0.0,
-          "found": false,
+          "score": 7.0,
+          "found": true,
           "starter": true,
           "projected_points": 6.5,
           "nfl_opponent": "TB",
           "nfl_is_home": false,
           "kickoff": "2026-12-01T01:15:00+00:00",
-          "game_final": false,
-          "on_bye": false
+          "game_final": true,
+          "on_bye": false,
+          "breakdown": {
+            "receiving_yards": 7
+          }
         },
         {
           "name": "Jayden Reed",
@@ -2372,24 +2390,27 @@
           "name": "Darren Waller",
           "nfl_team": "CAR",
           "position": "TE",
-          "score": 0.0,
-          "found": false,
+          "score": 1.0,
+          "found": true,
           "projected_points": 6.1,
           "nfl_opponent": "TB",
           "nfl_is_home": false,
           "kickoff": "2026-12-01T01:15:00+00:00",
-          "game_final": false,
-          "on_bye": false
+          "game_final": true,
+          "on_bye": false,
+          "breakdown": {
+            "receiving_yards": 1
+          }
         }
       ],
-      "total_score": 51.0,
+      "total_score": 82.0,
       "avatar": "images/avatars/AST/2026-w0.png",
       "projection_ready": true,
-      "projected_total": 75.2,
-      "win_probability": 0.01,
-      "starters_remaining": 2,
+      "projected_total": 82.0,
+      "win_probability": 0.0,
+      "starters_remaining": 0,
       "pregame_total": 75.6,
-      "score_rank": 8
+      "score_rank": 5
     },
     {
       "name": "OmaRyan it's So Big",
@@ -2560,15 +2581,18 @@
           "name": "Chris Godwin Sr.",
           "nfl_team": "TB",
           "position": "WR",
-          "score": 0.0,
-          "found": false,
+          "score": 3.0,
+          "found": true,
           "starter": false,
           "projected_points": 4.5,
           "nfl_opponent": "CAR",
           "nfl_is_home": true,
           "kickoff": "2026-12-01T01:15:00+00:00",
-          "game_final": false,
-          "on_bye": false
+          "game_final": true,
+          "on_bye": false,
+          "breakdown": {
+            "receiving_yards": 3
+          }
         },
         {
           "name": "Jordyn Tyson",
@@ -3153,14 +3177,18 @@
           "nfl_team": "TB",
           "position": "K",
           "score": 0.0,
-          "found": false,
+          "found": true,
           "starter": false,
           "projected_points": 7.7,
           "nfl_opponent": "CAR",
           "nfl_is_home": true,
           "kickoff": "2026-12-01T01:15:00+00:00",
-          "game_final": false,
-          "on_bye": false
+          "game_final": true,
+          "on_bye": false,
+          "breakdown": {
+            "pat_made": 2,
+            "fg_missed": -2
+          }
         },
         {
           "name": "Jake Bates",
@@ -3357,10 +3385,10 @@
       "total_score": 69.0,
       "projection_ready": true,
       "projected_total": 69.0,
-      "win_probability": 0.99,
+      "win_probability": 1.0,
       "starters_remaining": 0,
       "pregame_total": 81.6,
-      "score_rank": 6
+      "score_rank": 7
     },
     {
       "name": "Austin Bowers",
@@ -3416,15 +3444,20 @@
           "name": "Chuba Hubbard",
           "nfl_team": "CAR",
           "position": "RB",
-          "score": 0.0,
-          "found": false,
+          "score": 39.0,
+          "found": true,
           "starter": true,
           "projected_points": 11.5,
           "nfl_opponent": "TB",
           "nfl_is_home": false,
           "kickoff": "2026-12-01T01:15:00+00:00",
-          "game_final": false,
-          "on_bye": false
+          "game_final": true,
+          "on_bye": false,
+          "breakdown": {
+            "rushing_yards": 19,
+            "receiving_yards": 2,
+            "touchdowns": 18
+          }
         },
         {
           "name": "Quinshon Judkins",
@@ -3802,23 +3835,28 @@
           "name": "Carolina Panthers",
           "nfl_team": "CAR",
           "position": "D/ST",
-          "score": 0.0,
-          "found": false,
+          "score": 10.0,
+          "found": true,
           "projected_points": 6.6,
           "nfl_opponent": "TB",
           "nfl_is_home": false,
           "kickoff": "2026-12-01T01:15:00+00:00",
-          "game_final": false,
-          "on_bye": false
+          "game_final": true,
+          "on_bye": false,
+          "breakdown": {
+            "points_allowed": 0,
+            "interceptions": 4,
+            "sacks": 6
+          }
         }
       ],
-      "total_score": 20.0,
+      "total_score": 59.0,
       "projection_ready": true,
-      "projected_total": 31.5,
-      "win_probability": 0.01,
-      "starters_remaining": 1,
+      "projected_total": 59.0,
+      "win_probability": 0.0,
+      "starters_remaining": 0,
       "pregame_total": 80.6,
-      "score_rank": 10
+      "score_rank": 8
     },
     {
       "name": "There is no Warren Ba Sing Se",
@@ -3997,15 +4035,19 @@
           "name": "Jalen Coker",
           "nfl_team": "CAR",
           "position": "WR",
-          "score": 0.0,
-          "found": false,
+          "score": 22.0,
+          "found": true,
           "starter": false,
           "projected_points": 5.9,
           "nfl_opponent": "TB",
           "nfl_is_home": false,
           "kickoff": "2026-12-01T01:15:00+00:00",
-          "game_final": false,
-          "on_bye": false
+          "game_final": true,
+          "on_bye": false,
+          "breakdown": {
+            "receiving_yards": 16,
+            "touchdowns": 6
+          }
         },
         {
           "name": "Marvin Harrison Jr.",
@@ -4139,15 +4181,20 @@
           "name": "Tampa Bay Buccaneers",
           "nfl_team": "TB",
           "position": "D/ST",
-          "score": 0.0,
-          "found": false,
+          "score": -2.0,
+          "found": true,
           "starter": false,
           "projected_points": 6.6,
           "nfl_opponent": "CAR",
           "nfl_is_home": true,
           "kickoff": "2026-12-01T01:15:00+00:00",
-          "game_final": false,
-          "on_bye": false
+          "game_final": true,
+          "on_bye": false,
+          "breakdown": {
+            "points_allowed": -6,
+            "fumble_recoveries": 2,
+            "sacks": 2
+          }
         },
         {
           "name": "Andy Reid",
@@ -4258,12 +4305,12 @@
           "nfl_team": "CAR",
           "position": "TE",
           "score": 0.0,
-          "found": false,
+          "found": true,
           "projected_points": 6.1,
           "nfl_opponent": "TB",
           "nfl_is_home": false,
           "kickoff": "2026-12-01T01:15:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false
         },
         {
@@ -4292,7 +4339,7 @@
       "win_probability": 0.0,
       "starters_remaining": 0,
       "pregame_total": 79.8,
-      "score_rank": 9
+      "score_rank": 10
     },
     {
       "name": "Tuten my a**hole",
@@ -4455,15 +4502,19 @@
           "name": "Emeka Egbuka",
           "nfl_team": "TB",
           "position": "WR",
-          "score": 0.0,
-          "found": false,
+          "score": 13.0,
+          "found": true,
           "starter": false,
           "projected_points": 5.6,
           "nfl_opponent": "CAR",
           "nfl_is_home": true,
           "kickoff": "2026-12-01T01:15:00+00:00",
-          "game_final": false,
-          "on_bye": false
+          "game_final": true,
+          "on_bye": false,
+          "breakdown": {
+            "receiving_yards": 7,
+            "touchdowns": 6
+          }
         },
         {
           "name": "Makai Lemon",
@@ -4759,11 +4810,11 @@
       "win_probability": 1.0,
       "starters_remaining": 0,
       "pregame_total": 75.3,
-      "score_rank": 2
+      "score_rank": 3
     }
   ],
   "has_scores": true,
-  "games_final": false,
+  "games_final": true,
   "matchups": [
     {
       "team1": {
@@ -4943,15 +4994,19 @@
             "name": "Jalen Coker",
             "nfl_team": "CAR",
             "position": "WR",
-            "score": 0.0,
-            "found": false,
+            "score": 22.0,
+            "found": true,
             "starter": false,
             "projected_points": 5.9,
             "nfl_opponent": "TB",
             "nfl_is_home": false,
             "kickoff": "2026-12-01T01:15:00+00:00",
-            "game_final": false,
-            "on_bye": false
+            "game_final": true,
+            "on_bye": false,
+            "breakdown": {
+              "receiving_yards": 16,
+              "touchdowns": 6
+            }
           },
           {
             "name": "Marvin Harrison Jr.",
@@ -5085,15 +5140,20 @@
             "name": "Tampa Bay Buccaneers",
             "nfl_team": "TB",
             "position": "D/ST",
-            "score": 0.0,
-            "found": false,
+            "score": -2.0,
+            "found": true,
             "starter": false,
             "projected_points": 6.6,
             "nfl_opponent": "CAR",
             "nfl_is_home": true,
             "kickoff": "2026-12-01T01:15:00+00:00",
-            "game_final": false,
-            "on_bye": false
+            "game_final": true,
+            "on_bye": false,
+            "breakdown": {
+              "points_allowed": -6,
+              "fumble_recoveries": 2,
+              "sacks": 2
+            }
           },
           {
             "name": "Andy Reid",
@@ -5204,12 +5264,12 @@
             "nfl_team": "CAR",
             "position": "TE",
             "score": 0.0,
-            "found": false,
+            "found": true,
             "projected_points": 6.1,
             "nfl_opponent": "TB",
             "nfl_is_home": false,
             "kickoff": "2026-12-01T01:15:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false
           },
           {
@@ -5238,7 +5298,7 @@
         "win_probability": 0.0,
         "starters_remaining": 0,
         "pregame_total": 79.8,
-        "score_rank": 9
+        "score_rank": 10
       },
       "team2": {
         "name": "Ladds with Little Johnsons",
@@ -5662,11 +5722,11 @@
             "position": "QB",
             "score": 0.0,
             "found": false,
-            "projected_points": 0.0,
+            "projected_points": 17.9,
             "nfl_opponent": "CAR",
             "nfl_is_home": true,
             "kickoff": "2026-12-01T01:15:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false,
             "unavailable_reason": "backup"
           },
@@ -5731,7 +5791,7 @@
         "win_probability": 1.0,
         "starters_remaining": 0,
         "pregame_total": 83.1,
-        "score_rank": 5
+        "score_rank": 6
       }
     },
     {
@@ -5904,15 +5964,18 @@
             "name": "Chris Godwin Sr.",
             "nfl_team": "TB",
             "position": "WR",
-            "score": 0.0,
-            "found": false,
+            "score": 3.0,
+            "found": true,
             "starter": false,
             "projected_points": 4.5,
             "nfl_opponent": "CAR",
             "nfl_is_home": true,
             "kickoff": "2026-12-01T01:15:00+00:00",
-            "game_final": false,
-            "on_bye": false
+            "game_final": true,
+            "on_bye": false,
+            "breakdown": {
+              "receiving_yards": 3
+            }
           },
           {
             "name": "Jordyn Tyson",
@@ -6390,15 +6453,19 @@
             "name": "Emeka Egbuka",
             "nfl_team": "TB",
             "position": "WR",
-            "score": 0.0,
-            "found": false,
+            "score": 13.0,
+            "found": true,
             "starter": false,
             "projected_points": 5.6,
             "nfl_opponent": "CAR",
             "nfl_is_home": true,
             "kickoff": "2026-12-01T01:15:00+00:00",
-            "game_final": false,
-            "on_bye": false
+            "game_final": true,
+            "on_bye": false,
+            "breakdown": {
+              "receiving_yards": 7,
+              "touchdowns": 6
+            }
           },
           {
             "name": "Makai Lemon",
@@ -6694,7 +6761,7 @@
         "win_probability": 1.0,
         "starters_remaining": 0,
         "pregame_total": 75.3,
-        "score_rank": 2
+        "score_rank": 3
       }
     },
     {
@@ -6726,15 +6793,21 @@
             "name": "Baker Mayfield",
             "nfl_team": "TB",
             "position": "QB",
-            "score": 0.0,
-            "found": false,
+            "score": 16.0,
+            "found": true,
             "starter": false,
             "projected_points": 12.7,
             "nfl_opponent": "CAR",
             "nfl_is_home": true,
             "kickoff": "2026-12-01T01:15:00+00:00",
-            "game_final": false,
-            "on_bye": false
+            "game_final": true,
+            "on_bye": false,
+            "breakdown": {
+              "passing_yards": 12,
+              "rushing_yards": 2,
+              "touchdowns": 6,
+              "turnovers": -4
+            }
           },
           {
             "name": "Michael Penix Jr.",
@@ -7172,10 +7245,10 @@
         "avatar": "images/avatars/CGK/2026-w1.png",
         "projection_ready": true,
         "projected_total": 52.0,
-        "win_probability": 0.01,
+        "win_probability": 0.0,
         "starters_remaining": 0,
         "pregame_total": 85.0,
-        "score_rank": 7
+        "score_rank": 9
       },
       "team2": {
         "name": "Burrow my Dicker in my Strange Nabers til it Hurts",
@@ -7235,15 +7308,20 @@
             "name": "Bucky Irving",
             "nfl_team": "TB",
             "position": "RB",
-            "score": 0.0,
-            "found": false,
+            "score": 27.0,
+            "found": true,
             "starter": true,
             "projected_points": 13.8,
             "nfl_opponent": "CAR",
             "nfl_is_home": true,
             "kickoff": "2026-12-01T01:15:00+00:00",
-            "game_final": false,
-            "on_bye": false
+            "game_final": true,
+            "on_bye": false,
+            "breakdown": {
+              "rushing_yards": 14,
+              "receiving_yards": 1,
+              "touchdowns": 12
+            }
           },
           {
             "name": "Blake Corum",
@@ -7650,14 +7728,14 @@
             }
           }
         ],
-        "total_score": 94.0,
+        "total_score": 121.0,
         "avatar": "images/avatars/SLS/2026-w0.png",
         "projection_ready": true,
-        "projected_total": 108.4,
-        "win_probability": 0.99,
-        "starters_remaining": 1,
+        "projected_total": 121.0,
+        "win_probability": 1.0,
+        "starters_remaining": 0,
         "pregame_total": 85.4,
-        "score_rank": 3
+        "score_rank": 1
       }
     },
     {
@@ -8121,10 +8199,10 @@
         "total_score": 112.0,
         "projection_ready": true,
         "projected_total": 112.0,
-        "win_probability": 0.99,
+        "win_probability": 1.0,
         "starters_remaining": 0,
         "pregame_total": 89.6,
-        "score_rank": 1
+        "score_rank": 2
       },
       "team2": {
         "name": "If You Ain't First You're Last",
@@ -8150,15 +8228,19 @@
             "name": "Bryce Young",
             "nfl_team": "CAR",
             "position": "QB",
-            "score": 0.0,
-            "found": false,
+            "score": 24.0,
+            "found": true,
             "starter": true,
             "projected_points": 16.8,
             "nfl_opponent": "TB",
             "nfl_is_home": false,
             "kickoff": "2026-12-01T01:15:00+00:00",
-            "game_final": false,
-            "on_bye": false
+            "game_final": true,
+            "on_bye": false,
+            "breakdown": {
+              "passing_yards": 12,
+              "touchdowns": 12
+            }
           },
           {
             "name": "Fernando Mendoza",
@@ -8265,15 +8347,18 @@
             "name": "Tetairoa McMillan",
             "nfl_team": "CAR",
             "position": "WR",
-            "score": 0.0,
-            "found": false,
+            "score": 7.0,
+            "found": true,
             "starter": true,
             "projected_points": 6.5,
             "nfl_opponent": "TB",
             "nfl_is_home": false,
             "kickoff": "2026-12-01T01:15:00+00:00",
-            "game_final": false,
-            "on_bye": false
+            "game_final": true,
+            "on_bye": false,
+            "breakdown": {
+              "receiving_yards": 7
+            }
           },
           {
             "name": "Jayden Reed",
@@ -8577,24 +8662,27 @@
             "name": "Darren Waller",
             "nfl_team": "CAR",
             "position": "TE",
-            "score": 0.0,
-            "found": false,
+            "score": 1.0,
+            "found": true,
             "projected_points": 6.1,
             "nfl_opponent": "TB",
             "nfl_is_home": false,
             "kickoff": "2026-12-01T01:15:00+00:00",
-            "game_final": false,
-            "on_bye": false
+            "game_final": true,
+            "on_bye": false,
+            "breakdown": {
+              "receiving_yards": 1
+            }
           }
         ],
-        "total_score": 51.0,
+        "total_score": 82.0,
         "avatar": "images/avatars/AST/2026-w0.png",
         "projection_ready": true,
-        "projected_total": 75.2,
-        "win_probability": 0.01,
-        "starters_remaining": 2,
+        "projected_total": 82.0,
+        "win_probability": 0.0,
+        "starters_remaining": 0,
         "pregame_total": 75.6,
-        "score_rank": 8
+        "score_rank": 5
       }
     },
     {
@@ -8866,14 +8954,18 @@
             "nfl_team": "TB",
             "position": "K",
             "score": 0.0,
-            "found": false,
+            "found": true,
             "starter": false,
             "projected_points": 7.7,
             "nfl_opponent": "CAR",
             "nfl_is_home": true,
             "kickoff": "2026-12-01T01:15:00+00:00",
-            "game_final": false,
-            "on_bye": false
+            "game_final": true,
+            "on_bye": false,
+            "breakdown": {
+              "pat_made": 2,
+              "fg_missed": -2
+            }
           },
           {
             "name": "Jake Bates",
@@ -9070,10 +9162,10 @@
         "total_score": 69.0,
         "projection_ready": true,
         "projected_total": 69.0,
-        "win_probability": 0.99,
+        "win_probability": 1.0,
         "starters_remaining": 0,
         "pregame_total": 81.6,
-        "score_rank": 6
+        "score_rank": 7
       },
       "team2": {
         "name": "Austin Bowers",
@@ -9129,15 +9221,20 @@
             "name": "Chuba Hubbard",
             "nfl_team": "CAR",
             "position": "RB",
-            "score": 0.0,
-            "found": false,
+            "score": 39.0,
+            "found": true,
             "starter": true,
             "projected_points": 11.5,
             "nfl_opponent": "TB",
             "nfl_is_home": false,
             "kickoff": "2026-12-01T01:15:00+00:00",
-            "game_final": false,
-            "on_bye": false
+            "game_final": true,
+            "on_bye": false,
+            "breakdown": {
+              "rushing_yards": 19,
+              "receiving_yards": 2,
+              "touchdowns": 18
+            }
           },
           {
             "name": "Quinshon Judkins",
@@ -9515,23 +9612,28 @@
             "name": "Carolina Panthers",
             "nfl_team": "CAR",
             "position": "D/ST",
-            "score": 0.0,
-            "found": false,
+            "score": 10.0,
+            "found": true,
             "projected_points": 6.6,
             "nfl_opponent": "TB",
             "nfl_is_home": false,
             "kickoff": "2026-12-01T01:15:00+00:00",
-            "game_final": false,
-            "on_bye": false
+            "game_final": true,
+            "on_bye": false,
+            "breakdown": {
+              "points_allowed": 0,
+              "interceptions": 4,
+              "sacks": 6
+            }
           }
         ],
-        "total_score": 20.0,
+        "total_score": 59.0,
         "projection_ready": true,
-        "projected_total": 31.5,
-        "win_probability": 0.01,
-        "starters_remaining": 1,
+        "projected_total": 59.0,
+        "win_probability": 0.0,
+        "starters_remaining": 0,
         "pregame_total": 80.6,
-        "score_rank": 10
+        "score_rank": 8
       }
     }
   ]

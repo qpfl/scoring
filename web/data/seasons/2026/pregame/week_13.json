@@ -1,0 +1,512 @@
+{
+  "season": 2026,
+  "week": 13,
+  "week_label": "Week 13",
+  "history_through": [
+    2026,
+    12
+  ],
+  "matchups": [
+    {
+      "team1": "GSA",
+      "team2": "J/J",
+      "storylines": [
+        {
+          "id": "pre_team_streak",
+          "category": "team",
+          "subjects": [
+            "GSA"
+          ],
+          "template": "{team:GSA} {has:GSA} lost 3 straight.",
+          "notability": 0.42,
+          "tags": [],
+          "check": {
+            "type": "win",
+            "team": "GSA",
+            "expect": false
+          }
+        },
+        {
+          "id": "pre_series_closest",
+          "category": "team",
+          "subjects": [
+            "GSA",
+            "J/J"
+          ],
+          "template": "Their closest meeting was decided by 1 point: {team:GSA} won 71-70 (the 2022 Semi-Finals).",
+          "notability": 0.4,
+          "tags": []
+        },
+        {
+          "id": "pre_series_widest",
+          "category": "team",
+          "subjects": [
+            "GSA",
+            "J/J"
+          ],
+          "template": "Their most lopsided meeting was a 99-point win: {team:GSA} won 117-18 (Week 10, 2021).",
+          "notability": 0.4,
+          "tags": []
+        },
+        {
+          "id": "pre_last_meeting",
+          "category": "team",
+          "subjects": [
+            "GSA",
+            "J/J"
+          ],
+          "template": "{team:GSA} won the last meeting 108-91 (Week 1, 2026).",
+          "notability": 0.35,
+          "tags": []
+        }
+      ],
+      "revenge": [
+        {
+          "id": "pre_revenge",
+          "category": "player",
+          "subjects": [
+            "GSA",
+            "J/J"
+          ],
+          "template": "Mike Gesicki faces former team {team:J/J} (15 starts, 80 points there, 2020-2022).",
+          "notability": 0.525,
+          "tags": [
+            "bench"
+          ]
+        }
+      ],
+      "records": [],
+      "milestones": [],
+      "series": {
+        "games": 16,
+        "wins": 10,
+        "losses": 6,
+        "ties": 0,
+        "season": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 0
+        },
+        "scored_games": 16,
+        "points_for": 1416.0,
+        "points_against": 1252.0
+      }
+    },
+    {
+      "team1": "RPA",
+      "team2": "AST",
+      "storylines": [
+        {
+          "id": "pre_series_streak",
+          "category": "team",
+          "subjects": [
+            "RPA",
+            "AST"
+          ],
+          "template": "{team:RPA} {has:RPA} won 4 straight against {team:AST}.",
+          "notability": 0.61,
+          "tags": [],
+          "check": {
+            "type": "win",
+            "team": "RPA",
+            "expect": true
+          }
+        },
+        {
+          "id": "pre_opponent_scoring",
+          "category": "team",
+          "subjects": [
+            "AST",
+            "RPA"
+          ],
+          "template": "{team:AST} {has:AST} averaged 65.7 against {team:RPA} in 7 meetings, 14.5 fewer than against everyone else.",
+          "notability": 0.496,
+          "tags": []
+        },
+        {
+          "id": "pre_team_streak",
+          "category": "team",
+          "subjects": [
+            "RPA"
+          ],
+          "template": "{team:RPA} {has:RPA} lost 4 straight.",
+          "notability": 0.46,
+          "tags": [],
+          "check": {
+            "type": "win",
+            "team": "RPA",
+            "expect": false
+          }
+        },
+        {
+          "id": "pre_last_meeting",
+          "category": "team",
+          "subjects": [
+            "RPA",
+            "AST"
+          ],
+          "template": "{team:RPA} won the last meeting 101-72 (Week 8, 2026).",
+          "notability": 0.35,
+          "tags": []
+        }
+      ],
+      "revenge": [
+        {
+          "id": "pre_revenge",
+          "category": "player",
+          "subjects": [
+            "RPA",
+            "AST"
+          ],
+          "template": "Aaron Jones faces former team {team:AST} (63 starts, 686 points there, 2020-2025).",
+          "notability": 0.6,
+          "tags": [
+            "bench"
+          ]
+        },
+        {
+          "id": "pre_revenge",
+          "category": "player",
+          "subjects": [
+            "RPA",
+            "AST"
+          ],
+          "template": "Stefon Diggs faces former team {team:AST} (50 starts, 512 points there, 2021-2025). Averages 11 in 3 starts against them.",
+          "notability": 0.6,
+          "tags": [
+            "bench"
+          ]
+        },
+        {
+          "id": "pre_revenge",
+          "category": "player",
+          "subjects": [
+            "RPA",
+            "AST"
+          ],
+          "template": "Tyler Higbee faces former team {team:AST} (28 starts, 90 points there, 2020-2025).",
+          "notability": 0.59,
+          "tags": [
+            "bench"
+          ]
+        }
+      ],
+      "records": [],
+      "milestones": [],
+      "series": {
+        "games": 7,
+        "wins": 5,
+        "losses": 2,
+        "ties": 0,
+        "season": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 0
+        },
+        "scored_games": 7,
+        "points_for": 523.0,
+        "points_against": 460.0
+      }
+    },
+    {
+      "team1": "CGK",
+      "team2": "WJK",
+      "storylines": [
+        {
+          "id": "pre_series_streak",
+          "category": "team",
+          "subjects": [
+            "CGK",
+            "WJK"
+          ],
+          "template": "{team:CGK} {has:CGK} won 3 straight against {team:WJK}.",
+          "notability": 0.57,
+          "tags": [],
+          "check": {
+            "type": "win",
+            "team": "CGK",
+            "expect": true
+          }
+        },
+        {
+          "id": "pre_series_closest",
+          "category": "team",
+          "subjects": [
+            "CGK",
+            "WJK"
+          ],
+          "template": "Their closest meeting was decided by 2 points: {team:WJK} won 61-59 (Week 9, 2021).",
+          "notability": 0.4,
+          "tags": []
+        },
+        {
+          "id": "pre_series_widest",
+          "category": "team",
+          "subjects": [
+            "CGK",
+            "WJK"
+          ],
+          "template": "Their most lopsided meeting was a 75-point win: {team:CGK} won 137-62 (Week 11, 2025).",
+          "notability": 0.4,
+          "tags": []
+        },
+        {
+          "id": "pre_last_meeting",
+          "category": "team",
+          "subjects": [
+            "CGK",
+            "WJK"
+          ],
+          "template": "{team:CGK} won the last meeting 106-100 (Week 3, 2026).",
+          "notability": 0.35,
+          "tags": []
+        }
+      ],
+      "revenge": [
+        {
+          "id": "pre_revenge",
+          "category": "player",
+          "subjects": [
+            "CGK",
+            "WJK"
+          ],
+          "template": "DJ Moore faces former team {team:WJK} (64 starts, 573 points there, 2020-2026).",
+          "notability": 0.6,
+          "tags": [
+            "bench"
+          ]
+        }
+      ],
+      "records": [],
+      "milestones": [
+        {
+          "id": "pre_milestone_owner_wins",
+          "category": "team",
+          "subjects": [
+            "CGK"
+          ],
+          "template": "A win would be Kaminska's 75th career win.",
+          "notability": 0.6,
+          "tags": [],
+          "check": {
+            "type": "win",
+            "team": "CGK",
+            "expect": true
+          }
+        }
+      ],
+      "series": {
+        "games": 12,
+        "wins": 9,
+        "losses": 3,
+        "ties": 0,
+        "season": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 0
+        },
+        "scored_games": 12,
+        "points_for": 1104.0,
+        "points_against": 820.0
+      }
+    },
+    {
+      "team1": "CWR",
+      "team2": "S/T",
+      "storylines": [
+        {
+          "id": "pre_series_streak",
+          "category": "team",
+          "subjects": [
+            "S/T",
+            "CWR"
+          ],
+          "template": "{team:S/T} {has:S/T} won 3 straight against {team:CWR}.",
+          "notability": 0.57,
+          "tags": [],
+          "check": {
+            "type": "win",
+            "team": "S/T",
+            "expect": true
+          }
+        },
+        {
+          "id": "pre_standings_top",
+          "category": "team",
+          "subjects": [
+            "S/T",
+            "CWR"
+          ],
+          "template": "A meeting of playoff-position teams: {team:S/T} (2nd) and {team:CWR} (3rd).",
+          "notability": 0.5,
+          "tags": []
+        },
+        {
+          "id": "pre_playoff_rematch",
+          "category": "team",
+          "subjects": [
+            "CWR",
+            "S/T"
+          ],
+          "template": "A rematch of the 2025 Semi-Finals, which {team:S/T} won 88-72.",
+          "notability": 0.5,
+          "tags": []
+        },
+        {
+          "id": "pre_team_streak",
+          "category": "team",
+          "subjects": [
+            "S/T"
+          ],
+          "template": "{team:S/T} {has:S/T} won 3 straight.",
+          "notability": 0.42,
+          "tags": [],
+          "check": {
+            "type": "win",
+            "team": "S/T",
+            "expect": true
+          }
+        },
+        {
+          "id": "pre_series_closest",
+          "category": "team",
+          "subjects": [
+            "CWR",
+            "S/T"
+          ],
+          "template": "Their closest meeting was decided by 1 point: {team:S/T} won 128-127 (Week 10, 2025).",
+          "notability": 0.4,
+          "tags": []
+        },
+        {
+          "id": "pre_series_widest",
+          "category": "team",
+          "subjects": [
+            "CWR",
+            "S/T"
+          ],
+          "template": "Their most lopsided meeting was a 71-point win: {team:S/T} won 100-29 (Week 8, 2026).",
+          "notability": 0.4,
+          "tags": []
+        },
+        {
+          "id": "pre_last_meeting",
+          "category": "team",
+          "subjects": [
+            "CWR",
+            "S/T"
+          ],
+          "template": "{team:S/T} won the last meeting 100-29 (Week 8, 2026).",
+          "notability": 0.35,
+          "tags": []
+        }
+      ],
+      "revenge": [],
+      "records": [],
+      "milestones": [
+        {
+          "id": "pre_milestone_owner_wins",
+          "category": "team",
+          "subjects": [
+            "S/T"
+          ],
+          "template": "A win would be Spencer's 50th career win.",
+          "notability": 0.55,
+          "tags": [],
+          "check": {
+            "type": "win",
+            "team": "S/T",
+            "expect": true
+          }
+        }
+      ],
+      "series": {
+        "games": 13,
+        "wins": 6,
+        "losses": 7,
+        "ties": 0,
+        "season": {
+          "wins": 0,
+          "losses": 1,
+          "ties": 0
+        },
+        "scored_games": 13,
+        "points_for": 1084.0,
+        "points_against": 1173.0
+      }
+    },
+    {
+      "team1": "SLS",
+      "team2": "AYP",
+      "storylines": [
+        {
+          "id": "pre_team_streak",
+          "category": "team",
+          "subjects": [
+            "SLS"
+          ],
+          "template": "{team:SLS} {has:SLS} won 3 straight.",
+          "notability": 0.42,
+          "tags": [],
+          "check": {
+            "type": "win",
+            "team": "SLS",
+            "expect": true
+          }
+        },
+        {
+          "id": "pre_series_widest",
+          "category": "team",
+          "subjects": [
+            "SLS",
+            "AYP"
+          ],
+          "template": "Their most lopsided meeting was a 59-point win: {team:SLS} won 113-54 (Week 7, 2026).",
+          "notability": 0.4,
+          "tags": []
+        },
+        {
+          "id": "pre_last_meeting",
+          "category": "team",
+          "subjects": [
+            "SLS",
+            "AYP"
+          ],
+          "template": "{team:SLS} won the last meeting 113-54 (Week 7, 2026).",
+          "notability": 0.35,
+          "tags": []
+        }
+      ],
+      "revenge": [],
+      "records": [],
+      "milestones": [],
+      "series": {
+        "games": 9,
+        "wins": 6,
+        "losses": 3,
+        "ties": 0,
+        "season": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 0
+        },
+        "scored_games": 9,
+        "points_for": 822.0,
+        "points_against": 685.0
+      }
+    }
+  ],
+  "names": {
+    "GSA": "Griff",
+    "CGK": "Kaminska",
+    "RPA": "Ryan",
+    "S/T": "Spencer/Tim",
+    "CWR": "Redacted/Jack",
+    "J/J": "Joe/Joe",
+    "SLS": "Stephen",
+    "AYP": "Arnav",
+    "AST": "Anagh",
+    "WJK": "Bill"
+  },
+  "generated_at": "2026-12-01T06:25:24.723740+00:00"
+}
