@@ -459,6 +459,33 @@
       "team2": "AYP",
       "storylines": [
         {
+          "id": "pre_player_hot",
+          "category": "player",
+          "subjects": [
+            "SLS"
+          ],
+          "template": "Joe Burrow has scored 20+ in 8 straight starts.",
+          "notability": 0.7,
+          "tags": [],
+          "check": {
+            "type": "player_points",
+            "team": "SLS",
+            "player": "Joe Burrow",
+            "position": "QB",
+            "min": 20
+          }
+        },
+        {
+          "id": "pre_player_leader",
+          "category": "player",
+          "subjects": [
+            "SLS"
+          ],
+          "template": "Joe Burrow leads all QPFL QB starters this season with 272 points.",
+          "notability": 0.45,
+          "tags": []
+        },
+        {
           "id": "pre_team_streak",
           "category": "team",
           "subjects": [
@@ -527,5 +554,5 @@
     "AST": "Anagh",
     "WJK": "Bill"
   },
-  "generated_at": "2026-12-01T13:51:34.079169+00:00"
+  "generated_at": "2026-12-01T18:38:53.718754+00:00"
 }
