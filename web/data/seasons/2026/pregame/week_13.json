@@ -75,7 +75,29 @@
           ]
         }
       ],
-      "records": [],
+      "records": [
+        {
+          "id": "pre_record_season",
+          "category": "player",
+          "subjects": [
+            "J/J"
+          ],
+          "template": "Kansas City Chiefs is 2 points behind San Francisco 49ers (2024) for 3rd in single-season OL points, with 1.6 projected this week.",
+          "notability": 0.633,
+          "tags": [
+            "season",
+            "player-season-most-points-ol"
+          ],
+          "check": {
+            "type": "player_points",
+            "team": "J/J",
+            "player": "Kansas City Chiefs",
+            "position": "OL",
+            "min": 2.0,
+            "over": true
+          }
+        }
+      ],
       "milestones": [],
       "series": {
         "games": 16,
@@ -575,5 +597,5 @@
     "AST": "Anagh",
     "WJK": "Bill"
   },
-  "generated_at": "2026-12-02T00:15:29.211209+00:00"
+  "generated_at": "2026-12-02T00:40:31.736864+00:00"
 }
