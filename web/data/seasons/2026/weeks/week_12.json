@@ -1,6 +1,6 @@
 {
   "week": 12,
-  "scored_at": "2026-12-02T06:53:12.448430+00:00",
+  "scored_at": "2026-12-02T07:05:26.734075+00:00",
   "teams": [
     {
       "name": "2 Billion Dollar Pitts",
@@ -306,10 +306,10 @@
           "kickoff": "2026-11-29T18:00:00+00:00",
           "game_final": true,
           "on_bye": false,
+          "unavailable_reason": "practice_squad",
           "breakdown": {
             "fg_30_39": 4
-          },
-          "unavailable_reason": "practice_squad"
+          }
         },
         {
           "name": "Chicago Bears",
@@ -7069,10 +7069,10 @@
             "kickoff": "2026-11-29T18:00:00+00:00",
             "game_final": true,
             "on_bye": false,
+            "unavailable_reason": "practice_squad",
             "breakdown": {
               "fg_30_39": 4
-            },
-            "unavailable_reason": "practice_squad"
+            }
           },
           {
             "name": "Chicago Bears",
