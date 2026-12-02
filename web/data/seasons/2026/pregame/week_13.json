@@ -135,6 +135,23 @@
           }
         },
         {
+          "id": "pre_player_hot",
+          "category": "player",
+          "subjects": [
+            "RPA"
+          ],
+          "template": "Dak Prescott has scored 20+ in 4 straight starts.",
+          "notability": 0.6,
+          "tags": [],
+          "check": {
+            "type": "player_points",
+            "team": "RPA",
+            "player": "Dak Prescott",
+            "position": "QB",
+            "min": 20
+          }
+        },
+        {
           "id": "pre_opponent_scoring",
           "category": "team",
           "subjects": [
@@ -161,6 +178,32 @@
           }
         },
         {
+          "id": "pre_projection_closest",
+          "category": "team",
+          "subjects": [
+            "RPA",
+            "AST"
+          ],
+          "template": "The closest projected game of the week: {team:RPA} by 6.8.",
+          "notability": 0.45,
+          "tags": [],
+          "check": {
+            "type": "win",
+            "team": "RPA",
+            "expect": true
+          }
+        },
+        {
+          "id": "pre_player_leader",
+          "category": "player",
+          "subjects": [
+            "RPA"
+          ],
+          "template": "Jaxon Smith-Njigba leads all QPFL WR starters this season with 198 points.",
+          "notability": 0.45,
+          "tags": []
+        },
+        {
           "id": "pre_last_meeting",
           "category": "team",
           "subjects": [
@@ -173,7 +216,49 @@
         }
       ],
       "revenge": [],
-      "records": [],
+      "records": [
+        {
+          "id": "pre_record_season",
+          "category": "player",
+          "subjects": [
+            "RPA"
+          ],
+          "template": "Jaxon Smith-Njigba is 12 points behind CeeDee Lamb (2023) for 5th in single-season WR points, with 15.7 projected this week.",
+          "notability": 0.6,
+          "tags": [
+            "season",
+            "player-season-most-points-wr"
+          ],
+          "check": {
+            "type": "player_points",
+            "team": "RPA",
+            "player": "Jaxon Smith-Njigba",
+            "position": "WR",
+            "min": 12.0,
+            "over": true
+          }
+        },
+        {
+          "id": "pre_record_thirties",
+          "category": "player",
+          "subjects": [
+            "RPA"
+          ],
+          "template": "A 30-point game would move Dak Prescott past Jalen Hurts for 4th in career 30-point games.",
+          "notability": 0.45,
+          "tags": [
+            "career",
+            "player-career-thirty-point-games"
+          ],
+          "check": {
+            "type": "player_points",
+            "team": "RPA",
+            "player": "Dak Prescott",
+            "position": "QB",
+            "min": 30
+          }
+        }
+      ],
       "milestones": [],
       "series": {
         "games": 7,
@@ -519,6 +604,22 @@
           }
         },
         {
+          "id": "pre_projection_widest",
+          "category": "team",
+          "subjects": [
+            "SLS",
+            "AYP"
+          ],
+          "template": "The week's biggest projected favorite: {team:SLS} by 8.1.",
+          "notability": 0.45,
+          "tags": [],
+          "check": {
+            "type": "win",
+            "team": "SLS",
+            "expect": true
+          }
+        },
+        {
           "id": "pre_player_leader",
           "category": "player",
           "subjects": [
@@ -597,5 +698,5 @@
     "AST": "Anagh",
     "WJK": "Bill"
   },
-  "generated_at": "2026-12-02T00:40:31.736864+00:00"
+  "generated_at": "2026-12-02T01:01:22.355673+00:00"
 }
