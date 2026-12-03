@@ -178,22 +178,6 @@
           }
         },
         {
-          "id": "pre_projection_closest",
-          "category": "team",
-          "subjects": [
-            "RPA",
-            "AST"
-          ],
-          "template": "The closest projected game of the week: {team:RPA} by 6.4.",
-          "notability": 0.45,
-          "tags": [],
-          "check": {
-            "type": "win",
-            "team": "RPA",
-            "expect": true
-          }
-        },
-        {
           "id": "pre_player_leader",
           "category": "player",
           "subjects": [
@@ -288,6 +272,39 @@
           ],
           "template": "{team:CGK} {has:CGK} won 3 straight against {team:WJK}.",
           "notability": 0.57,
+          "tags": [],
+          "check": {
+            "type": "win",
+            "team": "CGK",
+            "expect": true
+          }
+        },
+        {
+          "id": "pre_player_hot",
+          "category": "player",
+          "subjects": [
+            "WJK"
+          ],
+          "template": "Chuba Hubbard has scored 20+ in 3 straight starts.",
+          "notability": 0.55,
+          "tags": [],
+          "check": {
+            "type": "player_points",
+            "team": "WJK",
+            "player": "Chuba Hubbard",
+            "position": "RB",
+            "min": 20
+          }
+        },
+        {
+          "id": "pre_projection_closest",
+          "category": "team",
+          "subjects": [
+            "CGK",
+            "WJK"
+          ],
+          "template": "The closest projected game of the week: {team:CGK} by 5.",
+          "notability": 0.45,
           "tags": [],
           "check": {
             "type": "win",
@@ -698,5 +715,5 @@
     "AST": "Anagh",
     "WJK": "Bill"
   },
-  "generated_at": "2026-12-03T10:59:16.179466+00:00"
+  "generated_at": "2026-12-03T11:42:14.247085+00:00"
 }
