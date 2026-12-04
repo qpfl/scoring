@@ -297,22 +297,6 @@
           }
         },
         {
-          "id": "pre_projection_closest",
-          "category": "team",
-          "subjects": [
-            "CGK",
-            "WJK"
-          ],
-          "template": "The closest projected game of the week: {team:CGK} by 4.8.",
-          "notability": 0.45,
-          "tags": [],
-          "check": {
-            "type": "win",
-            "team": "CGK",
-            "expect": true
-          }
-        },
-        {
           "id": "pre_series_closest",
           "category": "team",
           "subjects": [
@@ -475,6 +459,22 @@
           "tags": []
         },
         {
+          "id": "pre_projection_closest",
+          "category": "team",
+          "subjects": [
+            "CWR",
+            "S/T"
+          ],
+          "template": "The closest projected game of the week: {team:S/T} by 0.9.",
+          "notability": 0.45,
+          "tags": [],
+          "check": {
+            "type": "win",
+            "team": "S/T",
+            "expect": true
+          }
+        },
+        {
           "id": "pre_player_leader",
           "category": "player",
           "subjects": [
@@ -581,6 +581,23 @@
             "type": "win",
             "team": "S/T",
             "expect": true
+          }
+        },
+        {
+          "id": "pre_milestone_points",
+          "category": "player",
+          "subjects": [
+            "CWR"
+          ],
+          "template": "Ka'imi Fairbairn needs 8 points for 250 career points as a QPFL starter.",
+          "notability": 0.4,
+          "tags": [],
+          "check": {
+            "type": "player_points",
+            "team": "CWR",
+            "player": "Ka'imi Fairbairn",
+            "position": "K",
+            "min": 8.0
           }
         }
       ],
@@ -715,5 +732,5 @@
     "AST": "Anagh",
     "WJK": "Bill"
   },
-  "generated_at": "2026-12-04T02:00:09.257868+00:00"
+  "generated_at": "2026-12-04T02:01:48.742624+00:00"
 }
