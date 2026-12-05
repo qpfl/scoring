@@ -465,7 +465,7 @@
             "CWR",
             "S/T"
           ],
-          "template": "The closest projected game of the week: {team:S/T} by 0.8.",
+          "template": "The closest projected game of the week: {team:S/T} by 0.9.",
           "notability": 0.45,
           "tags": [],
           "check": {
@@ -644,7 +644,7 @@
             "SLS",
             "AYP"
           ],
-          "template": "The week's biggest projected favorite: {team:SLS} by 9.6.",
+          "template": "The week's biggest projected favorite: {team:SLS} by 9.7.",
           "notability": 0.45,
           "tags": [],
           "check": {
@@ -732,5 +732,5 @@
     "AST": "Anagh",
     "WJK": "Bill"
   },
-  "generated_at": "2026-12-04T22:59:19.452654+00:00"
+  "generated_at": "2026-12-05T03:18:58.739532+00:00"
 }
