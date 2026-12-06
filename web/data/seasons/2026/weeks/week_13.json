@@ -1,6 +1,6 @@
 {
   "week": 13,
-  "scored_at": "2026-12-06T09:02:12.493918+00:00",
+  "scored_at": "2026-12-06T17:13:37.269998+00:00",
   "teams": [
     {
       "name": "2 Billion Dollar Pitts",
@@ -394,7 +394,7 @@
       "avatar": "images/avatars/CGK/2026-w1.png",
       "projection_ready": true,
       "projected_total": 86.4,
-      "win_probability": 0.7016,
+      "win_probability": 0.529,
       "starters_remaining": 9,
       "pregame_total": 90.4,
       "score_rank": 6
@@ -1301,13 +1301,14 @@
           "position": "WR",
           "score": 0.0,
           "found": false,
-          "starter": true,
-          "projected_points": 8.4,
+          "starter": false,
+          "projected_points": 0.0,
           "nfl_opponent": "CLE",
           "nfl_is_home": false,
           "kickoff": "2026-12-06T18:00:00+00:00",
           "game_final": false,
-          "on_bye": false
+          "on_bye": false,
+          "unavailable_reason": "out"
         },
         {
           "name": "Nico Collins",
@@ -1329,7 +1330,7 @@
           "position": "WR",
           "score": 0.0,
           "found": false,
-          "starter": false,
+          "starter": true,
           "projected_points": 7.7,
           "nfl_opponent": "SF",
           "nfl_is_home": true,
@@ -1402,13 +1403,12 @@
           "score": 0.0,
           "found": false,
           "starter": false,
-          "projected_points": 0.0,
+          "projected_points": 4.7,
           "nfl_opponent": "CHI",
           "nfl_is_home": false,
           "kickoff": "2026-12-06T18:00:00+00:00",
           "game_final": false,
-          "on_bye": false,
-          "unavailable_reason": "out"
+          "on_bye": false
         },
         {
           "name": "Will Reichard",
@@ -1580,10 +1580,10 @@
       "total_score": 10.0,
       "avatar": "images/avatars/SLS/2026-w0.png",
       "projection_ready": true,
-      "projected_total": 86.3,
-      "win_probability": 0.69,
+      "projected_total": 84.7,
+      "win_probability": 0.6615,
       "starters_remaining": 8,
-      "pregame_total": 85.2,
+      "pregame_total": 83.7,
       "score_rank": 2
     },
     {
@@ -1985,7 +1985,7 @@
       "avatar": "images/avatars/AST/2026-w0.png",
       "projection_ready": true,
       "projected_total": 62.2,
-      "win_probability": 0.2374,
+      "win_probability": 0.2355,
       "starters_remaining": 8,
       "pregame_total": 72.9,
       "score_rank": 10
@@ -2275,7 +2275,7 @@
           "score": 0.0,
           "found": false,
           "starter": true,
-          "projected_points": 2.0,
+          "projected_points": 2.1,
           "nfl_opponent": "NO",
           "nfl_is_home": false,
           "kickoff": "2026-12-06T18:00:00+00:00",
@@ -2371,10 +2371,10 @@
       ],
       "total_score": 0.0,
       "projection_ready": true,
-      "projected_total": 73.6,
-      "win_probability": 0.7626,
+      "projected_total": 73.7,
+      "win_probability": 0.7645,
       "starters_remaining": 9,
-      "pregame_total": 79.3,
+      "pregame_total": 79.4,
       "score_rank": 9
     },
     {
@@ -2907,13 +2907,12 @@
           "score": 0.0,
           "found": false,
           "starter": true,
-          "projected_points": 0.0,
+          "projected_points": 8.1,
           "nfl_opponent": "CHI",
           "nfl_is_home": false,
           "kickoff": "2026-12-06T18:00:00+00:00",
           "game_final": false,
-          "on_bye": false,
-          "unavailable_reason": "out"
+          "on_bye": false
         },
         {
           "name": "Matthew Golden",
@@ -3175,9 +3174,9 @@
       ],
       "total_score": 6.0,
       "projection_ready": true,
-      "projected_total": 76.3,
-      "win_probability": 0.2984,
-      "starters_remaining": 8,
+      "projected_total": 85.0,
+      "win_probability": 0.471,
+      "starters_remaining": 9,
       "pregame_total": 85.6,
       "score_rank": 4
     },
@@ -3659,13 +3658,12 @@
           "score": 0.0,
           "found": false,
           "starter": false,
-          "projected_points": 0.0,
+          "projected_points": 9.9,
           "nfl_opponent": "CHI",
           "nfl_is_home": false,
           "kickoff": "2026-12-06T18:00:00+00:00",
           "game_final": false,
-          "on_bye": false,
-          "unavailable_reason": "out"
+          "on_bye": false
         },
         {
           "name": "Jonah Coleman",
@@ -3986,7 +3984,7 @@
       "total_score": 7.0,
       "projection_ready": true,
       "projected_total": 75.8,
-      "win_probability": 0.31,
+      "win_probability": 0.3385,
       "starters_remaining": 9,
       "pregame_total": 75.5,
       "score_rank": 3
@@ -5096,7 +5094,7 @@
             "score": 0.0,
             "found": false,
             "starter": true,
-            "projected_points": 2.0,
+            "projected_points": 2.1,
             "nfl_opponent": "NO",
             "nfl_is_home": false,
             "kickoff": "2026-12-06T18:00:00+00:00",
@@ -5192,10 +5190,10 @@
         ],
         "total_score": 0.0,
         "projection_ready": true,
-        "projected_total": 73.6,
-        "win_probability": 0.7626,
+        "projected_total": 73.7,
+        "win_probability": 0.7645,
         "starters_remaining": 9,
-        "pregame_total": 79.3,
+        "pregame_total": 79.4,
         "score_rank": 9
       },
       "team2": {
@@ -5597,7 +5595,7 @@
         "avatar": "images/avatars/AST/2026-w0.png",
         "projection_ready": true,
         "projected_total": 62.2,
-        "win_probability": 0.2374,
+        "win_probability": 0.2355,
         "starters_remaining": 8,
         "pregame_total": 72.9,
         "score_rank": 10
@@ -5996,7 +5994,7 @@
         "avatar": "images/avatars/CGK/2026-w1.png",
         "projection_ready": true,
         "projected_total": 86.4,
-        "win_probability": 0.7016,
+        "win_probability": 0.529,
         "starters_remaining": 9,
         "pregame_total": 90.4,
         "score_rank": 6
@@ -6126,13 +6124,12 @@
             "score": 0.0,
             "found": false,
             "starter": true,
-            "projected_points": 0.0,
+            "projected_points": 8.1,
             "nfl_opponent": "CHI",
             "nfl_is_home": false,
             "kickoff": "2026-12-06T18:00:00+00:00",
             "game_final": false,
-            "on_bye": false,
-            "unavailable_reason": "out"
+            "on_bye": false
           },
           {
             "name": "Matthew Golden",
@@ -6394,9 +6391,9 @@
         ],
         "total_score": 6.0,
         "projection_ready": true,
-        "projected_total": 76.3,
-        "win_probability": 0.2984,
-        "starters_remaining": 8,
+        "projected_total": 85.0,
+        "win_probability": 0.471,
+        "starters_remaining": 9,
         "pregame_total": 85.6,
         "score_rank": 4
       }
@@ -7306,13 +7303,14 @@
             "position": "WR",
             "score": 0.0,
             "found": false,
-            "starter": true,
-            "projected_points": 8.4,
+            "starter": false,
+            "projected_points": 0.0,
             "nfl_opponent": "CLE",
             "nfl_is_home": false,
             "kickoff": "2026-12-06T18:00:00+00:00",
             "game_final": false,
-            "on_bye": false
+            "on_bye": false,
+            "unavailable_reason": "out"
           },
           {
             "name": "Nico Collins",
@@ -7334,7 +7332,7 @@
             "position": "WR",
             "score": 0.0,
             "found": false,
-            "starter": false,
+            "starter": true,
             "projected_points": 7.7,
             "nfl_opponent": "SF",
             "nfl_is_home": true,
@@ -7407,13 +7405,12 @@
             "score": 0.0,
             "found": false,
             "starter": false,
-            "projected_points": 0.0,
+            "projected_points": 4.7,
             "nfl_opponent": "CHI",
             "nfl_is_home": false,
             "kickoff": "2026-12-06T18:00:00+00:00",
             "game_final": false,
-            "on_bye": false,
-            "unavailable_reason": "out"
+            "on_bye": false
           },
           {
             "name": "Will Reichard",
@@ -7585,10 +7582,10 @@
         "total_score": 10.0,
         "avatar": "images/avatars/SLS/2026-w0.png",
         "projection_ready": true,
-        "projected_total": 86.3,
-        "win_probability": 0.69,
+        "projected_total": 84.7,
+        "win_probability": 0.6615,
         "starters_remaining": 8,
-        "pregame_total": 85.2,
+        "pregame_total": 83.7,
         "score_rank": 2
       },
       "team2": {
@@ -7661,13 +7658,12 @@
             "score": 0.0,
             "found": false,
             "starter": false,
-            "projected_points": 0.0,
+            "projected_points": 9.9,
             "nfl_opponent": "CHI",
             "nfl_is_home": false,
             "kickoff": "2026-12-06T18:00:00+00:00",
             "game_final": false,
-            "on_bye": false,
-            "unavailable_reason": "out"
+            "on_bye": false
           },
           {
             "name": "Jonah Coleman",
@@ -7988,7 +7984,7 @@
         "total_score": 7.0,
         "projection_ready": true,
         "projected_total": 75.8,
-        "win_probability": 0.31,
+        "win_probability": 0.3385,
         "starters_remaining": 9,
         "pregame_total": 75.5,
         "score_rank": 3
