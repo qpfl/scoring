@@ -97,12 +97,20 @@ def quote(text: str, attribution: str) -> str:
     )
 
 
+def _cell_link(inner: str, url: str, padding: str, color: str) -> str:
+    return (
+        f'<a href="{esc(url)}" style="display:block;padding:{padding};color:{color};'
+        f'text-decoration:none;">{inner}</a>'
+    )
+
+
 def table(
     rows: Iterable[Sequence[str]],
     header: Sequence[str] | None = None,
     align: Sequence[str] | None = None,
     row_backgrounds: Sequence[str | None] | None = None,
     shrink: Sequence[int] = (),
+    url: str | None = None,
 ) -> str:
     """A full-width data table; each cell is trusted HTML.
 
@@ -111,7 +119,7 @@ def table(
     rows = list(rows)
     width = len(header) if header else max((len(row) for row in rows), default=0)
     align = list(align or ['left'] * width)
-    cell = 'padding:9px 12px;font-size:14px;color:{color};text-align:{align};{extra}'
+    cell = 'font-size:14px;color:{color};text-align:{align};{extra}'
     narrow = 'width:1%;white-space:nowrap;'
     parts = [
         '<table role="presentation" width="100%" cellpadding="0" cellspacing="0" '
@@ -127,7 +135,7 @@ def table(
                 f'text-transform:uppercase;border-bottom:1px solid {BORDER};'
                 + (narrow if index in shrink else ''),
             )
-            parts.append(f'<th style="{style}">{esc(label)}</th>')
+            parts.append(f'<th style="padding:9px 12px;{style}">{esc(label)}</th>')
         parts.append('</tr>')
     for row_index, row in enumerate(rows):
         background = (row_backgrounds or [None] * len(rows))[row_index]
@@ -138,7 +146,11 @@ def table(
             style = cell.format(
                 color=TEXT, align=align[index], extra=border + (narrow if index in shrink else '')
             )
-            parts.append(f'<td style="{style}">{value}</td>')
+            padding = '9px 12px'
+            if url:
+                value = _cell_link(value, url, padding, TEXT)
+                padding = '0'
+            parts.append(f'<td style="padding:{padding};{style}">{value}</td>')
         parts.append('</tr>')
     parts.append('</table>')
     return ''.join(parts)
@@ -148,10 +160,14 @@ def muted(text: str) -> str:
     return f'<span style="color:{MUTED};">{esc(text)}</span>'
 
 
-def small_note(inner: str) -> str:
+def small_note(inner: str, url: str | None = None) -> str:
     """A footer strip inside a card; ``inner`` is trusted HTML."""
+    padding = '8px 16px'
+    if url:
+        inner = _cell_link(inner, url, padding, MUTED)
+        padding = '0'
     return (
-        f'<div style="padding:8px 16px;border-top:1px solid {BORDER};background:#f7f8fa;'
+        f'<div style="padding:{padding};border-top:1px solid {BORDER};background:#f7f8fa;'
         f'font-size:12px;color:{MUTED};">{inner}</div>'
     )
 

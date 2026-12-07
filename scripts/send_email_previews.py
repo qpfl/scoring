@@ -66,8 +66,8 @@ def score_emails(root: Path, season: int, now: datetime) -> list[tuple[str, str,
         emails.append(
             (
                 f'QPFL Week {week}: {scores.SLOT_LABELS[slot]}',
-                scores.build_body(*args),
-                scores.build_html(*args),
+                scores.build_body(*args, season=season),
+                scores.build_html(*args, season=season),
             )
         )
     return emails

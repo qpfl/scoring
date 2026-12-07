@@ -26,6 +26,7 @@ import sys
 from collections.abc import Iterable, Mapping, Sequence
 from datetime import datetime, timedelta
 from pathlib import Path
+from urllib.parse import quote, urldefrag
 from zoneinfo import ZoneInfo
 
 _PROJECT_ROOT = Path(__file__).resolve().parent.parent
@@ -206,6 +207,43 @@ def _score(team: Mapping) -> float:
     return float(team.get('total_score') or 0.0)
 
 
+def _week_url(site_url: str, season: int, week: int) -> str:
+    return f'{urldefrag(site_url).url}#matchups/week/{week}?year={season}'
+
+
+def _top_half_labels(matchups: Sequence[Mapping], is_final: bool) -> dict[str, str]:
+    """Mirror the scoreboard's regular-season cutoff, including ties and live spots."""
+    if any(matchup.get('bracket') for matchup in matchups):
+        return {}
+    teams = [
+        team
+        for matchup in matchups
+        for team in (matchup.get('team1'), matchup.get('team2'))
+        if team and team.get('abbrev')
+    ]
+    cutoff = len(teams) // 2
+    if not cutoff or not any(_score(team) > 0 for team in teams):
+        return {}
+
+    def finished(team: Mapping) -> bool:
+        return is_final or (
+            bool(team.get('projection_ready')) and team.get('starters_remaining') == 0
+        )
+
+    labels = {}
+    for team in teams:
+        score = _score(team)
+        ahead = sum(_score(other) > score for other in teams)
+        if ahead >= cutoff:
+            continue
+        could_pass = sum(
+            other is not team and _score(other) <= score and not finished(other) for other in teams
+        )
+        secured = finished(team) and ahead + could_pass < cutoff
+        labels[team['abbrev']] = 'Top Half' if secured else 'Currently Top Half'
+    return labels
+
+
 def _team_label(team: Mapping, width: int | None = None) -> str:
     """Render "Name (ABC)", trimming the name so team names of any length align."""
     abbrev = team.get('abbrev', '?')
@@ -274,19 +312,38 @@ def matchup_view(
     }
 
 
+def _scoreboard_views(
+    matchups: Sequence[Mapping],
+    is_final: bool,
+    carryover: Mapping[str, float] | None,
+    week_url: str,
+) -> Iterable[dict]:
+    labels = _top_half_labels(matchups, is_final)
+    for matchup in matchups:
+        view = matchup_view(matchup, is_final, carryover)
+        view['top_half'] = [labels.get(team.get('abbrev')) for team in view['teams']]
+        abbrev = next((team['abbrev'] for team in view['teams'] if team.get('abbrev')), '')
+        view['url'] = (
+            f'{week_url}&matchup={quote(abbrev, safe="")}' if week_url and abbrev else week_url
+        )
+        yield view
+
+
 def format_matchups(
     matchups: Sequence[Mapping],
     is_final: bool,
     carryover: Mapping[str, float] | None = None,
+    week_url: str = '',
 ) -> list[str]:
     """``carryover`` holds Week 16 Mid Bowl scores, added to the Week 17 Mid Bowl."""
     lines = [RULE, 'FINAL SCORES' if is_final else 'SCOREBOARD', RULE, '']
-    for matchup in matchups:
-        view = matchup_view(matchup, is_final, carryover)
+    for view in _scoreboard_views(matchups, is_final, carryover, week_url):
         for index, team in enumerate(view['teams']):
             mark = ''
             if index == view['leader_index']:
                 mark = '  WINNER' if is_final else '  (leading)'
+            if view['top_half'][index]:
+                mark += f'  {view["top_half"][index]}'
             lines.append(f'  {_team_label(team, 46):<48}{view["scores"][index]:>7.1f}{mark}')
         if view['tied']:
             lines.append('  (tied)')
@@ -294,6 +351,8 @@ def format_matchups(
             lines.append(f'  {view["note"]}')
         if view['remaining']:
             lines.append(f'  starters yet to play: {", ".join(view["remaining"])}')
+        if view['url']:
+            lines.append(f'  {view["url"]}')
         lines.append('')
     return lines
 
@@ -356,6 +415,8 @@ def _matchup_card(view: Mapping, is_final: bool) -> str:
     for index, team in enumerate(view['teams']):
         leads = index == view['leader_index']
         badge = ' ' + html.pill('Winner' if is_final else 'Leading', 'green') if leads else ''
+        if view['top_half'][index]:
+            badge += ' ' + html.pill(view['top_half'][index], 'blue')
         name = (
             f'<span style="font-weight:{700 if leads else 500};">{html.esc(team.get("name", "?"))}</span>'
             f' {html.muted(team.get("abbrev", "?"))}{badge}'
@@ -367,14 +428,16 @@ def _matchup_card(view: Mapping, is_final: bool) -> str:
         )
         rows.append((name, score))
         backgrounds.append(html.GREEN_BG if leads else None)
-    inner = html.table(rows, align=['left', 'right'], row_backgrounds=backgrounds, shrink=[1])
+    inner = html.table(
+        rows, align=['left', 'right'], row_backgrounds=backgrounds, shrink=[1], url=view['url']
+    )
     notes = ['Tied'] if view['tied'] else []
     if view['note']:
         notes.append(html.esc(view['note']))
     if view['remaining']:
         notes.append('Yet to play: ' + html.esc(' · '.join(view['remaining'])))
     if notes:
-        inner += html.small_note('<br>'.join(notes))
+        inner += html.small_note('<br>'.join(notes), url=view['url'])
     return html.card(inner)
 
 
@@ -429,13 +492,16 @@ def build_html(
     now: datetime,
     site_url: str,
     week16: Mapping | None = None,
+    *,
+    season: int,
 ) -> str:
     is_final = slot == 'final'
     carryover = mid_bowl_carryover(week16) if week == 17 else None
+    week_url = _week_url(site_url, season, week)
     blocks = [html.section_heading('Final scores' if is_final else 'Scoreboard')]
     blocks += [
-        _matchup_card(matchup_view(matchup, is_final, carryover), is_final)
-        for matchup in week_data.get('matchups', [])
+        _matchup_card(view, is_final)
+        for view in _scoreboard_views(week_data.get('matchups', []), is_final, carryover, week_url)
     ]
     blocks.append(_performers_card(week_data.get('teams', [])))
     if is_final:
@@ -444,7 +510,7 @@ def build_html(
         f'Week {week} · {SLOT_LABELS[slot]}',
         eastern_stamp(now),
         blocks,
-        cta=('Full scoreboard', site_url),
+        cta=('Full scoreboard', week_url),
         footnote=None
         if is_final
         else 'Scores update as games finish - check the site for live totals.',
@@ -459,19 +525,22 @@ def build_body(
     now: datetime,
     site_url: str,
     week16: Mapping | None = None,
+    *,
+    season: int,
 ) -> str:
     is_final = slot == 'final'
     teams = week_data.get('teams', [])
     lines = [f'QPFL Week {week} - {SLOT_LABELS[slot]}', eastern_stamp(now), '']
     carryover = mid_bowl_carryover(week16) if week == 17 else None
-    lines += format_matchups(week_data.get('matchups', []), is_final, carryover)
+    week_url = _week_url(site_url, season, week)
+    lines += format_matchups(week_data.get('matchups', []), is_final, carryover, week_url)
     lines += format_top_performers(teams)
     if is_final:
         lines += format_standings(standings)
     else:
         lines.append('Scores update as games finish - check the site for live totals.')
         lines.append('')
-    lines.append(f'Full scoreboard: {site_url}')
+    lines.append(f'Full scoreboard: {week_url}')
     return '\n'.join(lines) + '\n'
 
 
@@ -514,8 +583,10 @@ def main() -> int:
     standings = (load_json(season_dir / 'standings.json', {}) or {}).get('standings', [])
     site_url = os.environ.get('QPFL_SITE_URL', 'https://qpfl.org/')
     subject = f'QPFL Week {week}: {SLOT_LABELS[slot]}'
-    body = build_body(week, slot, week_data, standings, now, site_url, weeks.get(16))
-    html_body = build_html(week, slot, week_data, standings, now, site_url, weeks.get(16))
+    body = build_body(week, slot, week_data, standings, now, site_url, weeks.get(16), season=season)
+    html_body = build_html(
+        week, slot, week_data, standings, now, site_url, weeks.get(16), season=season
+    )
 
     if args.dry_run:
         print(f'Subject: {subject}\nTo: {", ".join(all_recipients()) or "(nobody configured)"}\n')

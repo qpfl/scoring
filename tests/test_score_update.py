@@ -1,5 +1,9 @@
 import json
+from datetime import datetime
 from pathlib import Path
+
+import pytest
+from lxml import html
 
 import scripts.send_score_update as updates
 from scripts.send_score_update import (
@@ -331,6 +335,66 @@ class TestDelivery:
 
 
 class TestFormatting:
+    @pytest.mark.parametrize('slot', ['thursday', 'sunday', 'final'])
+    def test_each_matchup_links_to_its_week_and_marks_top_half_on_both_sides(self, slot):
+        def team(abbrev, score, remaining):
+            return {
+                'name': abbrev,
+                'abbrev': abbrev,
+                'total_score': score,
+                'projection_ready': True,
+                'starters_remaining': remaining,
+            }
+
+        # Two teams share the second (last) top-half spot, including a matchup loser.
+        matchups = [
+            {'team1': team('S/T', 100, 0), 'team2': team('J/J', 90, 0)},
+            {'team1': team('CGK', 90, 1), 'team2': team('GSA', 80, 0)},
+        ]
+        args = (
+            4,
+            slot,
+            {'matchups': matchups},
+            [],
+            datetime.fromisoformat(TNF),
+            'https://example.org/league/#home',
+        )
+        text = updates.build_body(*args, season=2026)
+        email = html.fromstring(updates.build_html(*args, season=2026))
+        week_url = 'https://example.org/league/#matchups/week/4?year=2026'
+        assert email.xpath('//a[text()="Full scoreboard"]/@href') == [week_url]
+        for matchup, code in zip(matchups, ('S%2FT', 'CGK'), strict=True):
+            url = f'{week_url}&matchup={code}'
+            assert f'  {url}' in text.splitlines()
+            rows = email.xpath('//tr[td/a[@href=$url]]', url=url)
+            assert len(rows) == 2
+            for row, side in zip(rows, ('team1', 'team2'), strict=True):
+                team_data = matchup[side]
+                abbrev = team_data['abbrev']
+                name, score = row.xpath('./td/a[@href=$url]', url=url)
+                assert abbrev in name.text_content()
+                assert float(score.text_content()) == team_data['total_score']
+                team_line = next(line for line in text.splitlines() if f'({abbrev})' in line)
+                labels = name.xpath('.//span[contains(text(), "Top Half")]/text()')
+                if abbrev == 'GSA':
+                    assert not labels
+                    assert 'Top Half' not in team_line
+                else:
+                    label = (
+                        'Top Half' if slot == 'final' or abbrev == 'S/T' else 'Currently Top Half'
+                    )
+                    assert labels == [label]
+                    assert label in team_line
+
+    def test_no_top_half_badges_before_scoring_or_during_playoffs(self):
+        data = week_file([])
+        for team in data['teams']:
+            team['total_score'] = 0
+        assert updates._top_half_labels(data['matchups'], False) == {}
+        data['teams'][0]['total_score'] = 100
+        data['matchups'][0]['bracket'] = 'mid_bowl'
+        assert updates._top_half_labels(data['matchups'], True) == {}
+
     def test_long_team_names_stay_inside_the_standings_column(self):
         lines = format_standings(
             [
