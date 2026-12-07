@@ -1,6 +1,6 @@
 {
   "week": 13,
-  "scored_at": "2026-12-07T05:48:11.771390+00:00",
+  "scored_at": "2026-12-07T07:56:00.190697+00:00",
   "teams": [
     {
       "name": "2 Billion Dollar Pitts",
@@ -292,11 +292,11 @@
           "kickoff": "2026-12-06T21:05:00+00:00",
           "game_final": true,
           "on_bye": false,
-          "unavailable_reason": "practice_squad",
           "breakdown": {
             "pat_made": 1,
             "fg_40_49": 3
-          }
+          },
+          "unavailable_reason": "practice_squad"
         },
         {
           "name": "Chicago Bears",
@@ -1631,7 +1631,8 @@
           "nfl_is_home": false,
           "kickoff": "2026-12-06T18:00:00+00:00",
           "game_final": true,
-          "on_bye": false
+          "on_bye": false,
+          "unavailable_reason": "game_day_inactive"
         },
         {
           "name": "Will Reichard",
@@ -3387,7 +3388,8 @@
           "nfl_is_home": false,
           "kickoff": "2026-12-06T18:00:00+00:00",
           "game_final": true,
-          "on_bye": false
+          "on_bye": false,
+          "unavailable_reason": "game_day_inactive"
         },
         {
           "name": "Matthew Golden",
@@ -4237,7 +4239,8 @@
           "nfl_is_home": false,
           "kickoff": "2026-12-06T18:00:00+00:00",
           "game_final": true,
-          "on_bye": false
+          "on_bye": false,
+          "unavailable_reason": "game_day_inactive"
         },
         {
           "name": "Jonah Coleman",
@@ -6766,11 +6769,11 @@
             "kickoff": "2026-12-06T21:05:00+00:00",
             "game_final": true,
             "on_bye": false,
-            "unavailable_reason": "practice_squad",
             "breakdown": {
               "pat_made": 1,
               "fg_40_49": 3
-            }
+            },
+            "unavailable_reason": "practice_squad"
           },
           {
             "name": "Chicago Bears",
@@ -7101,7 +7104,8 @@
             "nfl_is_home": false,
             "kickoff": "2026-12-06T18:00:00+00:00",
             "game_final": true,
-            "on_bye": false
+            "on_bye": false,
+            "unavailable_reason": "game_day_inactive"
           },
           {
             "name": "Matthew Golden",
@@ -8569,7 +8573,8 @@
             "nfl_is_home": false,
             "kickoff": "2026-12-06T18:00:00+00:00",
             "game_final": true,
-            "on_bye": false
+            "on_bye": false,
+            "unavailable_reason": "game_day_inactive"
           },
           {
             "name": "Will Reichard",
@@ -8867,7 +8872,8 @@
             "nfl_is_home": false,
             "kickoff": "2026-12-06T18:00:00+00:00",
             "game_final": true,
-            "on_bye": false
+            "on_bye": false,
+            "unavailable_reason": "game_day_inactive"
           },
           {
             "name": "Jonah Coleman",
