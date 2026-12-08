@@ -164,6 +164,16 @@
           }
         },
         {
+          "id": "pre_player_leader",
+          "category": "player",
+          "subjects": [
+            "RPA"
+          ],
+          "template": "Jaxon Smith-Njigba leads all QPFL WR starters this season with 201 points.",
+          "notability": 0.45,
+          "tags": []
+        },
+        {
           "id": "pre_series_widest",
           "category": "team",
           "subjects": [
@@ -187,8 +197,48 @@
         }
       ],
       "revenge": [],
-      "records": [],
-      "milestones": [],
+      "records": [
+        {
+          "id": "pre_record_season",
+          "category": "player",
+          "subjects": [
+            "RPA"
+          ],
+          "template": "Jaxon Smith-Njigba is 9 points behind CeeDee Lamb (2023) for 5th in single-season WR points, with 12 projected this week.",
+          "notability": 0.6,
+          "tags": [
+            "season",
+            "player-season-most-points-wr"
+          ],
+          "check": {
+            "type": "player_points",
+            "team": "RPA",
+            "player": "Jaxon Smith-Njigba",
+            "position": "WR",
+            "min": 9.0,
+            "over": true
+          }
+        }
+      ],
+      "milestones": [
+        {
+          "id": "pre_milestone_points",
+          "category": "player",
+          "subjects": [
+            "RPA"
+          ],
+          "template": "Dalton Kincaid needs 2 points for 250 career points as a QPFL starter.",
+          "notability": 0.4,
+          "tags": [],
+          "check": {
+            "type": "player_points",
+            "team": "RPA",
+            "player": "Dalton Kincaid",
+            "position": "TE",
+            "min": 2.0
+          }
+        }
+      ],
       "series": {
         "games": 10,
         "wins": 3,
@@ -757,5 +807,5 @@
     "AST": "Anagh",
     "WJK": "Bill"
   },
-  "generated_at": "2026-12-08T05:51:16.470852+00:00"
+  "generated_at": "2026-12-08T16:08:05.900653+00:00"
 }
