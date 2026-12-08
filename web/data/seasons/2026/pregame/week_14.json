@@ -12,6 +12,32 @@
       "team2": "WJK",
       "storylines": [
         {
+          "id": "pre_projection_closest",
+          "category": "team",
+          "subjects": [
+            "GSA",
+            "WJK"
+          ],
+          "template": "The closest projected game of the week: {team:GSA} by 4.",
+          "notability": 0.45,
+          "tags": [],
+          "check": {
+            "type": "win",
+            "team": "GSA",
+            "expect": true
+          }
+        },
+        {
+          "id": "pre_player_leader",
+          "category": "player",
+          "subjects": [
+            "GSA"
+          ],
+          "template": "George Kittle leads all QPFL TE starters this season with 117 points.",
+          "notability": 0.45,
+          "tags": []
+        },
+        {
           "id": "pre_series_closest",
           "category": "team",
           "subjects": [
@@ -50,6 +76,24 @@
           "id": "pre_revenge",
           "category": "player",
           "subjects": [
+            "GSA",
+            "WJK"
+          ],
+          "template": "Saquon Barkley faces former team {team:WJK} (38 starts, 395 points there, 2020-2023). Averages 11.4 in 5 starts against them.",
+          "notability": 0.7,
+          "tags": [
+            "starter"
+          ],
+          "check": {
+            "type": "win",
+            "team": "GSA",
+            "expect": true
+          }
+        },
+        {
+          "id": "pre_revenge",
+          "category": "player",
+          "subjects": [
             "WJK",
             "GSA"
           ],
@@ -71,20 +115,7 @@
             "GSA",
             "WJK"
           ],
-          "template": "Saquon Barkley faces former team {team:WJK} (38 starts, 395 points there, 2020-2023). Averages 11.4 in 5 starts against them.",
-          "notability": 0.6,
-          "tags": [
-            "bench"
-          ]
-        },
-        {
-          "id": "pre_revenge",
-          "category": "player",
-          "subjects": [
-            "GSA",
-            "WJK"
-          ],
-          "template": "Tyler Shough faces former team {team:WJK} (traded away Week 5, 2026).",
+          "template": "Tyler Shough faces former team {team:WJK} (traded away Week 5, 2026). On the bench for now.",
           "notability": 0.55,
           "tags": [
             "bench"
@@ -110,14 +141,36 @@
             "GSA",
             "WJK"
           ],
-          "template": "Jaylen Warren faces former team {team:WJK} (18 starts, 167 points there, 2024-2026).",
+          "template": "Jaylen Warren faces former team {team:WJK} (18 starts, 167 points there, 2024-2026). On the bench for now.",
           "notability": 0.54,
           "tags": [
             "bench"
           ]
         }
       ],
-      "records": [],
+      "records": [
+        {
+          "id": "pre_record_season",
+          "category": "player",
+          "subjects": [
+            "GSA"
+          ],
+          "template": "San Francisco 49ers is 8 points behind San Francisco 49ers (2022) for 5th in single-season D/ST points, with 6.7 projected this week.",
+          "notability": 0.6,
+          "tags": [
+            "season",
+            "player-season-most-points-dst"
+          ],
+          "check": {
+            "type": "player_points",
+            "team": "GSA",
+            "player": "San Francisco 49ers",
+            "position": "D/ST",
+            "min": 8.0,
+            "over": true
+          }
+        }
+      ],
       "milestones": [],
       "series": {
         "games": 13,
@@ -161,6 +214,22 @@
           ],
           "template": "{team:SLS} {has:SLS} won 4 straight.",
           "notability": 0.46,
+          "tags": [],
+          "check": {
+            "type": "win",
+            "team": "SLS",
+            "expect": true
+          }
+        },
+        {
+          "id": "pre_projection_widest",
+          "category": "team",
+          "subjects": [
+            "RPA",
+            "SLS"
+          ],
+          "template": "The week's biggest projected favorite: {team:SLS} by 4.3.",
+          "notability": 0.45,
           "tags": [],
           "check": {
             "type": "win",
@@ -812,5 +881,5 @@
     "AST": "Anagh",
     "WJK": "Bill"
   },
-  "generated_at": "2026-12-08T17:06:22.133704+00:00"
+  "generated_at": "2026-12-08T17:18:38.234965+00:00"
 }
