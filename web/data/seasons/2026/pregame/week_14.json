@@ -50,6 +50,24 @@
           "id": "pre_revenge",
           "category": "player",
           "subjects": [
+            "WJK",
+            "GSA"
+          ],
+          "template": "Chuba Hubbard faces former team {team:GSA} (traded away Week 5, 2026). Averages 12.3 in 3 starts against them.",
+          "notability": 0.65,
+          "tags": [
+            "starter"
+          ],
+          "check": {
+            "type": "win",
+            "team": "WJK",
+            "expect": true
+          }
+        },
+        {
+          "id": "pre_revenge",
+          "category": "player",
+          "subjects": [
             "GSA",
             "WJK"
           ],
@@ -79,20 +97,7 @@
             "WJK",
             "GSA"
           ],
-          "template": "Malik Willis faces former team {team:GSA} (traded away Week 5, 2026).",
-          "notability": 0.55,
-          "tags": [
-            "bench"
-          ]
-        },
-        {
-          "id": "pre_revenge",
-          "category": "player",
-          "subjects": [
-            "WJK",
-            "GSA"
-          ],
-          "template": "Chuba Hubbard faces former team {team:GSA} (traded away Week 5, 2026). Averages 12.3 in 3 starts against them.",
+          "template": "Malik Willis faces former team {team:GSA} (traded away Week 5, 2026). On the bench for now.",
           "notability": 0.55,
           "tags": [
             "bench"
@@ -807,5 +812,5 @@
     "AST": "Anagh",
     "WJK": "Bill"
   },
-  "generated_at": "2026-12-08T16:08:05.900653+00:00"
+  "generated_at": "2026-12-08T16:18:57.027673+00:00"
 }
