@@ -258,6 +258,23 @@
           "tags": []
         },
         {
+          "id": "pre_player_hot",
+          "category": "player",
+          "subjects": [
+            "S/T"
+          ],
+          "template": "Cam Ward has scored 20+ in 3 straight starts.",
+          "notability": 0.55,
+          "tags": [],
+          "check": {
+            "type": "player_points",
+            "team": "S/T",
+            "player": "Cam Ward",
+            "position": "QB",
+            "min": 20
+          }
+        },
+        {
           "id": "pre_opponent_scoring",
           "category": "team",
           "subjects": [
@@ -295,6 +312,16 @@
           "tags": []
         },
         {
+          "id": "pre_player_leader",
+          "category": "player",
+          "subjects": [
+            "S/T"
+          ],
+          "template": "Jahmyr Gibbs leads all QPFL RB starters this season with 288 points.",
+          "notability": 0.45,
+          "tags": []
+        },
+        {
           "id": "pre_last_meeting",
           "category": "team",
           "subjects": [
@@ -307,7 +334,50 @@
         }
       ],
       "revenge": [],
-      "records": [],
+      "records": [
+        {
+          "id": "pre_record_season",
+          "category": "player",
+          "subjects": [
+            "S/T"
+          ],
+          "template": "Jahmyr Gibbs is 21 points behind Christian McCaffrey (2023) for 1st in single-season RB points, with 20 projected this week.",
+          "notability": 0.8,
+          "tags": [
+            "season",
+            "player-season-most-points-rb"
+          ],
+          "check": {
+            "type": "player_points",
+            "team": "S/T",
+            "player": "Jahmyr Gibbs",
+            "position": "RB",
+            "min": 21.0,
+            "over": true
+          }
+        },
+        {
+          "id": "pre_record_season",
+          "category": "player",
+          "subjects": [
+            "S/T"
+          ],
+          "template": "Minnesota Vikings is 8 points behind Chicago Bears (2026) for 4th in single-season D/ST points, with 6.7 projected this week.",
+          "notability": 0.613,
+          "tags": [
+            "season",
+            "player-season-most-points-dst"
+          ],
+          "check": {
+            "type": "player_points",
+            "team": "S/T",
+            "player": "Minnesota Vikings",
+            "position": "D/ST",
+            "min": 8.0,
+            "over": true
+          }
+        }
+      ],
       "milestones": [
         {
           "id": "pre_milestone_owner_wins",
@@ -322,6 +392,23 @@
             "type": "win",
             "team": "CGK",
             "expect": true
+          }
+        },
+        {
+          "id": "pre_milestone_points",
+          "category": "player",
+          "subjects": [
+            "S/T"
+          ],
+          "template": "Minnesota Vikings needs 5 points for 250 career points as a QPFL starter.",
+          "notability": 0.4,
+          "tags": [],
+          "check": {
+            "type": "player_points",
+            "team": "S/T",
+            "player": "Minnesota Vikings",
+            "position": "D/ST",
+            "min": 5.0
           }
         }
       ],
@@ -570,7 +657,7 @@
             "J/J",
             "AYP"
           ],
-          "template": "Davante Adams faces former team {team:AYP} (76 starts, 930 points there, 2020-2025).",
+          "template": "De'Von Achane faces former team {team:AYP} (38 starts, 482 points there, 2023-2025).",
           "notability": 0.6,
           "tags": [
             "bench"
@@ -583,7 +670,7 @@
             "J/J",
             "AYP"
           ],
-          "template": "De'Von Achane faces former team {team:AYP} (38 starts, 482 points there, 2023-2025).",
+          "template": "Davante Adams faces former team {team:AYP} (76 starts, 930 points there, 2020-2025).",
           "notability": 0.6,
           "tags": [
             "bench"
@@ -633,5 +720,5 @@
     "AST": "Anagh",
     "WJK": "Bill"
   },
-  "generated_at": "2026-12-08T04:47:48.248944+00:00"
+  "generated_at": "2026-12-08T05:04:57.824364+00:00"
 }
