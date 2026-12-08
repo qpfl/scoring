@@ -1320,19 +1320,19 @@
       ],
       "position": "TE",
       "nfl_team": "SEA",
-      "total_points": 80.0,
+      "total_points": 95.0,
       "games": 23,
       "starts": 2,
       "seasons": {
         "2026": {
-          "points": 37.0,
+          "points": 52.0,
           "games": 13,
           "starts": 2,
           "owners": [
             "WJK"
           ],
           "position": "TE",
-          "position_rank": 23
+          "position_rank": 11
         },
         "2025": {
           "points": 43.0,
@@ -4291,7 +4291,7 @@
             "AYP"
           ],
           "position": "K",
-          "position_rank": 14
+          "position_rank": 15
         },
         "2025": {
           "points": 33.0,
@@ -7634,7 +7634,7 @@
             "CWR"
           ],
           "position": "RB",
-          "position_rank": 6
+          "position_rank": 7
         },
         "2025": {
           "points": 276.0,
@@ -8703,7 +8703,7 @@
             "SLS"
           ],
           "position": "RB",
-          "position_rank": 36
+          "position_rank": 37
         },
         "2025": {
           "points": 12.0,
@@ -9160,19 +9160,19 @@
       ],
       "position": "K",
       "nfl_team": "DAL",
-      "total_points": 348.0,
+      "total_points": 350.0,
       "games": 47,
       "starts": 39,
       "seasons": {
         "2026": {
-          "points": 80.0,
+          "points": 82.0,
           "games": 13,
           "starts": 10,
           "owners": [
             "S/T"
           ],
           "position": "K",
-          "position_rank": 9
+          "position_rank": 8
         },
         "2025": {
           "points": 134.0,
@@ -9214,7 +9214,7 @@
           "start_week": 1,
           "end_season": 2026,
           "end_week": 13,
-          "points": 288.0,
+          "points": 290.0,
           "games": 47,
           "starts": 39,
           "weekly_points": [
@@ -9397,6 +9397,11 @@
               2026,
               12,
               8.0
+            ],
+            [
+              2026,
+              13,
+              2.0
             ]
           ],
           "ongoing": true
@@ -10260,7 +10265,7 @@
             "SLS"
           ],
           "position": "TE",
-          "position_rank": 15
+          "position_rank": 16
         },
         "2025": {
           "points": 55.0,
@@ -11885,7 +11890,7 @@
             "SLS"
           ],
           "position": "RB",
-          "position_rank": 5
+          "position_rank": 6
         },
         "2025": {
           "points": 93.0,
@@ -12073,7 +12078,7 @@
             "AST"
           ],
           "position": "D/ST",
-          "position_rank": 10
+          "position_rank": 11
         },
         "2025": {
           "points": 91.0,
@@ -15015,12 +15020,12 @@
       ],
       "position": "WR",
       "nfl_team": "DAL",
-      "total_points": 1114.0,
+      "total_points": 1129.0,
       "games": 113,
       "starts": 75,
       "seasons": {
         "2026": {
-          "points": 173.0,
+          "points": 188.0,
           "games": 13,
           "starts": 13,
           "owners": [
@@ -15354,7 +15359,7 @@
           "start_week": 4,
           "end_season": 2026,
           "end_week": 13,
-          "points": 419.0,
+          "points": 434.0,
           "games": 44,
           "starts": 38,
           "weekly_points": [
@@ -15532,6 +15537,11 @@
               2026,
               12,
               13.0
+            ],
+            [
+              2026,
+              13,
+              15.0
             ]
           ],
           "ongoing": true
@@ -20072,7 +20082,7 @@
             "SLS"
           ],
           "position": "TE",
-          "position_rank": 18
+          "position_rank": 19
         },
         "2025": {
           "points": 86.0,
@@ -22589,12 +22599,12 @@
       ],
       "position": "QB",
       "nfl_team": "DAL",
-      "total_points": 1832.0,
+      "total_points": 1841.0,
       "games": 113,
       "starts": 62,
       "seasons": {
         "2026": {
-          "points": 306.0,
+          "points": 315.0,
           "games": 13,
           "starts": 9,
           "owners": [
@@ -22727,7 +22737,7 @@
           "start_week": 1,
           "end_season": 2026,
           "end_week": 13,
-          "points": 1204.0,
+          "points": 1213.0,
           "games": 97,
           "starts": 57,
           "weekly_points": [
@@ -23005,6 +23015,11 @@
               2026,
               12,
               28.0
+            ],
+            [
+              2026,
+              13,
+              9.0
             ]
           ],
           "ongoing": true
@@ -23245,19 +23260,19 @@
       ],
       "position": "OL",
       "nfl_team": "DAL",
-      "total_points": 89.0,
+      "total_points": 90.0,
       "games": 47,
       "starts": 22,
       "seasons": {
         "2026": {
-          "points": 30.0,
+          "points": 31.0,
           "games": 13,
           "starts": 7,
           "owners": [
             "AST"
           ],
           "position": "OL",
-          "position_rank": 4
+          "position_rank": 2
         },
         "2025": {
           "points": 43.0,
@@ -23420,7 +23435,7 @@
             "AST"
           ],
           "position": "TE",
-          "position_rank": 19
+          "position_rank": 20
         },
         "2025": {
           "points": 118.0,
@@ -25567,7 +25582,7 @@
             "AYP"
           ],
           "position": "TE",
-          "position_rank": 20
+          "position_rank": 21
         },
         "2024": {
           "points": 8.0,
@@ -26743,7 +26758,7 @@
             "AST"
           ],
           "position": "RB",
-          "position_rank": 41
+          "position_rank": 42
         },
         "2025": {
           "points": 128.0,
@@ -32801,7 +32816,7 @@
             "AYP"
           ],
           "position": "RB",
-          "position_rank": 57
+          "position_rank": 58
         },
         "2025": {
           "points": 17.0,
@@ -32968,7 +32983,7 @@
             "J/J"
           ],
           "position": "TE",
-          "position_rank": 16
+          "position_rank": 17
         }
       },
       "awards": [],
@@ -33317,19 +33332,19 @@
       ],
       "position": "RB",
       "nfl_team": "SEA",
-      "total_points": 0.0,
+      "total_points": 9.0,
       "games": 6,
       "starts": 0,
       "seasons": {
         "2026": {
-          "points": 0.0,
+          "points": 9.0,
           "games": 6,
           "starts": 0,
           "owners": [
             "AYP"
           ],
           "position": "RB",
-          "position_rank": 58
+          "position_rank": 54
         }
       },
       "awards": [],
@@ -33949,7 +33964,7 @@
             "GSA"
           ],
           "position": "K",
-          "position_rank": 8
+          "position_rank": 9
         },
         "2025": {
           "points": 103.0,
@@ -35829,12 +35844,12 @@
       ],
       "position": "WR",
       "nfl_team": "DAL",
-      "total_points": 622.0,
+      "total_points": 624.0,
       "games": 80,
       "starts": 35,
       "seasons": {
         "2026": {
-          "points": 116.0,
+          "points": 118.0,
           "games": 13,
           "starts": 4,
           "owners": [
@@ -36630,7 +36645,7 @@
             "RPA"
           ],
           "position": "OL",
-          "position_rank": 13
+          "position_rank": 14
         },
         "2025": {
           "points": 32.0,
@@ -38681,7 +38696,7 @@
             "WJK"
           ],
           "position": "OL",
-          "position_rank": 16
+          "position_rank": 17
         },
         "2025": {
           "points": 3.0,
@@ -40378,7 +40393,7 @@
             "RPA"
           ],
           "position": "RB",
-          "position_rank": 32
+          "position_rank": 33
         },
         "2025": {
           "points": 99.0,
@@ -41480,7 +41495,7 @@
             "WJK"
           ],
           "position": "D/ST",
-          "position_rank": 9
+          "position_rank": 10
         },
         "2023": {
           "points": 86.0,
@@ -41957,7 +41972,7 @@
             "RPA"
           ],
           "position": "RB",
-          "position_rank": 43
+          "position_rank": 44
         }
       },
       "awards": [],
@@ -45904,19 +45919,19 @@
       ],
       "position": "K",
       "nfl_team": "SEA",
-      "total_points": 543.0,
+      "total_points": 550.0,
       "games": 88,
       "starts": 40,
       "seasons": {
         "2026": {
-          "points": 59.0,
+          "points": 66.0,
           "games": 13,
           "starts": 12,
           "owners": [
             "CGK"
           ],
           "position": "K",
-          "position_rank": 15
+          "position_rank": 14
         },
         "2025": {
           "points": 145.0,
@@ -46080,7 +46095,7 @@
           "start_week": 1,
           "end_season": 2026,
           "end_week": 13,
-          "points": 204.0,
+          "points": 211.0,
           "games": 30,
           "starts": 28,
           "weekly_points": [
@@ -46218,6 +46233,11 @@
               2026,
               12,
               5.0
+            ],
+            [
+              2026,
+              13,
+              7.0
             ]
           ],
           "ongoing": true
@@ -46523,19 +46543,19 @@
       ],
       "position": "RB",
       "nfl_team": "DAL",
-      "total_points": 741.0,
+      "total_points": 745.0,
       "games": 96,
       "starts": 20,
       "seasons": {
         "2026": {
-          "points": 186.0,
+          "points": 190.0,
           "games": 13,
           "starts": 2,
           "owners": [
             "CGK"
           ],
           "position": "RB",
-          "position_rank": 7
+          "position_rank": 5
         },
         "2025": {
           "points": 195.0,
@@ -46778,12 +46798,12 @@
       ],
       "position": "WR",
       "nfl_team": "SEA",
-      "total_points": 644.0,
+      "total_points": 647.0,
       "games": 64,
       "starts": 38,
       "seasons": {
         "2026": {
-          "points": 198.0,
+          "points": 201.0,
           "games": 13,
           "starts": 12,
           "owners": [
@@ -46866,7 +46886,7 @@
           "start_week": 1,
           "end_season": 2026,
           "end_week": 13,
-          "points": 498.0,
+          "points": 501.0,
           "games": 47,
           "starts": 36,
           "weekly_points": [
@@ -47044,6 +47064,11 @@
               2026,
               12,
               19.0
+            ],
+            [
+              2026,
+              13,
+              3.0
             ]
           ],
           "ongoing": true
@@ -48303,7 +48328,7 @@
             "GSA"
           ],
           "position": "RB",
-          "position_rank": 38
+          "position_rank": 39
         }
       },
       "awards": [],
@@ -50540,7 +50565,7 @@
             "WJK"
           ],
           "position": "RB",
-          "position_rank": 55
+          "position_rank": 56
         }
       },
       "awards": [],
@@ -51844,7 +51869,7 @@
             "WJK"
           ],
           "position": "RB",
-          "position_rank": 33
+          "position_rank": 34
         },
         "2025": {
           "points": 94.0,
@@ -52924,7 +52949,7 @@
             "SLS"
           ],
           "position": "RB",
-          "position_rank": 40
+          "position_rank": 41
         },
         "2025": {
           "points": 192.0,
@@ -55654,7 +55679,7 @@
             "AST"
           ],
           "position": "TE",
-          "position_rank": 17
+          "position_rank": 18
         },
         "2025": {
           "points": 62.0,
@@ -56159,7 +56184,7 @@
             "AST"
           ],
           "position": "RB",
-          "position_rank": 34
+          "position_rank": 35
         }
       },
       "awards": [],
@@ -59559,7 +59584,7 @@
             "CGK"
           ],
           "position": "TE",
-          "position_rank": 11
+          "position_rank": 12
         },
         "2025": {
           "points": 108.0,
@@ -62981,7 +63006,7 @@
             "WJK"
           ],
           "position": "D/ST",
-          "position_rank": 11
+          "position_rank": 12
         },
         "2025": {
           "points": 115.0,
@@ -63327,7 +63352,7 @@
             "S/T"
           ],
           "position": "OL",
-          "position_rank": 2
+          "position_rank": 3
         },
         "2025": {
           "points": 44.0,
@@ -64093,7 +64118,7 @@
             "AYP"
           ],
           "position": "RB",
-          "position_rank": 42
+          "position_rank": 43
         },
         "2024": {
           "points": 1.0,
@@ -68004,7 +68029,7 @@
             "RPA"
           ],
           "position": "TE",
-          "position_rank": 12
+          "position_rank": 13
         },
         "2025": {
           "points": 29.0,
@@ -71226,7 +71251,7 @@
             "AST"
           ],
           "position": "OL",
-          "position_rank": 15
+          "position_rank": 16
         },
         "2025": {
           "points": -13.0,
@@ -72377,7 +72402,7 @@
             "SLS"
           ],
           "position": "OL",
-          "position_rank": 14
+          "position_rank": 15
         },
         "2025": {
           "points": 17.0,
@@ -75138,7 +75163,7 @@
             "J/J"
           ],
           "position": "RB",
-          "position_rank": 37
+          "position_rank": 38
         }
       },
       "awards": [],
@@ -78435,7 +78460,7 @@
             "S/T"
           ],
           "position": "RB",
-          "position_rank": 39
+          "position_rank": 40
         },
         "2025": {
           "points": 147.0,
@@ -79376,7 +79401,7 @@
             "CGK"
           ],
           "position": "RB",
-          "position_rank": 56
+          "position_rank": 57
         },
         "2025": {
           "points": 9.0,
@@ -81823,12 +81848,12 @@
       ],
       "position": "QB",
       "nfl_team": "SEA",
-      "total_points": 903.0,
+      "total_points": 908.0,
       "games": 59,
       "starts": 15,
       "seasons": {
         "2026": {
-          "points": 120.0,
+          "points": 125.0,
           "games": 13,
           "starts": 4,
           "owners": [
@@ -81956,7 +81981,7 @@
           "start_week": 4,
           "end_season": 2026,
           "end_week": 13,
-          "points": 284.0,
+          "points": 289.0,
           "games": 44,
           "starts": 15,
           "weekly_points": [
@@ -82024,6 +82049,11 @@
               2026,
               12,
               18.0
+            ],
+            [
+              2026,
+              13,
+              5.0
             ]
           ],
           "ongoing": true
@@ -82941,7 +82971,7 @@
             "S/T"
           ],
           "position": "OL",
-          "position_rank": 3
+          "position_rank": 4
         },
         "2025": {
           "points": 32.0,
@@ -84854,7 +84884,7 @@
             "CGK"
           ],
           "position": "RB",
-          "position_rank": 54
+          "position_rank": 55
         },
         "2023": {
           "points": 1.0,
@@ -84906,19 +84936,19 @@
       ],
       "position": "D/ST",
       "nfl_team": "SEA",
-      "total_points": 502.0,
+      "total_points": 514.0,
       "games": 77,
       "starts": 30,
       "seasons": {
         "2026": {
-          "points": 72.0,
+          "points": 84.0,
           "games": 13,
           "starts": 6,
           "owners": [
             "SLS"
           ],
           "position": "D/ST",
-          "position_rank": 12
+          "position_rank": 9
         },
         "2025": {
           "points": 150.0,
@@ -85190,19 +85220,19 @@
       ],
       "position": "OL",
       "nfl_team": "SEA",
-      "total_points": 23.0,
+      "total_points": 27.0,
       "games": 39,
       "starts": 19,
       "seasons": {
         "2026": {
-          "points": 6.0,
+          "points": 10.0,
           "games": 13,
           "starts": 10,
           "owners": [
             "GSA"
           ],
           "position": "OL",
-          "position_rank": 17
+          "position_rank": 13
         },
         "2025": {
           "points": 17.0,
@@ -85262,7 +85292,7 @@
           "start_week": 8,
           "end_season": 2026,
           "end_week": 13,
-          "points": 32.0,
+          "points": 36.0,
           "games": 23,
           "starts": 19,
           "weekly_points": [
@@ -85345,6 +85375,11 @@
               2026,
               10,
               2.0
+            ],
+            [
+              2026,
+              13,
+              4.0
             ]
           ],
           "ongoing": true
@@ -85371,7 +85406,7 @@
             "AST"
           ],
           "position": "RB",
-          "position_rank": 44
+          "position_rank": 45
         }
       },
       "awards": [],
@@ -86596,7 +86631,7 @@
             "AST"
           ],
           "position": "TE",
-          "position_rank": 21
+          "position_rank": 22
         },
         "2025": {
           "points": 53.0,
@@ -90380,7 +90415,7 @@
             "CGK"
           ],
           "position": "RB",
-          "position_rank": 35
+          "position_rank": 36
         },
         "2025": {
           "points": 201.0,
@@ -91512,7 +91547,7 @@
             "AYP"
           ],
           "position": "RB",
-          "position_rank": 45
+          "position_rank": 46
         },
         "2025": {
           "points": 140.0,
@@ -92757,7 +92792,7 @@
             "J/J"
           ],
           "position": "TE",
-          "position_rank": 13
+          "position_rank": 14
         },
         "2025": {
           "points": 81.0,
@@ -93933,7 +93968,7 @@
             "RPA"
           ],
           "position": "TE",
-          "position_rank": 22
+          "position_rank": 23
         },
         "2025": {
           "points": 28.0,
@@ -94569,7 +94604,7 @@
             "CWR"
           ],
           "position": "TE",
-          "position_rank": 14
+          "position_rank": 15
         },
         "2025": {
           "points": 101.0,
@@ -97679,19 +97714,19 @@
       ],
       "position": "RB",
       "nfl_team": "SEA",
-      "total_points": 308.0,
+      "total_points": 332.0,
       "games": 59,
       "starts": 2,
       "seasons": {
         "2026": {
-          "points": 24.0,
+          "points": 48.0,
           "games": 13,
           "starts": 1,
           "owners": [
             "S/T"
           ],
           "position": "RB",
-          "position_rank": 46
+          "position_rank": 32
         },
         "2025": {
           "points": 137.0,
@@ -97754,10 +97789,16 @@
           "start_week": 8,
           "end_season": 2026,
           "end_week": 13,
-          "points": 0.0,
+          "points": 24.0,
           "games": 40,
           "starts": 1,
-          "weekly_points": [],
+          "weekly_points": [
+            [
+              2026,
+              13,
+              24.0
+            ]
+          ],
           "ongoing": true
         }
       ],
@@ -98696,7 +98737,7 @@
       "Seasons": "7",
       "Record": "66-32-3",
       "Win%": "65.3%",
-      "Points For": "9407",
+      "Points For": "9414",
       "Playoff Berths": "5",
       "Playoff Record": "6-4",
       "Playoff Win%": "60.0%",
@@ -98713,7 +98754,7 @@
       "Seasons": "7",
       "Record": "65-35-1",
       "Win%": "64.4%",
-      "Points For": "9528",
+      "Points For": "9532",
       "Playoff Berths": "5",
       "Playoff Record": "7-3",
       "Playoff Win%": "70.0%",
@@ -98781,7 +98822,7 @@
       "Seasons": "5",
       "Record": "39-34",
       "Win%": "53.4%",
-      "Points For": "6335",
+      "Points For": "6361",
       "Playoff Berths": "3",
       "Playoff Record": "3-3",
       "Playoff Win%": "50.0%",
@@ -98798,7 +98839,7 @@
       "Seasons": "6",
       "Record": "45-41-1",
       "Win%": "51.7%",
-      "Points For": "7571",
+      "Points For": "7597",
       "Playoff Berths": "3",
       "Playoff Record": "3-3",
       "Playoff Win%": "50.0%",
@@ -98832,7 +98873,7 @@
       "Seasons": "7",
       "Record": "44-55-2",
       "Win%": "43.6%",
-      "Points For": "7952",
+      "Points For": "7957",
       "Playoff Berths": "1",
       "Playoff Record": "0-2",
       "Playoff Win%": "0.0%",
@@ -98866,7 +98907,7 @@
       "Seasons": "6",
       "Record": "35-50-2",
       "Win%": "40.2%",
-      "Points For": "6713",
+      "Points For": "6725",
       "Playoff Berths": "1",
       "Playoff Record": "1-1",
       "Playoff Win%": "50.0%",
@@ -98917,7 +98958,7 @@
       "Seasons": "3",
       "Record": "15-28",
       "Win%": "34.9%",
-      "Points For": "3384",
+      "Points For": "3399",
       "Playoff Berths": "0",
       "Playoff Record": "0-0",
       "Playoff Win%": "0.0%",
@@ -99027,8 +99068,8 @@
         "team1_wins": 3,
         "team2_wins": 5,
         "ties": 0,
-        "team1_pf": 531.0,
-        "team2_pf": 585.0,
+        "team1_pf": 546.0,
+        "team2_pf": 597.0,
         "games": 8,
         "leader": "RPA"
       },
@@ -99203,7 +99244,7 @@
         "team1_wins": 2,
         "team2_wins": 6,
         "ties": 0,
-        "team1_pf": 608.0,
+        "team1_pf": 613.0,
         "team2_pf": 735.0,
         "games": 8,
         "leader": "SLS"
@@ -99335,7 +99376,7 @@
         "team1_wins": 8,
         "team2_wins": 3,
         "ties": 0,
-        "team1_pf": 1020.0,
+        "team1_pf": 1027.0,
         "team2_pf": 795.0,
         "games": 11,
         "leader": "CGK"
@@ -99490,7 +99531,7 @@
         "team2_wins": 8,
         "ties": 0,
         "team1_pf": 970.0,
-        "team2_pf": 1097.0,
+        "team2_pf": 1123.0,
         "games": 12,
         "leader": "S/T"
       },
@@ -99577,7 +99618,7 @@
         "team1_wins": 4,
         "team2_wins": 1,
         "ties": 0,
-        "team1_pf": 461.0,
+        "team1_pf": 465.0,
         "team2_pf": 397.0,
         "games": 5,
         "leader": "GSA"
@@ -100029,8 +100070,8 @@
           "wins": 3,
           "losses": 5,
           "ties": 0,
-          "pf": 531.0,
-          "pa": 585.0
+          "pf": 546.0,
+          "pa": 597.0
         },
         "S/T": {
           "wins": 2,
@@ -100150,7 +100191,7 @@
           "wins": 2,
           "losses": 6,
           "ties": 0,
-          "pf": 608.0,
+          "pf": 613.0,
           "pa": 735.0
         },
         "WJK": {
@@ -100264,7 +100305,7 @@
           "wins": 8,
           "losses": 3,
           "ties": 0,
-          "pf": 1020.0,
+          "pf": 1027.0,
           "pa": 795.0
         }
       },
@@ -100465,7 +100506,7 @@
           "losses": 8,
           "ties": 0,
           "pf": 970.0,
-          "pa": 1097.0
+          "pa": 1123.0
         },
         "SLS": {
           "wins": 5,
@@ -100636,7 +100677,7 @@
           "wins": 4,
           "losses": 1,
           "ties": 0,
-          "pf": 461.0,
+          "pf": 465.0,
           "pa": 397.0
         },
         "JDK": {
@@ -100744,7 +100785,7 @@
           "losses": 4,
           "ties": 0,
           "pf": 397.0,
-          "pa": 461.0
+          "pa": 465.0
         },
         "JDK": {
           "wins": 0,
@@ -101236,8 +101277,8 @@
           "wins": 5,
           "losses": 3,
           "ties": 0,
-          "pf": 585.0,
-          "pa": 531.0
+          "pf": 597.0,
+          "pa": 546.0
         },
         "AYP": {
           "wins": 7,
@@ -101371,7 +101412,7 @@
           "wins": 8,
           "losses": 4,
           "ties": 0,
-          "pf": 1097.0,
+          "pf": 1123.0,
           "pa": 970.0
         },
         "CWR/SLS": {
@@ -101458,7 +101499,7 @@
           "losses": 2,
           "ties": 0,
           "pf": 735.0,
-          "pa": 608.0
+          "pa": 613.0
         },
         "CGK": {
           "wins": 2,
@@ -101572,7 +101613,7 @@
           "losses": 8,
           "ties": 0,
           "pf": 795.0,
-          "pa": 1020.0
+          "pa": 1027.0
         },
         "CGK/SRY": {
           "wins": 1,
@@ -101671,9 +101712,9 @@
           "wins": 5,
           "losses": 8,
           "ties": 0,
-          "totalPoints": 1163.0,
+          "totalPoints": 1167.0,
           "gamesPlayed": 13,
-          "ppg": 89.46153846153847,
+          "ppg": 89.76923076923077,
           "highestScore": {
             "score": 121.0,
             "week": 9,
@@ -101937,9 +101978,9 @@
         "wins": 74,
         "losses": 38,
         "ties": 1,
-        "totalPoints": 10656.0,
+        "totalPoints": 10660.0,
         "gamesPlayed": 113,
-        "ppg": 94.30088495575221,
+        "ppg": 94.33628318584071,
         "biggestWin": {
           "margin": 131.0,
           "week": 5,
@@ -102807,7 +102848,7 @@
             {
               "season": 2026,
               "week": 13,
-              "teamScore": 74.0,
+              "teamScore": 78.0,
               "opponentScore": 69.0,
               "result": "win"
             },
@@ -103198,9 +103239,9 @@
           "losses": 38,
           "ties": 1,
           "winPct": 65.929203539823,
-          "totalPoints": 10656.0,
+          "totalPoints": 10660.0,
           "gamesPlayed": 113,
-          "ppg": 94.30088495575221,
+          "ppg": 94.33628318584071,
           "rings": 3
         }
       ]
@@ -103214,9 +103255,9 @@
           "wins": 10,
           "losses": 3,
           "ties": 0,
-          "totalPoints": 1228.0,
+          "totalPoints": 1235.0,
           "gamesPlayed": 13,
-          "ppg": 94.46153846153847,
+          "ppg": 95.0,
           "highestScore": {
             "score": 121.0,
             "week": 10,
@@ -103484,9 +103525,9 @@
         "wins": 74,
         "losses": 36,
         "ties": 3,
-        "totalPoints": 10526.0,
+        "totalPoints": 10533.0,
         "gamesPlayed": 113,
-        "ppg": 93.15044247787611,
+        "ppg": 93.21238938053098,
         "biggestWin": {
           "margin": 75.0,
           "week": 11,
@@ -104034,7 +104075,7 @@
             {
               "season": 2026,
               "week": 13,
-              "teamScore": 84.0,
+              "teamScore": 91.0,
               "opponentScore": 94.0,
               "result": "loss"
             },
@@ -104745,9 +104786,9 @@
           "losses": 36,
           "ties": 3,
           "winPct": 66.8141592920354,
-          "totalPoints": 10526.0,
+          "totalPoints": 10533.0,
           "gamesPlayed": 113,
-          "ppg": 93.15044247787611,
+          "ppg": 93.21238938053098,
           "rings": 1
         }
       ]
@@ -104761,9 +104802,9 @@
           "wins": 5,
           "losses": 8,
           "ties": 0,
-          "totalPoints": 1090.0,
+          "totalPoints": 1102.0,
           "gamesPlayed": 13,
-          "ppg": 83.84615384615384,
+          "ppg": 84.76923076923077,
           "highestScore": {
             "score": 130.0,
             "week": 2,
@@ -105035,9 +105076,9 @@
         "wins": 43,
         "losses": 65,
         "ties": 2,
-        "totalPoints": 8596.0,
+        "totalPoints": 8608.0,
         "gamesPlayed": 110,
-        "ppg": 78.14545454545454,
+        "ppg": 78.25454545454545,
         "biggestWin": {
           "margin": 60.0,
           "week": 2,
@@ -105051,8 +105092,8 @@
           "name": "Dak Prescott",
           "position": "QB",
           "nfl_team": "DAL",
-          "totalPoints": 1204.0,
-          "gamesStarted": 55
+          "totalPoints": 1213.0,
+          "gamesStarted": 56
         },
         {
           "name": "Justin Jefferson",
@@ -105065,8 +105106,8 @@
           "name": "Jaxon Smith-Njigba",
           "position": "WR",
           "nfl_team": "SEA",
-          "totalPoints": 498.0,
-          "gamesStarted": 35
+          "totalPoints": 501.0,
+          "gamesStarted": 36
         },
         {
           "name": "Najee Harris",
@@ -105800,8 +105841,8 @@
             {
               "season": 2026,
               "week": 13,
-              "teamScore": 62.0,
-              "opponentScore": 71.0,
+              "teamScore": 74.0,
+              "opponentScore": 86.0,
               "result": "loss"
             },
             {
@@ -106340,9 +106381,9 @@
           "losses": 54,
           "ties": 2,
           "winPct": 41.48936170212766,
-          "totalPoints": 7268.0,
+          "totalPoints": 7280.0,
           "gamesPlayed": 94,
-          "ppg": 77.31914893617021,
+          "ppg": 77.44680851063829,
           "rings": 0
         },
         {
@@ -106371,9 +106412,9 @@
           "wins": 10,
           "losses": 3,
           "ties": 0,
-          "totalPoints": 1303.0,
+          "totalPoints": 1329.0,
           "gamesPlayed": 13,
-          "ppg": 100.23076923076923,
+          "ppg": 102.23076923076923,
           "highestScore": {
             "score": 126.0,
             "week": 1,
@@ -106563,9 +106604,9 @@
         "wins": 42,
         "losses": 38,
         "ties": 0,
-        "totalPoints": 6958.0,
+        "totalPoints": 6984.0,
         "gamesPlayed": 80,
-        "ppg": 86.975,
+        "ppg": 87.3,
         "biggestWin": {
           "margin": 71.0,
           "week": 8,
@@ -106628,8 +106669,8 @@
           "name": "Brandon Aubrey",
           "position": "K",
           "nfl_team": "DAL",
-          "totalPoints": 288.0,
-          "gamesStarted": 36
+          "totalPoints": 290.0,
+          "gamesStarted": 37
         },
         {
           "name": "Minnesota Vikings",
@@ -106862,6 +106903,13 @@
         },
         {
           "score": 121.0,
+          "week": 13,
+          "season": 2026,
+          "opponent": "CWR",
+          "result": "W"
+        },
+        {
+          "score": 121.0,
           "week": 3,
           "season": 2025,
           "opponent": "AST",
@@ -106872,13 +106920,6 @@
           "week": 7,
           "season": 2026,
           "opponent": "J/J",
-          "result": "W"
-        },
-        {
-          "score": 117.0,
-          "week": 4,
-          "season": 2024,
-          "opponent": "CWR",
           "result": "W"
         }
       ],
@@ -106895,7 +106936,7 @@
             {
               "season": 2026,
               "week": 13,
-              "teamScore": 95.0,
+              "teamScore": 121.0,
               "opponentScore": 85.0,
               "result": "win"
             },
@@ -107569,9 +107610,9 @@
           "losses": 38,
           "ties": 0,
           "winPct": 52.5,
-          "totalPoints": 6958.0,
+          "totalPoints": 6984.0,
           "gamesPlayed": 80,
-          "ppg": 86.975,
+          "ppg": 87.3,
           "rings": 1
         }
       ]
@@ -108610,7 +108651,7 @@
               "season": 2026,
               "week": 13,
               "teamScore": 85.0,
-              "opponentScore": 95.0,
+              "opponentScore": 121.0,
               "result": "loss"
             },
             {
@@ -109971,7 +110012,7 @@
               "season": 2026,
               "week": 13,
               "teamScore": 69.0,
-              "opponentScore": 74.0,
+              "opponentScore": 78.0,
               "result": "loss"
             },
             {
@@ -111760,7 +111801,7 @@
               "season": 2026,
               "week": 13,
               "teamScore": 64.0,
-              "opponentScore": 54.0,
+              "opponentScore": 59.0,
               "result": "win"
             },
             {
@@ -112195,9 +112236,9 @@
           "wins": 4,
           "losses": 9,
           "ties": 0,
-          "totalPoints": 931.0,
+          "totalPoints": 936.0,
           "gamesPlayed": 13,
-          "ppg": 71.61538461538461,
+          "ppg": 72.0,
           "highestScore": {
             "score": 106.0,
             "week": 6,
@@ -112469,9 +112510,9 @@
         "wins": 46,
         "losses": 63,
         "ties": 2,
-        "totalPoints": 8794.0,
+        "totalPoints": 8799.0,
         "gamesPlayed": 111,
-        "ppg": 79.22522522522523,
+        "ppg": 79.27027027027027,
         "biggestWin": {
           "margin": 121.0,
           "week": 17,
@@ -113533,7 +113574,7 @@
             {
               "season": 2026,
               "week": 13,
-              "teamScore": 54.0,
+              "teamScore": 59.0,
               "opponentScore": 64.0,
               "result": "loss"
             },
@@ -113716,9 +113757,9 @@
           "losses": 63,
           "ties": 2,
           "winPct": 42.34234234234234,
-          "totalPoints": 8794.0,
+          "totalPoints": 8799.0,
           "gamesPlayed": 111,
-          "ppg": 79.22522522522523,
+          "ppg": 79.27027027027027,
           "rings": 0
         }
       ]
@@ -113732,9 +113773,9 @@
           "wins": 5,
           "losses": 8,
           "ties": 0,
-          "totalPoints": 1028.0,
+          "totalPoints": 1043.0,
           "gamesPlayed": 13,
-          "ppg": 79.07692307692308,
+          "ppg": 80.23076923076923,
           "highestScore": {
             "score": 102.0,
             "week": 4,
@@ -114006,9 +114047,9 @@
         "wins": 45,
         "losses": 66,
         "ties": 0,
-        "totalPoints": 8614.0,
+        "totalPoints": 8629.0,
         "gamesPlayed": 111,
-        "ppg": 77.6036036036036,
+        "ppg": 77.73873873873873,
         "biggestWin": {
           "margin": 72.0,
           "week": 7,
@@ -114071,8 +114112,8 @@
           "name": "CeeDee Lamb",
           "position": "WR",
           "nfl_team": "DAL",
-          "totalPoints": 419.0,
-          "gamesStarted": 35
+          "totalPoints": 434.0,
+          "gamesStarted": 36
         },
         {
           "name": "George Kittle",
@@ -114486,8 +114527,8 @@
             {
               "season": 2026,
               "week": 13,
-              "teamScore": 71.0,
-              "opponentScore": 62.0,
+              "teamScore": 86.0,
+              "opponentScore": 74.0,
               "result": "win"
             },
             {
@@ -115337,9 +115378,9 @@
           "losses": 31,
           "ties": 0,
           "winPct": 34.04255319148936,
-          "totalPoints": 3658.0,
+          "totalPoints": 3673.0,
           "gamesPlayed": 47,
-          "ppg": 77.82978723404256,
+          "ppg": 78.14893617021276,
           "rings": 0
         },
         {
@@ -116088,7 +116129,7 @@
               "season": 2026,
               "week": 13,
               "teamScore": 94.0,
-              "opponentScore": 84.0,
+              "opponentScore": 91.0,
               "result": "win"
             },
             {
@@ -116911,5 +116952,5 @@
   "completed_through": {
     "2026": 13
   },
-  "updated_at": "2026-12-08T04:47:41.955166+00:00"
+  "updated_at": "2026-12-08T05:51:09.425075+00:00"
 }

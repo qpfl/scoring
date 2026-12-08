@@ -1,6 +1,6 @@
 {
   "week": 13,
-  "scored_at": "2026-12-08T05:15:37.627968+00:00",
+  "scored_at": "2026-12-08T05:50:59.729662+00:00",
   "teams": [
     {
       "name": "2 Billion Dollar Pitts",
@@ -120,15 +120,19 @@
           "name": "Javonte Williams",
           "nfl_team": "DAL",
           "position": "RB",
-          "score": 0.0,
-          "found": false,
+          "score": 4.0,
+          "found": true,
           "starter": false,
           "projected_points": 12.0,
           "nfl_opponent": "SEA",
           "nfl_is_home": false,
           "kickoff": "2026-12-08T01:15:00+00:00",
           "game_final": true,
-          "on_bye": false
+          "on_bye": false,
+          "breakdown": {
+            "rushing_yards": 3,
+            "receiving_yards": 1
+          }
         },
         {
           "name": "DK Metcalf",
@@ -269,15 +273,22 @@
           "name": "Jason Myers",
           "nfl_team": "SEA",
           "position": "K",
-          "score": 0.0,
-          "found": false,
+          "score": 7.0,
+          "found": true,
           "starter": true,
           "projected_points": 7.0,
           "nfl_opponent": "DAL",
           "nfl_is_home": true,
           "kickoff": "2026-12-08T01:15:00+00:00",
           "game_final": true,
-          "on_bye": false
+          "on_bye": false,
+          "breakdown": {
+            "pat_made": 3,
+            "pat_missed": -2,
+            "fg_1_29": 1,
+            "fg_30_39": 2,
+            "fg_40_49": 3
+          }
         },
         {
           "name": "Daniel Carlson",
@@ -462,14 +473,14 @@
           }
         }
       ],
-      "total_score": 84.0,
+      "total_score": 91.0,
       "avatar": "images/avatars/CGK/2026-w1.png",
       "projection_ready": true,
       "projected_total": 91.0,
-      "win_probability": 0.2804,
-      "starters_remaining": 1,
+      "win_probability": 0.0,
+      "starters_remaining": 0,
       "pregame_total": 90.4,
-      "score_rank": 4
+      "score_rank": 3
     },
     {
       "name": "Drunk Darts Don't Count",
@@ -567,15 +578,20 @@
           "name": "Zach Charbonnet",
           "nfl_team": "SEA",
           "position": "RB",
-          "score": 0.0,
-          "found": false,
+          "score": 24.0,
+          "found": true,
           "starter": true,
           "projected_points": 7.0,
           "nfl_opponent": "DAL",
           "nfl_is_home": true,
           "kickoff": "2026-12-08T01:15:00+00:00",
           "game_final": true,
-          "on_bye": false
+          "on_bye": false,
+          "breakdown": {
+            "rushing_yards": 11,
+            "receiving_yards": 1,
+            "touchdowns": 12
+          }
         },
         {
           "name": "Emmett Johnson",
@@ -728,15 +744,19 @@
           "name": "Brandon Aubrey",
           "nfl_team": "DAL",
           "position": "K",
-          "score": 0.0,
-          "found": false,
+          "score": 2.0,
+          "found": true,
           "starter": true,
           "projected_points": 6.3,
           "nfl_opponent": "SEA",
           "nfl_is_home": false,
           "kickoff": "2026-12-08T01:15:00+00:00",
           "game_final": true,
-          "on_bye": false
+          "on_bye": false,
+          "breakdown": {
+            "pat_made": 1,
+            "fg_1_29": 1
+          }
         },
         {
           "name": "Chris Boswell",
@@ -909,11 +929,11 @@
           "on_bye": false
         }
       ],
-      "total_score": 95.0,
+      "total_score": 121.0,
       "projection_ready": true,
-      "projected_total": 108.5,
-      "win_probability": 0.99,
-      "starters_remaining": 2,
+      "projected_total": 121.0,
+      "win_probability": 1.0,
+      "starters_remaining": 0,
       "pregame_total": 84.4,
       "score_rank": 1
     },
@@ -1386,10 +1406,10 @@
       "avatar": "images/avatars/CWR/2026-w1.png",
       "projection_ready": true,
       "projected_total": 85.0,
-      "win_probability": 0.01,
+      "win_probability": 0.0,
       "starters_remaining": 0,
       "pregame_total": 83.0,
-      "score_rank": 3
+      "score_rank": 5
     },
     {
       "name": "Burrow my Dicker in my Strange Nabers til it Hurts",
@@ -1684,15 +1704,21 @@
           "name": "Seattle Seahawks",
           "nfl_team": "SEA",
           "position": "D/ST",
-          "score": 0.0,
-          "found": false,
+          "score": 12.0,
+          "found": true,
           "starter": false,
           "projected_points": 6.6,
           "nfl_opponent": "DAL",
           "nfl_is_home": true,
           "kickoff": "2026-12-08T01:15:00+00:00",
           "game_final": true,
-          "on_bye": false
+          "on_bye": false,
+          "breakdown": {
+            "points_allowed": 4,
+            "interceptions": 4,
+            "fumble_recoveries": 2,
+            "sacks": 2
+          }
         },
         {
           "name": "Pittsburgh Steelers",
@@ -1852,10 +1878,10 @@
       "avatar": "images/avatars/SLS/2026-w0.png",
       "projection_ready": true,
       "projected_total": 64.0,
-      "win_probability": 0.1928,
+      "win_probability": 1.0,
       "starters_remaining": 0,
       "pregame_total": 83.7,
-      "score_rank": 8
+      "score_rank": 9
     },
     {
       "name": "If You Ain't First You're Last",
@@ -1977,15 +2003,19 @@
           "name": "CeeDee Lamb",
           "nfl_team": "DAL",
           "position": "WR",
-          "score": 0.0,
-          "found": false,
+          "score": 15.0,
+          "found": true,
           "starter": true,
           "projected_points": 10.1,
           "nfl_opponent": "SEA",
           "nfl_is_home": false,
           "kickoff": "2026-12-08T01:15:00+00:00",
           "game_final": true,
-          "on_bye": false
+          "on_bye": false,
+          "breakdown": {
+            "receiving_yards": 9,
+            "touchdowns": 6
+          }
         },
         {
           "name": "Tetairoa McMillan",
@@ -2210,15 +2240,20 @@
           "name": "Dallas Cowboys",
           "nfl_team": "DAL",
           "position": "OL",
-          "score": 0.0,
-          "found": false,
+          "score": 1.0,
+          "found": true,
           "starter": false,
           "projected_points": 1.6,
           "nfl_opponent": "SEA",
           "nfl_is_home": false,
           "kickoff": "2026-12-08T01:15:00+00:00",
           "game_final": true,
-          "on_bye": false
+          "on_bye": false,
+          "breakdown": {
+            "passing_yards": 2,
+            "rushing_yards": 1,
+            "sacks_allowed": -2
+          }
         },
         {
           "name": "Minnesota Vikings",
@@ -2305,14 +2340,14 @@
           }
         }
       ],
-      "total_score": 71.0,
+      "total_score": 86.0,
       "avatar": "images/avatars/AST/2026-w0.png",
       "projection_ready": true,
-      "projected_total": 81.6,
-      "win_probability": 0.01,
-      "starters_remaining": 1,
+      "projected_total": 86.0,
+      "win_probability": 1.0,
+      "starters_remaining": 0,
       "pregame_total": 72.9,
-      "score_rank": 6
+      "score_rank": 4
     },
     {
       "name": "OmaRyan it's So Big",
@@ -2342,15 +2377,21 @@
           "name": "Dak Prescott",
           "nfl_team": "DAL",
           "position": "QB",
-          "score": 0.0,
-          "found": false,
+          "score": 9.0,
+          "found": true,
           "starter": true,
           "projected_points": 21.4,
           "nfl_opponent": "SEA",
           "nfl_is_home": false,
           "kickoff": "2026-12-08T01:15:00+00:00",
           "game_final": true,
-          "on_bye": false
+          "on_bye": false,
+          "breakdown": {
+            "passing_yards": 7,
+            "rushing_yards": 2,
+            "touchdowns": 6,
+            "turnovers": -6
+          }
         },
         {
           "name": "J.J. McCarthy",
@@ -2454,15 +2495,18 @@
           "name": "Jaxon Smith-Njigba",
           "nfl_team": "SEA",
           "position": "WR",
-          "score": 0.0,
-          "found": false,
+          "score": 3.0,
+          "found": true,
           "starter": true,
           "projected_points": 15.7,
           "nfl_opponent": "DAL",
           "nfl_is_home": true,
           "kickoff": "2026-12-08T01:15:00+00:00",
           "game_final": true,
-          "on_bye": false
+          "on_bye": false,
+          "breakdown": {
+            "receiving_yards": 3
+          }
         },
         {
           "name": "Chris Godwin Sr.",
@@ -2753,13 +2797,13 @@
           }
         }
       ],
-      "total_score": 62.0,
+      "total_score": 74.0,
       "projection_ready": true,
-      "projected_total": 105.8,
-      "win_probability": 0.99,
-      "starters_remaining": 3,
+      "projected_total": 74.0,
+      "win_probability": 0.0,
+      "starters_remaining": 0,
       "pregame_total": 79.4,
-      "score_rank": 9
+      "score_rank": 7
     },
     {
       "name": "Sydney Sweeney has Great Jean(ty)s",
@@ -2917,15 +2961,18 @@
           "name": "George Pickens",
           "nfl_team": "DAL",
           "position": "WR",
-          "score": 0.0,
-          "found": false,
+          "score": 2.0,
+          "found": true,
           "starter": false,
           "projected_points": 7.8,
           "nfl_opponent": "SEA",
           "nfl_is_home": false,
           "kickoff": "2026-12-08T01:15:00+00:00",
           "game_final": true,
-          "on_bye": false
+          "on_bye": false,
+          "breakdown": {
+            "receiving_yards": 2
+          }
         },
         {
           "name": "Xavier Worthy",
@@ -3230,10 +3277,10 @@
       "total_score": 69.0,
       "projection_ready": true,
       "projected_total": 69.0,
-      "win_probability": 0.0157,
+      "win_probability": 0.0,
       "starters_remaining": 0,
       "pregame_total": 77.1,
-      "score_rank": 7
+      "score_rank": 8
     },
     {
       "name": "Austin Bowers",
@@ -3479,15 +3526,19 @@
           "name": "AJ Barner",
           "nfl_team": "SEA",
           "position": "TE",
-          "score": 0.0,
-          "found": false,
+          "score": 15.0,
+          "found": true,
           "starter": false,
           "projected_points": 4.0,
           "nfl_opponent": "DAL",
           "nfl_is_home": true,
           "kickoff": "2026-12-08T01:15:00+00:00",
           "game_final": true,
-          "on_bye": false
+          "on_bye": false,
+          "breakdown": {
+            "receiving_yards": 3,
+            "touchdowns": 12
+          }
         },
         {
           "name": "Tyler Loop",
@@ -3692,7 +3743,7 @@
       "total_score": 94.0,
       "projection_ready": true,
       "projected_total": 94.0,
-      "win_probability": 0.7196,
+      "win_probability": 1.0,
       "starters_remaining": 0,
       "pregame_total": 83.0,
       "score_rank": 2
@@ -4062,15 +4113,20 @@
           "name": "Seattle Seahawks",
           "nfl_team": "SEA",
           "position": "OL",
-          "score": 0.0,
-          "found": false,
+          "score": 4.0,
+          "found": true,
           "starter": true,
           "projected_points": 1.6,
           "nfl_opponent": "DAL",
           "nfl_is_home": true,
           "kickoff": "2026-12-08T01:15:00+00:00",
           "game_final": true,
-          "on_bye": false
+          "on_bye": false,
+          "breakdown": {
+            "passing_yards": 1,
+            "rushing_yards": 4,
+            "sacks_allowed": -1
+          }
         },
         {
           "name": "Washington Commanders",
@@ -4158,14 +4214,14 @@
           }
         }
       ],
-      "total_score": 74.0,
+      "total_score": 78.0,
       "avatar": "images/avatars/GSA/2026-w10.png",
       "projection_ready": true,
-      "projected_total": 75.6,
-      "win_probability": 0.9843,
-      "starters_remaining": 1,
+      "projected_total": 78.0,
+      "win_probability": 1.0,
+      "starters_remaining": 0,
       "pregame_total": 84.4,
-      "score_rank": 5
+      "score_rank": 6
     },
     {
       "name": "Tuten my a**hole",
@@ -4191,15 +4247,18 @@
           "name": "Sam Darnold",
           "nfl_team": "SEA",
           "position": "QB",
-          "score": 0.0,
-          "found": false,
+          "score": 5.0,
+          "found": true,
           "starter": true,
           "projected_points": 18.7,
           "nfl_opponent": "DAL",
           "nfl_is_home": true,
           "kickoff": "2026-12-08T01:15:00+00:00",
           "game_final": true,
-          "on_bye": false
+          "on_bye": false,
+          "breakdown": {
+            "passing_yards": 5
+          }
         },
         {
           "name": "Ty Simpson",
@@ -4579,14 +4638,18 @@
           "name": "Emanuel Wilson",
           "nfl_team": "SEA",
           "position": "RB",
-          "score": 0.0,
-          "found": false,
+          "score": 9.0,
+          "found": true,
           "projected_points": 9.4,
           "nfl_opponent": "DAL",
           "nfl_is_home": true,
           "kickoff": "2026-12-08T01:15:00+00:00",
           "game_final": true,
-          "on_bye": false
+          "on_bye": false,
+          "breakdown": {
+            "rushing_yards": 8,
+            "receiving_yards": 1
+          }
         },
         {
           "name": "Jakobi Meyers",
@@ -4621,11 +4684,11 @@
           }
         }
       ],
-      "total_score": 54.0,
+      "total_score": 59.0,
       "projection_ready": true,
-      "projected_total": 72.7,
-      "win_probability": 0.8072,
-      "starters_remaining": 1,
+      "projected_total": 59.0,
+      "win_probability": 0.0,
+      "starters_remaining": 0,
       "pregame_total": 75.5,
       "score_rank": 10
     }
@@ -4999,15 +5062,20 @@
             "name": "Seattle Seahawks",
             "nfl_team": "SEA",
             "position": "OL",
-            "score": 0.0,
-            "found": false,
+            "score": 4.0,
+            "found": true,
             "starter": true,
             "projected_points": 1.6,
             "nfl_opponent": "DAL",
             "nfl_is_home": true,
             "kickoff": "2026-12-08T01:15:00+00:00",
             "game_final": true,
-            "on_bye": false
+            "on_bye": false,
+            "breakdown": {
+              "passing_yards": 1,
+              "rushing_yards": 4,
+              "sacks_allowed": -1
+            }
           },
           {
             "name": "Washington Commanders",
@@ -5095,14 +5163,14 @@
             }
           }
         ],
-        "total_score": 74.0,
+        "total_score": 78.0,
         "avatar": "images/avatars/GSA/2026-w10.png",
         "projection_ready": true,
-        "projected_total": 75.6,
-        "win_probability": 0.9843,
-        "starters_remaining": 1,
+        "projected_total": 78.0,
+        "win_probability": 1.0,
+        "starters_remaining": 0,
         "pregame_total": 84.4,
-        "score_rank": 5
+        "score_rank": 6
       },
       "team2": {
         "name": "Sydney Sweeney has Great Jean(ty)s",
@@ -5260,15 +5328,18 @@
             "name": "George Pickens",
             "nfl_team": "DAL",
             "position": "WR",
-            "score": 0.0,
-            "found": false,
+            "score": 2.0,
+            "found": true,
             "starter": false,
             "projected_points": 7.8,
             "nfl_opponent": "SEA",
             "nfl_is_home": false,
             "kickoff": "2026-12-08T01:15:00+00:00",
             "game_final": true,
-            "on_bye": false
+            "on_bye": false,
+            "breakdown": {
+              "receiving_yards": 2
+            }
           },
           {
             "name": "Xavier Worthy",
@@ -5573,10 +5644,10 @@
         "total_score": 69.0,
         "projection_ready": true,
         "projected_total": 69.0,
-        "win_probability": 0.0157,
+        "win_probability": 0.0,
         "starters_remaining": 0,
         "pregame_total": 77.1,
-        "score_rank": 7
+        "score_rank": 8
       }
     },
     {
@@ -5608,15 +5679,21 @@
             "name": "Dak Prescott",
             "nfl_team": "DAL",
             "position": "QB",
-            "score": 0.0,
-            "found": false,
+            "score": 9.0,
+            "found": true,
             "starter": true,
             "projected_points": 21.4,
             "nfl_opponent": "SEA",
             "nfl_is_home": false,
             "kickoff": "2026-12-08T01:15:00+00:00",
             "game_final": true,
-            "on_bye": false
+            "on_bye": false,
+            "breakdown": {
+              "passing_yards": 7,
+              "rushing_yards": 2,
+              "touchdowns": 6,
+              "turnovers": -6
+            }
           },
           {
             "name": "J.J. McCarthy",
@@ -5720,15 +5797,18 @@
             "name": "Jaxon Smith-Njigba",
             "nfl_team": "SEA",
             "position": "WR",
-            "score": 0.0,
-            "found": false,
+            "score": 3.0,
+            "found": true,
             "starter": true,
             "projected_points": 15.7,
             "nfl_opponent": "DAL",
             "nfl_is_home": true,
             "kickoff": "2026-12-08T01:15:00+00:00",
             "game_final": true,
-            "on_bye": false
+            "on_bye": false,
+            "breakdown": {
+              "receiving_yards": 3
+            }
           },
           {
             "name": "Chris Godwin Sr.",
@@ -6019,13 +6099,13 @@
             }
           }
         ],
-        "total_score": 62.0,
+        "total_score": 74.0,
         "projection_ready": true,
-        "projected_total": 105.8,
-        "win_probability": 0.99,
-        "starters_remaining": 3,
+        "projected_total": 74.0,
+        "win_probability": 0.0,
+        "starters_remaining": 0,
         "pregame_total": 79.4,
-        "score_rank": 9
+        "score_rank": 7
       },
       "team2": {
         "name": "If You Ain't First You're Last",
@@ -6147,15 +6227,19 @@
             "name": "CeeDee Lamb",
             "nfl_team": "DAL",
             "position": "WR",
-            "score": 0.0,
-            "found": false,
+            "score": 15.0,
+            "found": true,
             "starter": true,
             "projected_points": 10.1,
             "nfl_opponent": "SEA",
             "nfl_is_home": false,
             "kickoff": "2026-12-08T01:15:00+00:00",
             "game_final": true,
-            "on_bye": false
+            "on_bye": false,
+            "breakdown": {
+              "receiving_yards": 9,
+              "touchdowns": 6
+            }
           },
           {
             "name": "Tetairoa McMillan",
@@ -6380,15 +6464,20 @@
             "name": "Dallas Cowboys",
             "nfl_team": "DAL",
             "position": "OL",
-            "score": 0.0,
-            "found": false,
+            "score": 1.0,
+            "found": true,
             "starter": false,
             "projected_points": 1.6,
             "nfl_opponent": "SEA",
             "nfl_is_home": false,
             "kickoff": "2026-12-08T01:15:00+00:00",
             "game_final": true,
-            "on_bye": false
+            "on_bye": false,
+            "breakdown": {
+              "passing_yards": 2,
+              "rushing_yards": 1,
+              "sacks_allowed": -2
+            }
           },
           {
             "name": "Minnesota Vikings",
@@ -6475,14 +6564,14 @@
             }
           }
         ],
-        "total_score": 71.0,
+        "total_score": 86.0,
         "avatar": "images/avatars/AST/2026-w0.png",
         "projection_ready": true,
-        "projected_total": 81.6,
-        "win_probability": 0.01,
-        "starters_remaining": 1,
+        "projected_total": 86.0,
+        "win_probability": 1.0,
+        "starters_remaining": 0,
         "pregame_total": 72.9,
-        "score_rank": 6
+        "score_rank": 4
       }
     },
     {
@@ -6604,15 +6693,19 @@
             "name": "Javonte Williams",
             "nfl_team": "DAL",
             "position": "RB",
-            "score": 0.0,
-            "found": false,
+            "score": 4.0,
+            "found": true,
             "starter": false,
             "projected_points": 12.0,
             "nfl_opponent": "SEA",
             "nfl_is_home": false,
             "kickoff": "2026-12-08T01:15:00+00:00",
             "game_final": true,
-            "on_bye": false
+            "on_bye": false,
+            "breakdown": {
+              "rushing_yards": 3,
+              "receiving_yards": 1
+            }
           },
           {
             "name": "DK Metcalf",
@@ -6753,15 +6846,22 @@
             "name": "Jason Myers",
             "nfl_team": "SEA",
             "position": "K",
-            "score": 0.0,
-            "found": false,
+            "score": 7.0,
+            "found": true,
             "starter": true,
             "projected_points": 7.0,
             "nfl_opponent": "DAL",
             "nfl_is_home": true,
             "kickoff": "2026-12-08T01:15:00+00:00",
             "game_final": true,
-            "on_bye": false
+            "on_bye": false,
+            "breakdown": {
+              "pat_made": 3,
+              "pat_missed": -2,
+              "fg_1_29": 1,
+              "fg_30_39": 2,
+              "fg_40_49": 3
+            }
           },
           {
             "name": "Daniel Carlson",
@@ -6946,14 +7046,14 @@
             }
           }
         ],
-        "total_score": 84.0,
+        "total_score": 91.0,
         "avatar": "images/avatars/CGK/2026-w1.png",
         "projection_ready": true,
         "projected_total": 91.0,
-        "win_probability": 0.2804,
-        "starters_remaining": 1,
+        "win_probability": 0.0,
+        "starters_remaining": 0,
         "pregame_total": 90.4,
-        "score_rank": 4
+        "score_rank": 3
       },
       "team2": {
         "name": "Austin Bowers",
@@ -7199,15 +7299,19 @@
             "name": "AJ Barner",
             "nfl_team": "SEA",
             "position": "TE",
-            "score": 0.0,
-            "found": false,
+            "score": 15.0,
+            "found": true,
             "starter": false,
             "projected_points": 4.0,
             "nfl_opponent": "DAL",
             "nfl_is_home": true,
             "kickoff": "2026-12-08T01:15:00+00:00",
             "game_final": true,
-            "on_bye": false
+            "on_bye": false,
+            "breakdown": {
+              "receiving_yards": 3,
+              "touchdowns": 12
+            }
           },
           {
             "name": "Tyler Loop",
@@ -7412,7 +7516,7 @@
         "total_score": 94.0,
         "projection_ready": true,
         "projected_total": 94.0,
-        "win_probability": 0.7196,
+        "win_probability": 1.0,
         "starters_remaining": 0,
         "pregame_total": 83.0,
         "score_rank": 2
@@ -7888,10 +7992,10 @@
         "avatar": "images/avatars/CWR/2026-w1.png",
         "projection_ready": true,
         "projected_total": 85.0,
-        "win_probability": 0.01,
+        "win_probability": 0.0,
         "starters_remaining": 0,
         "pregame_total": 83.0,
-        "score_rank": 3
+        "score_rank": 5
       },
       "team2": {
         "name": "Drunk Darts Don't Count",
@@ -7989,15 +8093,20 @@
             "name": "Zach Charbonnet",
             "nfl_team": "SEA",
             "position": "RB",
-            "score": 0.0,
-            "found": false,
+            "score": 24.0,
+            "found": true,
             "starter": true,
             "projected_points": 7.0,
             "nfl_opponent": "DAL",
             "nfl_is_home": true,
             "kickoff": "2026-12-08T01:15:00+00:00",
             "game_final": true,
-            "on_bye": false
+            "on_bye": false,
+            "breakdown": {
+              "rushing_yards": 11,
+              "receiving_yards": 1,
+              "touchdowns": 12
+            }
           },
           {
             "name": "Emmett Johnson",
@@ -8150,15 +8259,19 @@
             "name": "Brandon Aubrey",
             "nfl_team": "DAL",
             "position": "K",
-            "score": 0.0,
-            "found": false,
+            "score": 2.0,
+            "found": true,
             "starter": true,
             "projected_points": 6.3,
             "nfl_opponent": "SEA",
             "nfl_is_home": false,
             "kickoff": "2026-12-08T01:15:00+00:00",
             "game_final": true,
-            "on_bye": false
+            "on_bye": false,
+            "breakdown": {
+              "pat_made": 1,
+              "fg_1_29": 1
+            }
           },
           {
             "name": "Chris Boswell",
@@ -8331,11 +8444,11 @@
             "on_bye": false
           }
         ],
-        "total_score": 95.0,
+        "total_score": 121.0,
         "projection_ready": true,
-        "projected_total": 108.5,
-        "win_probability": 0.99,
-        "starters_remaining": 2,
+        "projected_total": 121.0,
+        "win_probability": 1.0,
+        "starters_remaining": 0,
         "pregame_total": 84.4,
         "score_rank": 1
       }
@@ -8634,15 +8747,21 @@
             "name": "Seattle Seahawks",
             "nfl_team": "SEA",
             "position": "D/ST",
-            "score": 0.0,
-            "found": false,
+            "score": 12.0,
+            "found": true,
             "starter": false,
             "projected_points": 6.6,
             "nfl_opponent": "DAL",
             "nfl_is_home": true,
             "kickoff": "2026-12-08T01:15:00+00:00",
             "game_final": true,
-            "on_bye": false
+            "on_bye": false,
+            "breakdown": {
+              "points_allowed": 4,
+              "interceptions": 4,
+              "fumble_recoveries": 2,
+              "sacks": 2
+            }
           },
           {
             "name": "Pittsburgh Steelers",
@@ -8802,10 +8921,10 @@
         "avatar": "images/avatars/SLS/2026-w0.png",
         "projection_ready": true,
         "projected_total": 64.0,
-        "win_probability": 0.1928,
+        "win_probability": 1.0,
         "starters_remaining": 0,
         "pregame_total": 83.7,
-        "score_rank": 8
+        "score_rank": 9
       },
       "team2": {
         "name": "Tuten my a**hole",
@@ -8831,15 +8950,18 @@
             "name": "Sam Darnold",
             "nfl_team": "SEA",
             "position": "QB",
-            "score": 0.0,
-            "found": false,
+            "score": 5.0,
+            "found": true,
             "starter": true,
             "projected_points": 18.7,
             "nfl_opponent": "DAL",
             "nfl_is_home": true,
             "kickoff": "2026-12-08T01:15:00+00:00",
             "game_final": true,
-            "on_bye": false
+            "on_bye": false,
+            "breakdown": {
+              "passing_yards": 5
+            }
           },
           {
             "name": "Ty Simpson",
@@ -9219,14 +9341,18 @@
             "name": "Emanuel Wilson",
             "nfl_team": "SEA",
             "position": "RB",
-            "score": 0.0,
-            "found": false,
+            "score": 9.0,
+            "found": true,
             "projected_points": 9.4,
             "nfl_opponent": "DAL",
             "nfl_is_home": true,
             "kickoff": "2026-12-08T01:15:00+00:00",
             "game_final": true,
-            "on_bye": false
+            "on_bye": false,
+            "breakdown": {
+              "rushing_yards": 8,
+              "receiving_yards": 1
+            }
           },
           {
             "name": "Jakobi Meyers",
@@ -9261,11 +9387,11 @@
             }
           }
         ],
-        "total_score": 54.0,
+        "total_score": 59.0,
         "projection_ready": true,
-        "projected_total": 72.7,
-        "win_probability": 0.8072,
-        "starters_remaining": 1,
+        "projected_total": 59.0,
+        "win_probability": 0.0,
+        "starters_remaining": 0,
         "pregame_total": 75.5,
         "score_rank": 10
       }

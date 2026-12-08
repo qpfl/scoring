@@ -5,16 +5,6 @@
   "history_through": "2026 Week 12",
   "headline": [
     {
-      "id": "same_week_average_low",
-      "category": "league",
-      "subjects": [],
-      "template": "Teams averaged 75.2 points, the lowest-scoring Week 13 in league history.",
-      "notability": 0.6,
-      "tags": [
-        "regular"
-      ]
-    },
-    {
       "id": "standings_new_leader",
       "category": "team",
       "subjects": [
@@ -33,42 +23,8 @@
       "subjects": [
         "J/J"
       ],
-      "template": "{team:J/J} lost to {team:GSA} by 5 but would have won by starting the best lineup on the roster (92), the 3rd time this season.",
-      "notability": 0.73,
-      "tags": [
-        "regular"
-      ]
-    },
-    {
-      "id": "lineup_cost",
-      "category": "team",
-      "subjects": [
-        "RPA"
-      ],
-      "template": "{team:RPA} lost to {team:AST} by 9 but would have won by starting the best lineup on the roster (82), the 4th time this season.",
-      "notability": 0.71,
-      "tags": [
-        "regular"
-      ]
-    },
-    {
-      "id": "week_margin_close",
-      "category": "league",
-      "subjects": [],
-      "template": "Games were decided by an average of 8.8 points, the 2nd-smallest average margin in a week in league history.",
-      "notability": 0.528,
-      "tags": [
-        "regular"
-      ]
-    },
-    {
-      "id": "lineup_cost",
-      "category": "team",
-      "subjects": [
-        "CWR"
-      ],
-      "template": "{team:CWR} lost to {team:S/T} by 10 but would have won by starting the best lineup on the roster (100), the 4th time this season.",
-      "notability": 0.65,
+      "template": "{team:J/J} lost to {team:GSA} by 9 but would have won by starting the best lineup on the roster (92), the 3rd time this season.",
+      "notability": 0.69,
       "tags": [
         "regular"
       ]
@@ -79,7 +35,7 @@
       "subjects": [
         "J/J"
       ],
-      "template": "Opponents have scored 1,340 points against {team:J/J} through 13 games, the most through 13 games in league history.",
+      "template": "Opponents have scored 1,344 points against {team:J/J} through 13 games, the most through 13 games in league history.",
       "notability": 0.6,
       "tags": [
         "regular"
@@ -112,33 +68,6 @@
       ]
     },
     {
-      "id": "player_swing",
-      "category": "player",
-      "subjects": [
-        "GSA",
-        "J/J"
-      ],
-      "template": "{team:GSA} beat {team:J/J} by 5; without Ja'Marr Chase's 17 points it would have been a loss.",
-      "notability": 0.342,
-      "tags": [
-        "regular"
-      ]
-    }
-  ],
-  "more": [
-    {
-      "id": "owner_passed_points",
-      "category": "team",
-      "subjects": [
-        "J/J"
-      ],
-      "template": "Joe W. passed Arnav for 4th place on the all-time career points list.",
-      "notability": 0.588,
-      "tags": [
-        "regular"
-      ]
-    },
-    {
       "id": "h2h_drought",
       "category": "team",
       "subjects": [
@@ -157,37 +86,49 @@
       "subjects": [
         "CWR"
       ],
-      "template": "Opponents have scored a combined 210.2 points below their season averages against {team:CWR} through 13 games, the most in league history.",
+      "template": "Opponents have scored a combined 192.2 points below their season averages against {team:CWR} through 13 games, the most in league history.",
       "notability": 0.55,
       "tags": [
         "regular"
       ]
     },
     {
-      "id": "scorigami_repeat",
+      "id": "schedule_luck_tough",
       "category": "team",
       "subjects": [
-        "AST",
-        "RPA"
+        "J/J"
       ],
-      "template": "{team:AST} beat {team:RPA} 71-62, a final the league had seen only once before (most recently Week 8, 2023).",
+      "template": "Opponents have scored a combined 184.8 points above their season averages against {team:J/J} through 13 games, the most in league history.",
       "notability": 0.55,
       "tags": [
         "regular"
       ]
     },
     {
-      "id": "zero_slots",
-      "category": "team",
+      "id": "player_swing",
+      "category": "player",
       "subjects": [
-        "RPA"
+        "WJK",
+        "CGK"
       ],
-      "template": "{team:RPA} got zero or negative points from 3 starters, one of only 13 lineups ever with 3+.",
-      "notability": 0.533,
+      "template": "{team:WJK} beat {team:CGK} by 3; without Brock Purdy's 37 points it would have been a loss.",
+      "notability": 0.425,
       "tags": [
         "regular"
       ]
     },
+    {
+      "id": "scorigami_week",
+      "category": "league",
+      "subjects": [],
+      "template": "Every game was a scorigami (86-74, 64-59, 94-91, 121-85 and 78-69), first-time finals that take the league to 483 unique final scores.",
+      "notability": 0.3,
+      "tags": [
+        "regular"
+      ]
+    }
+  ],
+  "more": [
     {
       "id": "h2h_streak",
       "category": "team",
@@ -208,6 +149,18 @@
         "S/T"
       ],
       "template": "{team:S/T} clinched a playoff spot with 2 games to play.",
+      "notability": 0.5,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "streak_losing",
+      "category": "team",
+      "subjects": [
+        "RPA"
+      ],
+      "template": "{team:RPA} {has:RPA} lost 5 straight.",
       "notability": 0.5,
       "tags": [
         "regular"
@@ -238,27 +191,32 @@
       ]
     },
     {
-      "id": "scorigami_week",
-      "category": "league",
-      "subjects": [],
-      "template": "4 of 5 games were scorigamis (64-54, 94-84, 95-85 and 74-69), first-time finals that take the league to 482 unique final scores.",
-      "notability": 0.3,
+      "id": "playoff_eliminated",
+      "category": "team",
+      "subjects": [
+        "J/J"
+      ],
+      "template": "{team:J/J} can no longer make the playoffs with 2 games to play.",
+      "notability": 0.4,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "player_swing",
+      "category": "player",
+      "subjects": [
+        "SLS",
+        "AYP"
+      ],
+      "template": "{team:SLS} beat {team:AYP} by 5; without Bucky Irving's 17 points it would have been a loss.",
+      "notability": 0.342,
       "tags": [
         "regular"
       ]
     }
   ],
   "all": [
-    {
-      "id": "same_week_average_low",
-      "category": "league",
-      "subjects": [],
-      "template": "Teams averaged 75.2 points, the lowest-scoring Week 13 in league history.",
-      "notability": 0.6,
-      "tags": [
-        "regular"
-      ]
-    },
     {
       "id": "standings_new_leader",
       "category": "team",
@@ -278,42 +236,8 @@
       "subjects": [
         "J/J"
       ],
-      "template": "{team:J/J} lost to {team:GSA} by 5 but would have won by starting the best lineup on the roster (92), the 3rd time this season.",
-      "notability": 0.73,
-      "tags": [
-        "regular"
-      ]
-    },
-    {
-      "id": "lineup_cost",
-      "category": "team",
-      "subjects": [
-        "RPA"
-      ],
-      "template": "{team:RPA} lost to {team:AST} by 9 but would have won by starting the best lineup on the roster (82), the 4th time this season.",
-      "notability": 0.71,
-      "tags": [
-        "regular"
-      ]
-    },
-    {
-      "id": "week_margin_close",
-      "category": "league",
-      "subjects": [],
-      "template": "Games were decided by an average of 8.8 points, the 2nd-smallest average margin in a week in league history.",
-      "notability": 0.528,
-      "tags": [
-        "regular"
-      ]
-    },
-    {
-      "id": "lineup_cost",
-      "category": "team",
-      "subjects": [
-        "CWR"
-      ],
-      "template": "{team:CWR} lost to {team:S/T} by 10 but would have won by starting the best lineup on the roster (100), the 4th time this season.",
-      "notability": 0.65,
+      "template": "{team:J/J} lost to {team:GSA} by 9 but would have won by starting the best lineup on the roster (92), the 3rd time this season.",
+      "notability": 0.69,
       "tags": [
         "regular"
       ]
@@ -324,20 +248,8 @@
       "subjects": [
         "J/J"
       ],
-      "template": "Opponents have scored 1,340 points against {team:J/J} through 13 games, the most through 13 games in league history.",
+      "template": "Opponents have scored 1,344 points against {team:J/J} through 13 games, the most through 13 games in league history.",
       "notability": 0.6,
-      "tags": [
-        "regular"
-      ]
-    },
-    {
-      "id": "owner_passed_points",
-      "category": "team",
-      "subjects": [
-        "J/J"
-      ],
-      "template": "Joe W. passed Arnav for 4th place on the all-time career points list.",
-      "notability": 0.588,
       "tags": [
         "regular"
       ]
@@ -387,7 +299,7 @@
       "subjects": [
         "CWR"
       ],
-      "template": "Opponents have scored a combined 210.2 points below their season averages against {team:CWR} through 13 games, the most in league history.",
+      "template": "Opponents have scored a combined 192.2 points below their season averages against {team:CWR} through 13 games, the most in league history.",
       "notability": 0.55,
       "tags": [
         "regular"
@@ -399,33 +311,8 @@
       "subjects": [
         "J/J"
       ],
-      "template": "Opponents have scored a combined 189 points above their season averages against {team:J/J} through 13 games, the most in league history.",
+      "template": "Opponents have scored a combined 184.8 points above their season averages against {team:J/J} through 13 games, the most in league history.",
       "notability": 0.55,
-      "tags": [
-        "regular"
-      ]
-    },
-    {
-      "id": "scorigami_repeat",
-      "category": "team",
-      "subjects": [
-        "AST",
-        "RPA"
-      ],
-      "template": "{team:AST} beat {team:RPA} 71-62, a final the league had seen only once before (most recently Week 8, 2023).",
-      "notability": 0.55,
-      "tags": [
-        "regular"
-      ]
-    },
-    {
-      "id": "zero_slots",
-      "category": "team",
-      "subjects": [
-        "RPA"
-      ],
-      "template": "{team:RPA} got zero or negative points from 3 starters, one of only 13 lineups ever with 3+.",
-      "notability": 0.533,
       "tags": [
         "regular"
       ]
@@ -463,6 +350,31 @@
       ],
       "template": "{team:RPA} {has:RPA} lost 5 straight.",
       "notability": 0.5,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "pace_high",
+      "category": "team",
+      "subjects": [
+        "S/T"
+      ],
+      "template": "{team:S/T} {has:S/T} scored 1,329 points through 13 games, the 2nd-most through 13 games in league history.",
+      "notability": 0.495,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "player_swing",
+      "category": "player",
+      "subjects": [
+        "WJK",
+        "CGK"
+      ],
+      "template": "{team:WJK} beat {team:CGK} by 3; without Brock Purdy's 37 points it would have been a loss.",
+      "notability": 0.425,
       "tags": [
         "regular"
       ]
@@ -516,25 +428,13 @@
       ]
     },
     {
-      "id": "pace_high",
-      "category": "team",
-      "subjects": [
-        "S/T"
-      ],
-      "template": "{team:S/T} {has:S/T} scored 1,303 points through 13 games, the 3rd-most through 13 games in league history.",
-      "notability": 0.388,
-      "tags": [
-        "regular"
-      ]
-    },
-    {
       "id": "player_swing",
       "category": "player",
       "subjects": [
-        "GSA",
-        "J/J"
+        "SLS",
+        "AYP"
       ],
-      "template": "{team:GSA} beat {team:J/J} by 5; without Ja'Marr Chase's 17 points it would have been a loss.",
+      "template": "{team:SLS} beat {team:AYP} by 5; without Bucky Irving's 17 points it would have been a loss.",
       "notability": 0.342,
       "tags": [
         "regular"
@@ -544,7 +444,7 @@
       "id": "scorigami_week",
       "category": "league",
       "subjects": [],
-      "template": "4 of 5 games were scorigamis (64-54, 94-84, 95-85 and 74-69), first-time finals that take the league to 482 unique final scores.",
+      "template": "Every game was a scorigami (86-74, 64-59, 94-91, 121-85 and 78-69), first-time finals that take the league to 483 unique final scores.",
       "notability": 0.3,
       "tags": [
         "regular"
@@ -562,8 +462,8 @@
           "subjects": [
             "J/J"
           ],
-          "template": "{team:J/J} lost to {team:GSA} by 5 but would have won by starting the best lineup on the roster (92), the 3rd time this season.",
-          "notability": 0.73,
+          "template": "{team:J/J} lost to {team:GSA} by 9 but would have won by starting the best lineup on the roster (92), the 3rd time this season.",
+          "notability": 0.69,
           "tags": [
             "regular"
           ]
@@ -574,20 +474,8 @@
           "subjects": [
             "J/J"
           ],
-          "template": "Opponents have scored 1,340 points against {team:J/J} through 13 games, the most through 13 games in league history.",
+          "template": "Opponents have scored 1,344 points against {team:J/J} through 13 games, the most through 13 games in league history.",
           "notability": 0.6,
-          "tags": [
-            "regular"
-          ]
-        },
-        {
-          "id": "owner_passed_points",
-          "category": "team",
-          "subjects": [
-            "J/J"
-          ],
-          "template": "Joe W. passed Arnav for 4th place on the all-time career points list.",
-          "notability": 0.588,
           "tags": [
             "regular"
           ]
@@ -598,7 +486,7 @@
           "subjects": [
             "J/J"
           ],
-          "template": "Opponents have scored a combined 189 points above their season averages against {team:J/J} through 13 games, the most in league history.",
+          "template": "Opponents have scored a combined 184.8 points above their season averages against {team:J/J} through 13 games, the most in league history.",
           "notability": 0.55,
           "tags": [
             "regular"
@@ -651,25 +539,12 @@
           ]
         },
         {
-          "id": "player_swing",
-          "category": "player",
-          "subjects": [
-            "GSA",
-            "J/J"
-          ],
-          "template": "{team:GSA} beat {team:J/J} by 5; without Ja'Marr Chase's 17 points it would have been a loss.",
-          "notability": 0.342,
-          "tags": [
-            "regular"
-          ]
-        },
-        {
           "id": "recap_bench_points",
           "category": "team",
           "subjects": [
             "GSA"
           ],
-          "template": "{team:GSA} left 38 points on the bench (best possible lineup: 112).",
+          "template": "{team:GSA} left 37 points on the bench (best possible lineup: 115).",
           "notability": 0.3,
           "tags": []
         },
@@ -680,7 +555,7 @@
             "GSA",
             "J/J"
           ],
-          "template": "Scorigami: the first 74-69 final in QPFL history.",
+          "template": "Scorigami: the first 78-69 final in QPFL history.",
           "notability": 0.3,
           "tags": []
         }
@@ -690,18 +565,6 @@
       "team1": "AST",
       "team2": "RPA",
       "notes": [
-        {
-          "id": "lineup_cost",
-          "category": "team",
-          "subjects": [
-            "RPA"
-          ],
-          "template": "{team:RPA} lost to {team:AST} by 9 but would have won by starting the best lineup on the roster (82), the 4th time this season.",
-          "notability": 0.71,
-          "tags": [
-            "regular"
-          ]
-        },
         {
           "id": "recap_upset",
           "category": "team",
@@ -714,19 +577,6 @@
           "tags": []
         },
         {
-          "id": "scorigami_repeat",
-          "category": "team",
-          "subjects": [
-            "AST",
-            "RPA"
-          ],
-          "template": "{team:AST} beat {team:RPA} 71-62, a final the league had seen only once before (most recently Week 8, 2023).",
-          "notability": 0.55,
-          "tags": [
-            "regular"
-          ]
-        },
-        {
           "id": "recap_series_snapped",
           "category": "team",
           "subjects": [
@@ -736,18 +586,6 @@
           "template": "{team:AST} snapped a 4-game losing run against {team:RPA}.",
           "notability": 0.55,
           "tags": []
-        },
-        {
-          "id": "zero_slots",
-          "category": "team",
-          "subjects": [
-            "RPA"
-          ],
-          "template": "{team:RPA} got zero or negative points from 3 starters, one of only 13 lineups ever with 3+.",
-          "notability": 0.533,
-          "tags": [
-            "regular"
-          ]
         },
         {
           "id": "streak_losing",
@@ -762,17 +600,6 @@
           ]
         },
         {
-          "id": "recap_series_close",
-          "category": "team",
-          "subjects": [
-            "AST",
-            "RPA"
-          ],
-          "template": "At 9 points, it was the 2nd-closest of their 8 meetings.",
-          "notability": 0.45,
-          "tags": []
-        },
-        {
           "id": "recap_series_record",
           "category": "team",
           "subjects": [
@@ -780,6 +607,17 @@
             "RPA"
           ],
           "template": "{team:RPA} still leads the series 5-3 after 8 meetings.",
+          "notability": 0.4,
+          "tags": []
+        },
+        {
+          "id": "recap_series_highest_scoring",
+          "category": "team",
+          "subjects": [
+            "AST",
+            "RPA"
+          ],
+          "template": "Their 160 combined points were tied for the 2nd-highest-scoring meeting of 8.",
           "notability": 0.4,
           "tags": []
         },
@@ -794,6 +632,17 @@
           "tags": [
             "Justin Jefferson"
           ]
+        },
+        {
+          "id": "recap_scorigami",
+          "category": "team",
+          "subjects": [
+            "AST",
+            "RPA"
+          ],
+          "template": "Scorigami: the first 86-74 final in QPFL history.",
+          "notability": 0.3,
+          "tags": []
         }
       ]
     },
@@ -832,9 +681,22 @@
             "WJK",
             "CGK"
           ],
-          "template": "At 10 points, it was the 3rd-closest of their 13 meetings.",
-          "notability": 0.4,
+          "template": "At 3 points, it was the 2nd-closest of their 13 meetings.",
+          "notability": 0.45,
           "tags": []
+        },
+        {
+          "id": "player_swing",
+          "category": "player",
+          "subjects": [
+            "WJK",
+            "CGK"
+          ],
+          "template": "{team:WJK} beat {team:CGK} by 3; without Brock Purdy's 37 points it would have been a loss.",
+          "notability": 0.425,
+          "tags": [
+            "regular"
+          ]
         },
         {
           "id": "recap_top_player",
@@ -849,13 +711,23 @@
           ]
         },
         {
+          "id": "recap_bench_points",
+          "category": "team",
+          "subjects": [
+            "WJK"
+          ],
+          "template": "{team:WJK} left 18 points on the bench (best possible lineup: 112).",
+          "notability": 0.3,
+          "tags": []
+        },
+        {
           "id": "recap_scorigami",
           "category": "team",
           "subjects": [
             "WJK",
             "CGK"
           ],
-          "template": "Scorigami: the first 94-84 final in QPFL history.",
+          "template": "Scorigami: the first 94-91 final in QPFL history.",
           "notability": 0.3,
           "tags": []
         }
@@ -865,18 +737,6 @@
       "team1": "S/T",
       "team2": "CWR",
       "notes": [
-        {
-          "id": "lineup_cost",
-          "category": "team",
-          "subjects": [
-            "CWR"
-          ],
-          "template": "{team:CWR} lost to {team:S/T} by 10 but would have won by starting the best lineup on the roster (100), the 4th time this season.",
-          "notability": 0.65,
-          "tags": [
-            "regular"
-          ]
-        },
         {
           "id": "owner_milestone",
           "category": "team",
@@ -895,7 +755,7 @@
           "subjects": [
             "CWR"
           ],
-          "template": "Opponents have scored a combined 210.2 points below their season averages against {team:CWR} through 13 games, the most in league history.",
+          "template": "Opponents have scored a combined 192.2 points below their season averages against {team:CWR} through 13 games, the most in league history.",
           "notability": 0.55,
           "tags": [
             "regular"
@@ -927,6 +787,18 @@
           ]
         },
         {
+          "id": "pace_high",
+          "category": "team",
+          "subjects": [
+            "S/T"
+          ],
+          "template": "{team:S/T} {has:S/T} scored 1,329 points through 13 games, the 2nd-most through 13 games in league history.",
+          "notability": 0.495,
+          "tags": [
+            "regular"
+          ]
+        },
+        {
           "id": "streak_win",
           "category": "team",
           "subjects": [
@@ -939,26 +811,35 @@
           ]
         },
         {
+          "id": "recap_series_blowout",
+          "category": "team",
+          "subjects": [
+            "S/T",
+            "CWR"
+          ],
+          "template": "The 36-point margin was the 3rd-largest in 14 meetings between them.",
+          "notability": 0.45,
+          "tags": []
+        },
+        {
+          "id": "recap_projection_beat",
+          "category": "team",
+          "subjects": [
+            "S/T"
+          ],
+          "template": "{team:S/T} beat an 84.4-point projection by 36.6.",
+          "notability": 0.4,
+          "tags": []
+        },
+        {
           "id": "recap_week_top",
           "category": "team",
           "subjects": [
             "S/T"
           ],
-          "template": "{team:S/T}'s 95 was the week's highest score.",
+          "template": "{team:S/T}'s 121 was the week's highest score.",
           "notability": 0.4,
           "tags": []
-        },
-        {
-          "id": "pace_high",
-          "category": "team",
-          "subjects": [
-            "S/T"
-          ],
-          "template": "{team:S/T} {has:S/T} scored 1,303 points through 13 games, the 3rd-most through 13 games in league history.",
-          "notability": 0.388,
-          "tags": [
-            "regular"
-          ]
         },
         {
           "id": "recap_top_player",
@@ -973,13 +854,23 @@
           ]
         },
         {
+          "id": "recap_bench_points",
+          "category": "team",
+          "subjects": [
+            "CWR"
+          ],
+          "template": "{team:CWR} left 15 points on the bench (best possible lineup: 100).",
+          "notability": 0.3,
+          "tags": []
+        },
+        {
           "id": "recap_scorigami",
           "category": "team",
           "subjects": [
             "S/T",
             "CWR"
           ],
-          "template": "Scorigami: the first 95-85 final in QPFL history.",
+          "template": "Scorigami: the first 121-85 final in QPFL history.",
           "notability": 0.3,
           "tags": []
         }
@@ -989,6 +880,17 @@
       "team1": "SLS",
       "team2": "AYP",
       "notes": [
+        {
+          "id": "recap_series_close",
+          "category": "team",
+          "subjects": [
+            "SLS",
+            "AYP"
+          ],
+          "template": "At 5 points, it was tied for the closest of their 10 meetings.",
+          "notability": 0.5,
+          "tags": []
+        },
         {
           "id": "recap_series_streak",
           "category": "team",
@@ -1042,7 +944,7 @@
             "SLS",
             "AYP"
           ],
-          "template": "Their 118 combined points were the 2nd-lowest-scoring meeting of 10.",
+          "template": "Their 123 combined points were the 2nd-lowest-scoring meeting of 10.",
           "notability": 0.4,
           "tags": []
         },
@@ -1052,7 +954,7 @@
           "subjects": [
             "AYP"
           ],
-          "template": "{team:AYP}'s 54 was the week's lowest score.",
+          "template": "{team:AYP}'s 59 was the week's lowest score.",
           "notability": 0.4,
           "tags": []
         },
@@ -1069,13 +971,36 @@
           ]
         },
         {
+          "id": "player_swing",
+          "category": "player",
+          "subjects": [
+            "SLS",
+            "AYP"
+          ],
+          "template": "{team:SLS} beat {team:AYP} by 5; without Bucky Irving's 17 points it would have been a loss.",
+          "notability": 0.342,
+          "tags": [
+            "regular"
+          ]
+        },
+        {
+          "id": "recap_bench_points",
+          "category": "team",
+          "subjects": [
+            "SLS"
+          ],
+          "template": "{team:SLS} left 18 points on the bench (best possible lineup: 82).",
+          "notability": 0.3,
+          "tags": []
+        },
+        {
           "id": "recap_scorigami",
           "category": "team",
           "subjects": [
             "SLS",
             "AYP"
           ],
-          "template": "Scorigami: the first 64-54 final in QPFL history.",
+          "template": "Scorigami: the first 64-59 final in QPFL history.",
           "notability": 0.3,
           "tags": []
         }
@@ -1094,5 +1019,5 @@
     "AST": "Anagh",
     "WJK": "Bill"
   },
-  "generated_at": "2026-12-08T04:47:44.212145+00:00"
+  "generated_at": "2026-12-08T05:51:11.963635+00:00"
 }

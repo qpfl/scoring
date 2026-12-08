@@ -281,8 +281,8 @@
             "CGK",
             "S/T"
           ],
-          "template": "{team:CGK} {has:CGK} averaged 104.4 against {team:S/T} in 9 meetings, 12.3 more than against everyone else.",
-          "notability": 0.482,
+          "template": "{team:CGK} {has:CGK} averaged 104.4 against {team:S/T} in 9 meetings, 12.2 more than against everyone else.",
+          "notability": 0.481,
           "tags": []
         },
         {
@@ -454,8 +454,8 @@
             "AST",
             "CWR"
           ],
-          "template": "{team:AST} {has:AST} averaged 64.8 against {team:CWR} in 4 meetings, 14.3 fewer than against everyone else.",
-          "notability": 0.495,
+          "template": "{team:AST} {has:AST} averaged 64.8 against {team:CWR} in 4 meetings, 14.6 fewer than against everyone else.",
+          "notability": 0.498,
           "tags": []
         },
         {
@@ -479,6 +479,21 @@
           "template": "Two of the league's lowest scorers meet: {team:CWR} (8th in points per game) and {team:AST} (9th).",
           "notability": 0.45,
           "tags": []
+        },
+        {
+          "id": "pre_form_top_half",
+          "category": "team",
+          "subjects": [
+            "AST"
+          ],
+          "template": "{team:AST} {has:AST} finished in the top half of the league 3 weeks running.",
+          "notability": 0.42,
+          "tags": [],
+          "check": {
+            "type": "top_half",
+            "team": "AST",
+            "expect": true
+          }
         },
         {
           "id": "pre_series_widest",
@@ -742,5 +757,5 @@
     "AST": "Anagh",
     "WJK": "Bill"
   },
-  "generated_at": "2026-12-08T05:15:49.804741+00:00"
+  "generated_at": "2026-12-08T05:51:16.470852+00:00"
 }
