@@ -222,22 +222,6 @@
           }
         },
         {
-          "id": "pre_projection_widest",
-          "category": "team",
-          "subjects": [
-            "RPA",
-            "SLS"
-          ],
-          "template": "The week's biggest projected favorite: {team:SLS} by 4.3.",
-          "notability": 0.45,
-          "tags": [],
-          "check": {
-            "type": "win",
-            "team": "SLS",
-            "expect": true
-          }
-        },
-        {
           "id": "pre_player_leader",
           "category": "player",
           "subjects": [
@@ -755,6 +739,22 @@
           "tags": []
         },
         {
+          "id": "pre_projection_widest",
+          "category": "team",
+          "subjects": [
+            "J/J",
+            "AYP"
+          ],
+          "template": "The week's biggest projected favorite: {team:J/J} by 6.3.",
+          "notability": 0.45,
+          "tags": [],
+          "check": {
+            "type": "win",
+            "team": "J/J",
+            "expect": true
+          }
+        },
+        {
           "id": "pre_series_closest",
           "category": "team",
           "subjects": [
@@ -796,34 +796,39 @@
             "J/J",
             "AYP"
           ],
-          "template": "De'Von Achane faces former team {team:AYP} (38 starts, 482 points there, 2023-2025).",
-          "notability": 0.6,
-          "tags": [
-            "bench"
-          ]
-        },
-        {
-          "id": "pre_revenge",
-          "category": "player",
-          "subjects": [
-            "J/J",
-            "AYP"
-          ],
-          "template": "Davante Adams faces former team {team:AYP} (76 starts, 930 points there, 2020-2025).",
-          "notability": 0.6,
-          "tags": [
-            "bench"
-          ]
-        },
-        {
-          "id": "pre_revenge",
-          "category": "player",
-          "subjects": [
-            "J/J",
-            "AYP"
-          ],
           "template": "Chris Olave faces former team {team:AYP} (24 starts, 155 points there, 2022-2024). Averages 7 in 2 starts against them.",
-          "notability": 0.57,
+          "notability": 0.67,
+          "tags": [
+            "starter"
+          ],
+          "check": {
+            "type": "win",
+            "team": "J/J",
+            "expect": true
+          }
+        },
+        {
+          "id": "pre_revenge",
+          "category": "player",
+          "subjects": [
+            "J/J",
+            "AYP"
+          ],
+          "template": "De'Von Achane faces former team {team:AYP} (38 starts, 482 points there, 2023-2025). On the bench for now.",
+          "notability": 0.6,
+          "tags": [
+            "bench"
+          ]
+        },
+        {
+          "id": "pre_revenge",
+          "category": "player",
+          "subjects": [
+            "J/J",
+            "AYP"
+          ],
+          "template": "Davante Adams faces former team {team:AYP} (76 starts, 930 points there, 2020-2025). On the bench for now.",
+          "notability": 0.6,
           "tags": [
             "bench"
           ]
@@ -881,5 +886,5 @@
     "AST": "Anagh",
     "WJK": "Bill"
   },
-  "generated_at": "2026-12-08T17:58:58.980870+00:00"
+  "generated_at": "2026-12-08T18:36:37.166697+00:00"
 }
