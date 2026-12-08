@@ -1,0 +1,637 @@
+{
+  "season": 2026,
+  "week": 14,
+  "week_label": "Week 14",
+  "history_through": [
+    2026,
+    13
+  ],
+  "matchups": [
+    {
+      "team1": "GSA",
+      "team2": "WJK",
+      "storylines": [
+        {
+          "id": "pre_series_closest",
+          "category": "team",
+          "subjects": [
+            "GSA",
+            "WJK"
+          ],
+          "template": "Their closest meeting was decided by 1 point: {team:WJK} won 74-73 (Week 1, 2025).",
+          "notability": 0.4,
+          "tags": []
+        },
+        {
+          "id": "pre_series_widest",
+          "category": "team",
+          "subjects": [
+            "GSA",
+            "WJK"
+          ],
+          "template": "Their most lopsided meeting was a 76-point win: {team:GSA} won 111-35 (Week 6, 2021).",
+          "notability": 0.4,
+          "tags": []
+        },
+        {
+          "id": "pre_last_meeting",
+          "category": "team",
+          "subjects": [
+            "GSA",
+            "WJK"
+          ],
+          "template": "{team:WJK} won the last meeting 122-111 (Week 8, 2026).",
+          "notability": 0.35,
+          "tags": []
+        }
+      ],
+      "revenge": [
+        {
+          "id": "pre_revenge",
+          "category": "player",
+          "subjects": [
+            "GSA",
+            "WJK"
+          ],
+          "template": "Saquon Barkley faces former team {team:WJK} (38 starts, 395 points there, 2020-2023). Averages 11.4 in 5 starts against them.",
+          "notability": 0.6,
+          "tags": [
+            "bench"
+          ]
+        },
+        {
+          "id": "pre_revenge",
+          "category": "player",
+          "subjects": [
+            "GSA",
+            "WJK"
+          ],
+          "template": "Tyler Shough faces former team {team:WJK} (traded away Week 5, 2026).",
+          "notability": 0.55,
+          "tags": [
+            "bench"
+          ]
+        },
+        {
+          "id": "pre_revenge",
+          "category": "player",
+          "subjects": [
+            "WJK",
+            "GSA"
+          ],
+          "template": "Malik Willis faces former team {team:GSA} (traded away Week 5, 2026).",
+          "notability": 0.55,
+          "tags": [
+            "bench"
+          ]
+        },
+        {
+          "id": "pre_revenge",
+          "category": "player",
+          "subjects": [
+            "WJK",
+            "GSA"
+          ],
+          "template": "Chuba Hubbard faces former team {team:GSA} (traded away Week 5, 2026). Averages 12.3 in 3 starts against them.",
+          "notability": 0.55,
+          "tags": [
+            "bench"
+          ]
+        },
+        {
+          "id": "pre_revenge",
+          "category": "player",
+          "subjects": [
+            "GSA",
+            "WJK"
+          ],
+          "template": "Jaylen Warren faces former team {team:WJK} (18 starts, 167 points there, 2024-2026).",
+          "notability": 0.54,
+          "tags": [
+            "bench"
+          ]
+        }
+      ],
+      "records": [],
+      "milestones": [],
+      "series": {
+        "games": 13,
+        "wins": 10,
+        "losses": 3,
+        "ties": 0,
+        "season": {
+          "wins": 0,
+          "losses": 1,
+          "ties": 0
+        },
+        "scored_games": 13,
+        "points_for": 1214.0,
+        "points_against": 898.0
+      }
+    },
+    {
+      "team1": "RPA",
+      "team2": "SLS",
+      "storylines": [
+        {
+          "id": "pre_team_streak",
+          "category": "team",
+          "subjects": [
+            "RPA"
+          ],
+          "template": "{team:RPA} {has:RPA} lost 5 straight.",
+          "notability": 0.5,
+          "tags": [],
+          "check": {
+            "type": "win",
+            "team": "RPA",
+            "expect": false
+          }
+        },
+        {
+          "id": "pre_team_streak",
+          "category": "team",
+          "subjects": [
+            "SLS"
+          ],
+          "template": "{team:SLS} {has:SLS} won 4 straight.",
+          "notability": 0.46,
+          "tags": [],
+          "check": {
+            "type": "win",
+            "team": "SLS",
+            "expect": true
+          }
+        },
+        {
+          "id": "pre_series_widest",
+          "category": "team",
+          "subjects": [
+            "RPA",
+            "SLS"
+          ],
+          "template": "Their most lopsided meeting was a 79-point win: {team:SLS} won 132-53 (Week 7, 2022).",
+          "notability": 0.4,
+          "tags": []
+        },
+        {
+          "id": "pre_last_meeting",
+          "category": "team",
+          "subjects": [
+            "RPA",
+            "SLS"
+          ],
+          "template": "{team:RPA} won the last meeting 101-67 (Week 1, 2026).",
+          "notability": 0.35,
+          "tags": []
+        }
+      ],
+      "revenge": [],
+      "records": [],
+      "milestones": [],
+      "series": {
+        "games": 10,
+        "wins": 3,
+        "losses": 7,
+        "ties": 0,
+        "season": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 0
+        },
+        "scored_games": 10,
+        "points_for": 697.0,
+        "points_against": 841.0
+      }
+    },
+    {
+      "team1": "CGK",
+      "team2": "S/T",
+      "storylines": [
+        {
+          "id": "pre_standings_top",
+          "category": "team",
+          "subjects": [
+            "S/T",
+            "CGK"
+          ],
+          "template": "First place is on the line: {team:S/T} (1st) against {team:CGK} (2nd).",
+          "notability": 0.65,
+          "tags": []
+        },
+        {
+          "id": "pre_series_streak",
+          "category": "team",
+          "subjects": [
+            "CGK",
+            "S/T"
+          ],
+          "template": "{team:CGK} {has:CGK} won 5 straight against {team:S/T}.",
+          "notability": 0.65,
+          "tags": [],
+          "check": {
+            "type": "win",
+            "team": "CGK",
+            "expect": true
+          }
+        },
+        {
+          "id": "pre_playoff_rematch",
+          "category": "team",
+          "subjects": [
+            "CGK",
+            "S/T"
+          ],
+          "template": "A rematch of the 2025 Championship Week, which {team:CGK} won 102-92.",
+          "notability": 0.6,
+          "tags": []
+        },
+        {
+          "id": "pre_series_playoffs",
+          "category": "team",
+          "subjects": [
+            "CGK",
+            "S/T"
+          ],
+          "template": "{team:CGK} and {team:S/T} have met 2 times in the playoffs; they have split them 1-1.",
+          "notability": 0.56,
+          "tags": []
+        },
+        {
+          "id": "pre_opponent_scoring",
+          "category": "team",
+          "subjects": [
+            "CGK",
+            "S/T"
+          ],
+          "template": "{team:CGK} {has:CGK} averaged 104.4 against {team:S/T} in 9 meetings, 12.3 more than against everyone else.",
+          "notability": 0.482,
+          "tags": []
+        },
+        {
+          "id": "pre_team_streak",
+          "category": "team",
+          "subjects": [
+            "S/T"
+          ],
+          "template": "{team:S/T} {has:S/T} won 4 straight.",
+          "notability": 0.46,
+          "tags": [],
+          "check": {
+            "type": "win",
+            "team": "S/T",
+            "expect": true
+          }
+        },
+        {
+          "id": "pre_scoring_ranks",
+          "category": "team",
+          "subjects": [
+            "S/T",
+            "CGK"
+          ],
+          "template": "Two of the league's top scorers meet: {team:S/T} (1st in points per game) and {team:CGK} (2nd).",
+          "notability": 0.45,
+          "tags": []
+        },
+        {
+          "id": "pre_last_meeting",
+          "category": "team",
+          "subjects": [
+            "CGK",
+            "S/T"
+          ],
+          "template": "{team:CGK} won the last meeting 87-80 (Week 9, 2026).",
+          "notability": 0.35,
+          "tags": []
+        }
+      ],
+      "revenge": [],
+      "records": [],
+      "milestones": [
+        {
+          "id": "pre_milestone_owner_wins",
+          "category": "team",
+          "subjects": [
+            "CGK"
+          ],
+          "template": "A win would be Kaminska's 75th career win.",
+          "notability": 0.6,
+          "tags": [],
+          "check": {
+            "type": "win",
+            "team": "CGK",
+            "expect": true
+          }
+        }
+      ],
+      "series": {
+        "games": 9,
+        "wins": 8,
+        "losses": 1,
+        "ties": 0,
+        "season": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 0
+        },
+        "scored_games": 9,
+        "points_for": 940.0,
+        "points_against": 772.0
+      }
+    },
+    {
+      "team1": "CWR",
+      "team2": "AST",
+      "storylines": [
+        {
+          "id": "pre_series_streak",
+          "category": "team",
+          "subjects": [
+            "CWR",
+            "AST"
+          ],
+          "template": "{team:CWR} {has:CWR} won 4 straight against {team:AST}.",
+          "notability": 0.61,
+          "tags": [],
+          "check": {
+            "type": "win",
+            "team": "CWR",
+            "expect": true
+          }
+        },
+        {
+          "id": "pre_opponent_scoring",
+          "category": "team",
+          "subjects": [
+            "AST",
+            "CWR"
+          ],
+          "template": "{team:AST} {has:AST} averaged 64.8 against {team:CWR} in 4 meetings, 14.3 fewer than against everyone else.",
+          "notability": 0.495,
+          "tags": []
+        },
+        {
+          "id": "pre_opponent_scoring",
+          "category": "team",
+          "subjects": [
+            "CWR",
+            "AST"
+          ],
+          "template": "{team:CWR} {has:CWR} averaged 97.8 against {team:AST} in 4 meetings, 13.9 more than against everyone else.",
+          "notability": 0.492,
+          "tags": []
+        },
+        {
+          "id": "pre_scoring_ranks",
+          "category": "team",
+          "subjects": [
+            "CWR",
+            "AST"
+          ],
+          "template": "Two of the league's lowest scorers meet: {team:CWR} (8th in points per game) and {team:AST} (9th).",
+          "notability": 0.45,
+          "tags": []
+        },
+        {
+          "id": "pre_series_widest",
+          "category": "team",
+          "subjects": [
+            "CWR",
+            "AST"
+          ],
+          "template": "Their most lopsided meeting was a 54-point win: {team:CWR} won 108-54 (Week 4, 2025).",
+          "notability": 0.4,
+          "tags": []
+        },
+        {
+          "id": "pre_last_meeting",
+          "category": "team",
+          "subjects": [
+            "CWR",
+            "AST"
+          ],
+          "template": "{team:CWR} won the last meeting 86-47 (Week 6, 2026).",
+          "notability": 0.35,
+          "tags": []
+        }
+      ],
+      "revenge": [
+        {
+          "id": "pre_revenge",
+          "category": "player",
+          "subjects": [
+            "CWR",
+            "AST"
+          ],
+          "template": "Jared Goff faces former team {team:AST} (traded away Week 7, 2026; 22 starts, 534 points there, 2022-2026).",
+          "notability": 0.66,
+          "tags": [
+            "bench"
+          ]
+        },
+        {
+          "id": "pre_revenge",
+          "category": "player",
+          "subjects": [
+            "CWR",
+            "AST"
+          ],
+          "template": "Lamar Jackson faces former team {team:AST} (53 starts, 1,195 points there, 2020-2024). Averages 28 in 2 starts against them.",
+          "notability": 0.6,
+          "tags": [
+            "bench"
+          ]
+        },
+        {
+          "id": "pre_revenge",
+          "category": "player",
+          "subjects": [
+            "AST",
+            "CWR"
+          ],
+          "template": "Kyler Murray faces former team {team:CWR} (31 starts, 670 points there, 2020-2022).",
+          "notability": 0.6,
+          "tags": [
+            "bench"
+          ]
+        },
+        {
+          "id": "pre_revenge",
+          "category": "player",
+          "subjects": [
+            "AST",
+            "CWR"
+          ],
+          "template": "CeeDee Lamb faces former team {team:CWR} (24 starts, 304 points there, 2022-2024). Averages 11.2 in 4 starts against them.",
+          "notability": 0.57,
+          "tags": [
+            "bench"
+          ]
+        },
+        {
+          "id": "pre_revenge",
+          "category": "player",
+          "subjects": [
+            "AST",
+            "CWR"
+          ],
+          "template": "Fernando Mendoza faces former team {team:CWR} (traded away Week 7, 2026).",
+          "notability": 0.55,
+          "tags": [
+            "bench"
+          ]
+        },
+        {
+          "id": "pre_revenge",
+          "category": "player",
+          "subjects": [
+            "AST",
+            "CWR"
+          ],
+          "template": "T.J. Hockenson faces former team {team:CWR} (18 starts, 120 points there, 2023-2025). Averages 7.8 in 4 starts against them.",
+          "notability": 0.54,
+          "tags": [
+            "bench"
+          ]
+        }
+      ],
+      "records": [],
+      "milestones": [],
+      "series": {
+        "games": 4,
+        "wins": 4,
+        "losses": 0,
+        "ties": 0,
+        "season": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 0
+        },
+        "scored_games": 4,
+        "points_for": 391.0,
+        "points_against": 259.0
+      }
+    },
+    {
+      "team1": "J/J",
+      "team2": "AYP",
+      "storylines": [
+        {
+          "id": "pre_opponent_scoring",
+          "category": "team",
+          "subjects": [
+            "J/J",
+            "AYP"
+          ],
+          "template": "{team:J/J} {has:J/J} averaged 69.6 against {team:AYP} in 16 meetings, 11.1 fewer than against everyone else.",
+          "notability": 0.474,
+          "tags": []
+        },
+        {
+          "id": "pre_series_closest",
+          "category": "team",
+          "subjects": [
+            "J/J",
+            "AYP"
+          ],
+          "template": "Their closest meeting was decided by 2 points: {team:J/J} won 67-65 (Week 10, 2022).",
+          "notability": 0.4,
+          "tags": []
+        },
+        {
+          "id": "pre_series_widest",
+          "category": "team",
+          "subjects": [
+            "J/J",
+            "AYP"
+          ],
+          "template": "Their most lopsided meeting was a 76-point win: {team:AYP} won 121-45 (Week 9, 2025).",
+          "notability": 0.4,
+          "tags": []
+        },
+        {
+          "id": "pre_last_meeting",
+          "category": "team",
+          "subjects": [
+            "J/J",
+            "AYP"
+          ],
+          "template": "{team:J/J} won the last meeting 105-84 (Week 9, 2026).",
+          "notability": 0.35,
+          "tags": []
+        }
+      ],
+      "revenge": [
+        {
+          "id": "pre_revenge",
+          "category": "player",
+          "subjects": [
+            "J/J",
+            "AYP"
+          ],
+          "template": "Davante Adams faces former team {team:AYP} (76 starts, 930 points there, 2020-2025).",
+          "notability": 0.6,
+          "tags": [
+            "bench"
+          ]
+        },
+        {
+          "id": "pre_revenge",
+          "category": "player",
+          "subjects": [
+            "J/J",
+            "AYP"
+          ],
+          "template": "De'Von Achane faces former team {team:AYP} (38 starts, 482 points there, 2023-2025).",
+          "notability": 0.6,
+          "tags": [
+            "bench"
+          ]
+        },
+        {
+          "id": "pre_revenge",
+          "category": "player",
+          "subjects": [
+            "J/J",
+            "AYP"
+          ],
+          "template": "Chris Olave faces former team {team:AYP} (24 starts, 155 points there, 2022-2024). Averages 7 in 2 starts against them.",
+          "notability": 0.57,
+          "tags": [
+            "bench"
+          ]
+        }
+      ],
+      "records": [],
+      "milestones": [],
+      "series": {
+        "games": 16,
+        "wins": 6,
+        "losses": 10,
+        "ties": 0,
+        "season": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 0
+        },
+        "scored_games": 16,
+        "points_for": 1114.0,
+        "points_against": 1349.0
+      }
+    }
+  ],
+  "names": {
+    "GSA": "Griff",
+    "CGK": "Kaminska",
+    "RPA": "Ryan",
+    "S/T": "Spencer/Tim",
+    "CWR": "Redacted/Jack",
+    "J/J": "Joe/Joe",
+    "SLS": "Stephen",
+    "AYP": "Arnav",
+    "AST": "Anagh",
+    "WJK": "Bill"
+  },
+  "generated_at": "2026-12-08T04:47:48.248944+00:00"
+}

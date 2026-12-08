@@ -1,0 +1,1098 @@
+{
+  "season": 2026,
+  "week": 13,
+  "week_label": "Week 13",
+  "history_through": "2026 Week 12",
+  "headline": [
+    {
+      "id": "same_week_average_low",
+      "category": "league",
+      "subjects": [],
+      "template": "Teams averaged 75.2 points, the lowest-scoring Week 13 in league history.",
+      "notability": 0.6,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "standings_new_leader",
+      "category": "team",
+      "subjects": [
+        "S/T",
+        "CGK"
+      ],
+      "template": "{team:S/T} took over first place in the standings from {team:CGK}, who had held it for 8 straight weeks.",
+      "notability": 0.74,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "lineup_cost",
+      "category": "team",
+      "subjects": [
+        "J/J"
+      ],
+      "template": "{team:J/J} lost to {team:GSA} by 5 but would have won by starting the best lineup on the roster (92), the 3rd time this season.",
+      "notability": 0.73,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "lineup_cost",
+      "category": "team",
+      "subjects": [
+        "RPA"
+      ],
+      "template": "{team:RPA} lost to {team:AST} by 9 but would have won by starting the best lineup on the roster (82), the 4th time this season.",
+      "notability": 0.71,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "week_margin_close",
+      "category": "league",
+      "subjects": [],
+      "template": "Games were decided by an average of 8.8 points, the 2nd-smallest average margin in a week in league history.",
+      "notability": 0.528,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "lineup_cost",
+      "category": "team",
+      "subjects": [
+        "CWR"
+      ],
+      "template": "{team:CWR} lost to {team:S/T} by 10 but would have won by starting the best lineup on the roster (100), the 4th time this season.",
+      "notability": 0.65,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "points_against_high",
+      "category": "team",
+      "subjects": [
+        "J/J"
+      ],
+      "template": "Opponents have scored 1,340 points against {team:J/J} through 13 games, the most through 13 games in league history.",
+      "notability": 0.6,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "owner_milestone",
+      "category": "team",
+      "subjects": [
+        "S/T"
+      ],
+      "template": "Spencer reached 50 career wins, the 5th owner to get there.",
+      "notability": 0.584,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "playoff_odds",
+      "category": "team",
+      "subjects": [
+        "GSA",
+        "RPA",
+        "AST"
+      ],
+      "template": "{team:GSA}, {team:RPA} and {team:AST} are 5-8; teams that started 5-8 have made the playoffs 1 of 7 times.",
+      "notability": 0.579,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "player_swing",
+      "category": "player",
+      "subjects": [
+        "GSA",
+        "J/J"
+      ],
+      "template": "{team:GSA} beat {team:J/J} by 5; without Ja'Marr Chase's 17 points it would have been a loss.",
+      "notability": 0.342,
+      "tags": [
+        "regular"
+      ]
+    }
+  ],
+  "more": [
+    {
+      "id": "owner_passed_points",
+      "category": "team",
+      "subjects": [
+        "J/J"
+      ],
+      "template": "Joe W. passed Arnav for 4th place on the all-time career points list.",
+      "notability": 0.588,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "h2h_drought",
+      "category": "team",
+      "subjects": [
+        "WJK",
+        "CGK"
+      ],
+      "template": "{team:WJK} beat {team:CGK} for the first time since Week 12, 2024 (series: 4-9).",
+      "notability": 0.55,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "schedule_luck_easy",
+      "category": "team",
+      "subjects": [
+        "CWR"
+      ],
+      "template": "Opponents have scored a combined 210.2 points below their season averages against {team:CWR} through 13 games, the most in league history.",
+      "notability": 0.55,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "scorigami_repeat",
+      "category": "team",
+      "subjects": [
+        "AST",
+        "RPA"
+      ],
+      "template": "{team:AST} beat {team:RPA} 71-62, a final the league had seen only once before (most recently Week 8, 2023).",
+      "notability": 0.55,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "zero_slots",
+      "category": "team",
+      "subjects": [
+        "RPA"
+      ],
+      "template": "{team:RPA} got zero or negative points from 3 starters, one of only 13 lineups ever with 3+.",
+      "notability": 0.533,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "h2h_streak",
+      "category": "team",
+      "subjects": [
+        "S/T",
+        "CWR"
+      ],
+      "template": "{team:S/T} {has:S/T} won 4 straight against {team:CWR} (series: 8-6).",
+      "notability": 0.51,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "playoff_clinched",
+      "category": "team",
+      "subjects": [
+        "S/T"
+      ],
+      "template": "{team:S/T} clinched a playoff spot with 2 games to play.",
+      "notability": 0.5,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "streak_win",
+      "category": "team",
+      "subjects": [
+        "SLS"
+      ],
+      "template": "{team:SLS} {has:SLS} won 4 straight.",
+      "notability": 0.46,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "playoff_eliminated",
+      "category": "team",
+      "subjects": [
+        "AYP"
+      ],
+      "template": "{team:AYP} can no longer make the playoffs with 2 games to play.",
+      "notability": 0.4,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "scorigami_week",
+      "category": "league",
+      "subjects": [],
+      "template": "4 of 5 games were scorigamis (64-54, 94-84, 95-85 and 74-69), first-time finals that take the league to 482 unique final scores.",
+      "notability": 0.3,
+      "tags": [
+        "regular"
+      ]
+    }
+  ],
+  "all": [
+    {
+      "id": "same_week_average_low",
+      "category": "league",
+      "subjects": [],
+      "template": "Teams averaged 75.2 points, the lowest-scoring Week 13 in league history.",
+      "notability": 0.6,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "standings_new_leader",
+      "category": "team",
+      "subjects": [
+        "S/T",
+        "CGK"
+      ],
+      "template": "{team:S/T} took over first place in the standings from {team:CGK}, who had held it for 8 straight weeks.",
+      "notability": 0.74,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "lineup_cost",
+      "category": "team",
+      "subjects": [
+        "J/J"
+      ],
+      "template": "{team:J/J} lost to {team:GSA} by 5 but would have won by starting the best lineup on the roster (92), the 3rd time this season.",
+      "notability": 0.73,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "lineup_cost",
+      "category": "team",
+      "subjects": [
+        "RPA"
+      ],
+      "template": "{team:RPA} lost to {team:AST} by 9 but would have won by starting the best lineup on the roster (82), the 4th time this season.",
+      "notability": 0.71,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "week_margin_close",
+      "category": "league",
+      "subjects": [],
+      "template": "Games were decided by an average of 8.8 points, the 2nd-smallest average margin in a week in league history.",
+      "notability": 0.528,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "lineup_cost",
+      "category": "team",
+      "subjects": [
+        "CWR"
+      ],
+      "template": "{team:CWR} lost to {team:S/T} by 10 but would have won by starting the best lineup on the roster (100), the 4th time this season.",
+      "notability": 0.65,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "points_against_high",
+      "category": "team",
+      "subjects": [
+        "J/J"
+      ],
+      "template": "Opponents have scored 1,340 points against {team:J/J} through 13 games, the most through 13 games in league history.",
+      "notability": 0.6,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "owner_passed_points",
+      "category": "team",
+      "subjects": [
+        "J/J"
+      ],
+      "template": "Joe W. passed Arnav for 4th place on the all-time career points list.",
+      "notability": 0.588,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "owner_milestone",
+      "category": "team",
+      "subjects": [
+        "S/T"
+      ],
+      "template": "Spencer reached 50 career wins, the 5th owner to get there.",
+      "notability": 0.584,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "playoff_odds",
+      "category": "team",
+      "subjects": [
+        "GSA",
+        "RPA",
+        "AST"
+      ],
+      "template": "{team:GSA}, {team:RPA} and {team:AST} are 5-8; teams that started 5-8 have made the playoffs 1 of 7 times.",
+      "notability": 0.579,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "h2h_drought",
+      "category": "team",
+      "subjects": [
+        "WJK",
+        "CGK"
+      ],
+      "template": "{team:WJK} beat {team:CGK} for the first time since Week 12, 2024 (series: 4-9).",
+      "notability": 0.55,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "schedule_luck_easy",
+      "category": "team",
+      "subjects": [
+        "CWR"
+      ],
+      "template": "Opponents have scored a combined 210.2 points below their season averages against {team:CWR} through 13 games, the most in league history.",
+      "notability": 0.55,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "schedule_luck_tough",
+      "category": "team",
+      "subjects": [
+        "J/J"
+      ],
+      "template": "Opponents have scored a combined 189 points above their season averages against {team:J/J} through 13 games, the most in league history.",
+      "notability": 0.55,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "scorigami_repeat",
+      "category": "team",
+      "subjects": [
+        "AST",
+        "RPA"
+      ],
+      "template": "{team:AST} beat {team:RPA} 71-62, a final the league had seen only once before (most recently Week 8, 2023).",
+      "notability": 0.55,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "zero_slots",
+      "category": "team",
+      "subjects": [
+        "RPA"
+      ],
+      "template": "{team:RPA} got zero or negative points from 3 starters, one of only 13 lineups ever with 3+.",
+      "notability": 0.533,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "h2h_streak",
+      "category": "team",
+      "subjects": [
+        "S/T",
+        "CWR"
+      ],
+      "template": "{team:S/T} {has:S/T} won 4 straight against {team:CWR} (series: 8-6).",
+      "notability": 0.51,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "playoff_clinched",
+      "category": "team",
+      "subjects": [
+        "S/T"
+      ],
+      "template": "{team:S/T} clinched a playoff spot with 2 games to play.",
+      "notability": 0.5,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "streak_losing",
+      "category": "team",
+      "subjects": [
+        "RPA"
+      ],
+      "template": "{team:RPA} {has:RPA} lost 5 straight.",
+      "notability": 0.5,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "streak_win",
+      "category": "team",
+      "subjects": [
+        "S/T"
+      ],
+      "template": "{team:S/T} {has:S/T} won 4 straight.",
+      "notability": 0.46,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "streak_win",
+      "category": "team",
+      "subjects": [
+        "SLS"
+      ],
+      "template": "{team:SLS} {has:SLS} won 4 straight.",
+      "notability": 0.46,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "playoff_eliminated",
+      "category": "team",
+      "subjects": [
+        "AYP"
+      ],
+      "template": "{team:AYP} can no longer make the playoffs with 2 games to play.",
+      "notability": 0.4,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "playoff_eliminated",
+      "category": "team",
+      "subjects": [
+        "J/J"
+      ],
+      "template": "{team:J/J} can no longer make the playoffs with 2 games to play.",
+      "notability": 0.4,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "pace_high",
+      "category": "team",
+      "subjects": [
+        "S/T"
+      ],
+      "template": "{team:S/T} {has:S/T} scored 1,303 points through 13 games, the 3rd-most through 13 games in league history.",
+      "notability": 0.388,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "player_swing",
+      "category": "player",
+      "subjects": [
+        "GSA",
+        "J/J"
+      ],
+      "template": "{team:GSA} beat {team:J/J} by 5; without Ja'Marr Chase's 17 points it would have been a loss.",
+      "notability": 0.342,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "scorigami_week",
+      "category": "league",
+      "subjects": [],
+      "template": "4 of 5 games were scorigamis (64-54, 94-84, 95-85 and 74-69), first-time finals that take the league to 482 unique final scores.",
+      "notability": 0.3,
+      "tags": [
+        "regular"
+      ]
+    }
+  ],
+  "recaps": [
+    {
+      "team1": "GSA",
+      "team2": "J/J",
+      "notes": [
+        {
+          "id": "lineup_cost",
+          "category": "team",
+          "subjects": [
+            "J/J"
+          ],
+          "template": "{team:J/J} lost to {team:GSA} by 5 but would have won by starting the best lineup on the roster (92), the 3rd time this season.",
+          "notability": 0.73,
+          "tags": [
+            "regular"
+          ]
+        },
+        {
+          "id": "points_against_high",
+          "category": "team",
+          "subjects": [
+            "J/J"
+          ],
+          "template": "Opponents have scored 1,340 points against {team:J/J} through 13 games, the most through 13 games in league history.",
+          "notability": 0.6,
+          "tags": [
+            "regular"
+          ]
+        },
+        {
+          "id": "owner_passed_points",
+          "category": "team",
+          "subjects": [
+            "J/J"
+          ],
+          "template": "Joe W. passed Arnav for 4th place on the all-time career points list.",
+          "notability": 0.588,
+          "tags": [
+            "regular"
+          ]
+        },
+        {
+          "id": "schedule_luck_tough",
+          "category": "team",
+          "subjects": [
+            "J/J"
+          ],
+          "template": "Opponents have scored a combined 189 points above their season averages against {team:J/J} through 13 games, the most in league history.",
+          "notability": 0.55,
+          "tags": [
+            "regular"
+          ]
+        },
+        {
+          "id": "recap_series_streak",
+          "category": "team",
+          "subjects": [
+            "GSA",
+            "J/J"
+          ],
+          "template": "That's 2 straight for {team:GSA} against {team:J/J}.",
+          "notability": 0.43,
+          "tags": []
+        },
+        {
+          "id": "playoff_eliminated",
+          "category": "team",
+          "subjects": [
+            "J/J"
+          ],
+          "template": "{team:J/J} can no longer make the playoffs with 2 games to play.",
+          "notability": 0.4,
+          "tags": [
+            "regular"
+          ]
+        },
+        {
+          "id": "recap_series_record",
+          "category": "team",
+          "subjects": [
+            "GSA",
+            "J/J"
+          ],
+          "template": "{team:GSA} leads the series 11-6 after 17 meetings.",
+          "notability": 0.4,
+          "tags": []
+        },
+        {
+          "id": "recap_top_player",
+          "category": "player",
+          "subjects": [
+            "J/J"
+          ],
+          "template": "Jordan Love (QB) led the game with 29 points for {team:J/J}.",
+          "notability": 0.35,
+          "tags": [
+            "Jordan Love"
+          ]
+        },
+        {
+          "id": "player_swing",
+          "category": "player",
+          "subjects": [
+            "GSA",
+            "J/J"
+          ],
+          "template": "{team:GSA} beat {team:J/J} by 5; without Ja'Marr Chase's 17 points it would have been a loss.",
+          "notability": 0.342,
+          "tags": [
+            "regular"
+          ]
+        },
+        {
+          "id": "recap_bench_points",
+          "category": "team",
+          "subjects": [
+            "GSA"
+          ],
+          "template": "{team:GSA} left 38 points on the bench (best possible lineup: 112).",
+          "notability": 0.3,
+          "tags": []
+        },
+        {
+          "id": "recap_scorigami",
+          "category": "team",
+          "subjects": [
+            "GSA",
+            "J/J"
+          ],
+          "template": "Scorigami: the first 74-69 final in QPFL history.",
+          "notability": 0.3,
+          "tags": []
+        }
+      ]
+    },
+    {
+      "team1": "AST",
+      "team2": "RPA",
+      "notes": [
+        {
+          "id": "lineup_cost",
+          "category": "team",
+          "subjects": [
+            "RPA"
+          ],
+          "template": "{team:RPA} lost to {team:AST} by 9 but would have won by starting the best lineup on the roster (82), the 4th time this season.",
+          "notability": 0.71,
+          "tags": [
+            "regular"
+          ]
+        },
+        {
+          "id": "recap_upset",
+          "category": "team",
+          "subjects": [
+            "AST",
+            "RPA"
+          ],
+          "template": "An upset: {team:AST} won despite a projected 6.5-point deficit.",
+          "notability": 0.565,
+          "tags": []
+        },
+        {
+          "id": "scorigami_repeat",
+          "category": "team",
+          "subjects": [
+            "AST",
+            "RPA"
+          ],
+          "template": "{team:AST} beat {team:RPA} 71-62, a final the league had seen only once before (most recently Week 8, 2023).",
+          "notability": 0.55,
+          "tags": [
+            "regular"
+          ]
+        },
+        {
+          "id": "recap_series_snapped",
+          "category": "team",
+          "subjects": [
+            "AST",
+            "RPA"
+          ],
+          "template": "{team:AST} snapped a 4-game losing run against {team:RPA}.",
+          "notability": 0.55,
+          "tags": []
+        },
+        {
+          "id": "zero_slots",
+          "category": "team",
+          "subjects": [
+            "RPA"
+          ],
+          "template": "{team:RPA} got zero or negative points from 3 starters, one of only 13 lineups ever with 3+.",
+          "notability": 0.533,
+          "tags": [
+            "regular"
+          ]
+        },
+        {
+          "id": "streak_losing",
+          "category": "team",
+          "subjects": [
+            "RPA"
+          ],
+          "template": "{team:RPA} {has:RPA} lost 5 straight.",
+          "notability": 0.5,
+          "tags": [
+            "regular"
+          ]
+        },
+        {
+          "id": "recap_series_close",
+          "category": "team",
+          "subjects": [
+            "AST",
+            "RPA"
+          ],
+          "template": "At 9 points, it was the 2nd-closest of their 8 meetings.",
+          "notability": 0.45,
+          "tags": []
+        },
+        {
+          "id": "recap_series_record",
+          "category": "team",
+          "subjects": [
+            "AST",
+            "RPA"
+          ],
+          "template": "{team:RPA} still leads the series 5-3 after 8 meetings.",
+          "notability": 0.4,
+          "tags": []
+        },
+        {
+          "id": "recap_top_player",
+          "category": "player",
+          "subjects": [
+            "RPA"
+          ],
+          "template": "Justin Jefferson (WR) led the game with 27 points for {team:RPA}.",
+          "notability": 0.35,
+          "tags": [
+            "Justin Jefferson"
+          ]
+        }
+      ]
+    },
+    {
+      "team1": "WJK",
+      "team2": "CGK",
+      "notes": [
+        {
+          "id": "recap_upset",
+          "category": "team",
+          "subjects": [
+            "WJK",
+            "CGK"
+          ],
+          "template": "An upset: {team:WJK} won despite a projected 7.4-point deficit.",
+          "notability": 0.574,
+          "tags": []
+        },
+        {
+          "id": "h2h_drought",
+          "category": "team",
+          "subjects": [
+            "WJK",
+            "CGK"
+          ],
+          "template": "{team:WJK} beat {team:CGK} for the first time since Week 12, 2024 (series: 4-9).",
+          "notability": 0.55,
+          "tags": [
+            "regular"
+          ]
+        },
+        {
+          "id": "recap_series_close",
+          "category": "team",
+          "subjects": [
+            "WJK",
+            "CGK"
+          ],
+          "template": "At 10 points, it was the 3rd-closest of their 13 meetings.",
+          "notability": 0.4,
+          "tags": []
+        },
+        {
+          "id": "recap_top_player",
+          "category": "player",
+          "subjects": [
+            "WJK"
+          ],
+          "template": "Brock Purdy (QB) led the game with 37 points for {team:WJK}.",
+          "notability": 0.35,
+          "tags": [
+            "Brock Purdy"
+          ]
+        },
+        {
+          "id": "recap_scorigami",
+          "category": "team",
+          "subjects": [
+            "WJK",
+            "CGK"
+          ],
+          "template": "Scorigami: the first 94-84 final in QPFL history.",
+          "notability": 0.3,
+          "tags": []
+        }
+      ]
+    },
+    {
+      "team1": "S/T",
+      "team2": "CWR",
+      "notes": [
+        {
+          "id": "lineup_cost",
+          "category": "team",
+          "subjects": [
+            "CWR"
+          ],
+          "template": "{team:CWR} lost to {team:S/T} by 10 but would have won by starting the best lineup on the roster (100), the 4th time this season.",
+          "notability": 0.65,
+          "tags": [
+            "regular"
+          ]
+        },
+        {
+          "id": "owner_milestone",
+          "category": "team",
+          "subjects": [
+            "S/T"
+          ],
+          "template": "Spencer reached 50 career wins, the 5th owner to get there.",
+          "notability": 0.584,
+          "tags": [
+            "regular"
+          ]
+        },
+        {
+          "id": "schedule_luck_easy",
+          "category": "team",
+          "subjects": [
+            "CWR"
+          ],
+          "template": "Opponents have scored a combined 210.2 points below their season averages against {team:CWR} through 13 games, the most in league history.",
+          "notability": 0.55,
+          "tags": [
+            "regular"
+          ]
+        },
+        {
+          "id": "h2h_streak",
+          "category": "team",
+          "subjects": [
+            "S/T",
+            "CWR"
+          ],
+          "template": "{team:S/T} {has:S/T} won 4 straight against {team:CWR} (series: 8-6).",
+          "notability": 0.51,
+          "tags": [
+            "regular"
+          ]
+        },
+        {
+          "id": "playoff_clinched",
+          "category": "team",
+          "subjects": [
+            "S/T"
+          ],
+          "template": "{team:S/T} clinched a playoff spot with 2 games to play.",
+          "notability": 0.5,
+          "tags": [
+            "regular"
+          ]
+        },
+        {
+          "id": "streak_win",
+          "category": "team",
+          "subjects": [
+            "S/T"
+          ],
+          "template": "{team:S/T} {has:S/T} won 4 straight.",
+          "notability": 0.46,
+          "tags": [
+            "regular"
+          ]
+        },
+        {
+          "id": "recap_week_top",
+          "category": "team",
+          "subjects": [
+            "S/T"
+          ],
+          "template": "{team:S/T}'s 95 was the week's highest score.",
+          "notability": 0.4,
+          "tags": []
+        },
+        {
+          "id": "pace_high",
+          "category": "team",
+          "subjects": [
+            "S/T"
+          ],
+          "template": "{team:S/T} {has:S/T} scored 1,303 points through 13 games, the 3rd-most through 13 games in league history.",
+          "notability": 0.388,
+          "tags": [
+            "regular"
+          ]
+        },
+        {
+          "id": "recap_top_player",
+          "category": "player",
+          "subjects": [
+            "S/T"
+          ],
+          "template": "Cam Ward (QB) led the game with 29 points for {team:S/T}.",
+          "notability": 0.35,
+          "tags": [
+            "Cam Ward"
+          ]
+        },
+        {
+          "id": "recap_scorigami",
+          "category": "team",
+          "subjects": [
+            "S/T",
+            "CWR"
+          ],
+          "template": "Scorigami: the first 95-85 final in QPFL history.",
+          "notability": 0.3,
+          "tags": []
+        }
+      ]
+    },
+    {
+      "team1": "SLS",
+      "team2": "AYP",
+      "notes": [
+        {
+          "id": "recap_series_streak",
+          "category": "team",
+          "subjects": [
+            "SLS",
+            "AYP"
+          ],
+          "template": "That's 3 straight for {team:SLS} against {team:AYP}.",
+          "notability": 0.47,
+          "tags": []
+        },
+        {
+          "id": "streak_win",
+          "category": "team",
+          "subjects": [
+            "SLS"
+          ],
+          "template": "{team:SLS} {has:SLS} won 4 straight.",
+          "notability": 0.46,
+          "tags": [
+            "regular"
+          ]
+        },
+        {
+          "id": "playoff_eliminated",
+          "category": "team",
+          "subjects": [
+            "AYP"
+          ],
+          "template": "{team:AYP} can no longer make the playoffs with 2 games to play.",
+          "notability": 0.4,
+          "tags": [
+            "regular"
+          ]
+        },
+        {
+          "id": "recap_series_record",
+          "category": "team",
+          "subjects": [
+            "SLS",
+            "AYP"
+          ],
+          "template": "{team:SLS} leads the series 7-3 after 10 meetings.",
+          "notability": 0.4,
+          "tags": []
+        },
+        {
+          "id": "recap_series_lowest_scoring",
+          "category": "team",
+          "subjects": [
+            "SLS",
+            "AYP"
+          ],
+          "template": "Their 118 combined points were the 2nd-lowest-scoring meeting of 10.",
+          "notability": 0.4,
+          "tags": []
+        },
+        {
+          "id": "recap_week_bottom",
+          "category": "team",
+          "subjects": [
+            "AYP"
+          ],
+          "template": "{team:AYP}'s 54 was the week's lowest score.",
+          "notability": 0.4,
+          "tags": []
+        },
+        {
+          "id": "recap_top_player",
+          "category": "player",
+          "subjects": [
+            "SLS"
+          ],
+          "template": "Bucky Irving (RB) led the game with 17 points for {team:SLS}.",
+          "notability": 0.35,
+          "tags": [
+            "Bucky Irving"
+          ]
+        },
+        {
+          "id": "recap_scorigami",
+          "category": "team",
+          "subjects": [
+            "SLS",
+            "AYP"
+          ],
+          "template": "Scorigami: the first 64-54 final in QPFL history.",
+          "notability": 0.3,
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "names": {
+    "GSA": "Griff",
+    "CGK": "Kaminska",
+    "RPA": "Ryan",
+    "S/T": "Spencer/Tim",
+    "CWR": "Redacted/Jack",
+    "J/J": "Joe/Joe",
+    "SLS": "Stephen",
+    "AYP": "Arnav",
+    "AST": "Anagh",
+    "WJK": "Bill"
+  },
+  "generated_at": "2026-12-08T04:47:44.212145+00:00"
+}

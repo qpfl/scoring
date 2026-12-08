@@ -278,8 +278,8 @@
           "position": "QB",
           "profile_key": "c j stroud",
           "season": 2026,
-          "points": 242,
-          "games": 10
+          "points": 255,
+          "games": 11
         },
         {
           "player": "Tyler Shough",
@@ -318,8 +318,24 @@
           "position": "QB",
           "profile_key": "matthew stafford",
           "season": 2026,
-          "points": 135,
+          "points": 147,
+          "games": 8
+        },
+        {
+          "player": "Caleb Williams",
+          "position": "QB",
+          "profile_key": "caleb williams",
+          "season": 2026,
+          "points": 129,
           "games": 7
+        },
+        {
+          "player": "Justin Herbert",
+          "position": "QB",
+          "profile_key": "justin herbert",
+          "season": 2026,
+          "points": 117,
+          "games": 10
         },
         {
           "player": "Rhamondre Stevenson",
@@ -336,22 +352,6 @@
           "season": 2026,
           "points": 114,
           "games": 7
-        },
-        {
-          "player": "Justin Herbert",
-          "position": "QB",
-          "profile_key": "justin herbert",
-          "season": 2026,
-          "points": 113,
-          "games": 9
-        },
-        {
-          "player": "Trevor Lawrence",
-          "position": "QB",
-          "profile_key": "trevor lawrence",
-          "season": 2026,
-          "points": 103,
-          "games": 5
         }
       ],
       "bench_games": [
@@ -583,6 +583,22 @@
         },
         {
           "season": 2026,
+          "week": 13,
+          "week_label": "Week 13",
+          "team": "J/J",
+          "team_name": "Sydney Sweeney has Great Jean(ty)s",
+          "owner_code": "JDK",
+          "owner": "Joe Kuhl & Censored Ward",
+          "opponent": "GSA",
+          "score": 69,
+          "opponent_score": 74,
+          "player": "Chris Olave",
+          "position": "WR",
+          "profile_key": "chris olave",
+          "points": 0
+        },
+        {
+          "season": 2026,
           "week": 12,
           "week_label": "Week 12",
           "team": "GSA",
@@ -660,25 +676,41 @@
           "position": "RB",
           "profile_key": "josh jacobs",
           "points": 0
-        },
-        {
-          "season": 2026,
-          "week": 9,
-          "week_label": "Week 9",
-          "team": "J/J",
-          "team_name": "Sydney Sweeney has Great Jean(ty)s",
-          "owner_code": "JDK",
-          "owner": "Joe Kuhl & Censored Ward",
-          "opponent": "AYP",
-          "score": 105,
-          "opponent_score": 84,
-          "player": "Tucker Kraft",
-          "position": "TE",
-          "profile_key": "tucker kraft",
-          "points": 0
         }
       ],
       "unavailable_starters": [
+        {
+          "season": 2026,
+          "week": 13,
+          "week_label": "Week 13",
+          "team": "RPA",
+          "team_name": "OmaRyan it's So Big",
+          "owner_code": "RPA",
+          "owner": "Ryan A.",
+          "opponent": "AST",
+          "score": 62,
+          "opponent_score": 71,
+          "player": "Jadarian Price",
+          "position": "RB",
+          "profile_key": "jadarian price",
+          "reason": "out"
+        },
+        {
+          "season": 2026,
+          "week": 13,
+          "week_label": "Week 13",
+          "team": "AST",
+          "team_name": "If You Ain't First You're Last",
+          "owner_code": "AST",
+          "owner": "Anagh",
+          "opponent": "RPA",
+          "score": 71,
+          "opponent_score": 62,
+          "player": "Cam Skattebo",
+          "position": "RB",
+          "profile_key": "cam skattebo",
+          "reason": "out"
+        },
         {
           "season": 2026,
           "week": 12,
@@ -806,38 +838,6 @@
           "position": "K",
           "profile_key": "tyler loop",
           "reason": "ir"
-        },
-        {
-          "season": 2026,
-          "week": 9,
-          "week_label": "Week 9",
-          "team": "AST",
-          "team_name": "If You Ain't First You're Last",
-          "owner_code": "AST",
-          "owner": "Anagh",
-          "opponent": "GSA",
-          "score": 89,
-          "opponent_score": 121,
-          "player": "Cam Skattebo",
-          "position": "RB",
-          "profile_key": "cam skattebo",
-          "reason": "doubtful"
-        },
-        {
-          "season": 2026,
-          "week": 7,
-          "week_label": "Week 7",
-          "team": "AYP",
-          "team_name": "Tuten my a**hole",
-          "owner_code": "AYP",
-          "owner": "Arnav",
-          "opponent": "SLS",
-          "score": 54,
-          "opponent_score": 113,
-          "player": "Kyle Monangai",
-          "position": "RB",
-          "profile_key": "kyle monangai",
-          "reason": "out"
         }
       ],
       "unavailable_counts": [
@@ -846,7 +846,7 @@
           "owner_code": "AST",
           "owner": "Anagh",
           "team": "AST",
-          "count": 4
+          "count": 5
         },
         {
           "season": 2026,
@@ -864,16 +864,16 @@
         },
         {
           "season": 2026,
-          "owner_code": "JDK",
-          "owner": "Joe Kuhl & Censored Ward",
-          "team": "J/J",
-          "count": 1
-        },
-        {
-          "season": 2026,
           "owner_code": "RPA",
           "owner": "Ryan A.",
           "team": "RPA",
+          "count": 2
+        },
+        {
+          "season": 2026,
+          "owner_code": "JDK",
+          "owner": "Joe Kuhl & Censored Ward",
+          "team": "J/J",
           "count": 1
         }
       ],
@@ -991,8 +991,8 @@
           "owner": "Arnav",
           "team": "AYP",
           "count": 2,
-          "games": 12,
-          "rate": 0.167
+          "games": 13,
+          "rate": 0.154
         },
         {
           "season": 2026,
@@ -1000,8 +1000,8 @@
           "owner": "Joe Kuhl & Censored Ward",
           "team": "J/J",
           "count": 1,
-          "games": 12,
-          "rate": 0.083
+          "games": 13,
+          "rate": 0.077
         },
         {
           "season": 2026,
@@ -1009,8 +1009,8 @@
           "owner": "Redacted Reardon & Jack Reardon",
           "team": "CWR",
           "count": 1,
-          "games": 12,
-          "rate": 0.083
+          "games": 13,
+          "rate": 0.077
         },
         {
           "season": 2026,
@@ -1018,8 +1018,8 @@
           "owner": "Ryan A.",
           "team": "RPA",
           "count": 1,
-          "games": 12,
-          "rate": 0.083
+          "games": 13,
+          "rate": 0.077
         },
         {
           "season": 2026,
@@ -1027,7 +1027,7 @@
           "owner": "Anagh",
           "team": "AST",
           "count": 0,
-          "games": 12,
+          "games": 13,
           "rate": 0.0
         },
         {
@@ -1036,7 +1036,7 @@
           "owner": "Bill",
           "team": "WJK",
           "count": 0,
-          "games": 12,
+          "games": 13,
           "rate": 0.0
         },
         {
@@ -1045,7 +1045,7 @@
           "owner": "Connor Kaminska",
           "team": "CGK",
           "count": 0,
-          "games": 12,
+          "games": 13,
           "rate": 0.0
         },
         {
@@ -1054,7 +1054,7 @@
           "owner": "Griff",
           "team": "GSA",
           "count": 0,
-          "games": 12,
+          "games": 13,
           "rate": 0.0
         },
         {
@@ -1063,7 +1063,7 @@
           "owner": "Spencer Yoder & Tim Grazier",
           "team": "S/T",
           "count": 0,
-          "games": 12,
+          "games": 13,
           "rate": 0.0
         },
         {
@@ -1072,7 +1072,7 @@
           "owner": "Stephen",
           "team": "SLS",
           "count": 0,
-          "games": 12,
+          "games": 13,
           "rate": 0.0
         }
       ]
@@ -7155,20 +7155,20 @@
     ],
     "bench_mvps": [
       {
+        "player": "Baker Mayfield",
+        "position": "QB",
+        "profile_key": "baker mayfield",
+        "points": 1366,
+        "games": 70,
+        "seasons": 6
+      },
+      {
         "player": "Joe Burrow",
         "position": "QB",
         "profile_key": "joe burrow",
         "points": 1364,
         "games": 63,
         "seasons": 7
-      },
-      {
-        "player": "Baker Mayfield",
-        "position": "QB",
-        "profile_key": "baker mayfield",
-        "points": 1345,
-        "games": 69,
-        "seasons": 6
       },
       {
         "player": "Russell Wilson",
@@ -7198,24 +7198,24 @@
         "player": "Trevor Lawrence",
         "position": "QB",
         "profile_key": "trevor lawrence",
-        "points": 1041,
-        "games": 58,
+        "points": 1050,
+        "games": 59,
         "seasons": 6
       },
       {
         "player": "Justin Herbert",
         "position": "QB",
         "profile_key": "justin herbert",
-        "points": 890,
-        "games": 47,
+        "points": 894,
+        "games": 48,
         "seasons": 7
       },
       {
         "player": "Matthew Stafford",
         "position": "QB",
         "profile_key": "matthew stafford",
-        "points": 850,
-        "games": 45,
+        "points": 862,
+        "games": 46,
         "seasons": 7
       },
       {
@@ -7562,6 +7562,38 @@
     "unavailable_starters": [
       {
         "season": 2026,
+        "week": 13,
+        "week_label": "Week 13",
+        "team": "RPA",
+        "team_name": "OmaRyan it's So Big",
+        "owner_code": "RPA",
+        "owner": "Ryan A.",
+        "opponent": "AST",
+        "score": 62,
+        "opponent_score": 71,
+        "player": "Jadarian Price",
+        "position": "RB",
+        "profile_key": "jadarian price",
+        "reason": "out"
+      },
+      {
+        "season": 2026,
+        "week": 13,
+        "week_label": "Week 13",
+        "team": "AST",
+        "team_name": "If You Ain't First You're Last",
+        "owner_code": "AST",
+        "owner": "Anagh",
+        "opponent": "RPA",
+        "score": 71,
+        "opponent_score": 62,
+        "player": "Cam Skattebo",
+        "position": "RB",
+        "profile_key": "cam skattebo",
+        "reason": "out"
+      },
+      {
+        "season": 2026,
         "week": 12,
         "week_label": "Week 12",
         "team": "WJK",
@@ -7687,38 +7719,6 @@
         "position": "K",
         "profile_key": "tyler loop",
         "reason": "ir"
-      },
-      {
-        "season": 2026,
-        "week": 9,
-        "week_label": "Week 9",
-        "team": "AST",
-        "team_name": "If You Ain't First You're Last",
-        "owner_code": "AST",
-        "owner": "Anagh",
-        "opponent": "GSA",
-        "score": 89,
-        "opponent_score": 121,
-        "player": "Cam Skattebo",
-        "position": "RB",
-        "profile_key": "cam skattebo",
-        "reason": "doubtful"
-      },
-      {
-        "season": 2026,
-        "week": 7,
-        "week_label": "Week 7",
-        "team": "AYP",
-        "team_name": "Tuten my a**hole",
-        "owner_code": "AYP",
-        "owner": "Arnav",
-        "opponent": "SLS",
-        "score": 54,
-        "opponent_score": 113,
-        "player": "Kyle Monangai",
-        "position": "RB",
-        "profile_key": "kyle monangai",
-        "reason": "out"
       }
     ],
     "unavailable_counts": [
@@ -7733,7 +7733,7 @@
         "owner_code": "AST",
         "owner": "Anagh",
         "team": "AST",
-        "count": 5,
+        "count": 6,
         "seasons": 2
       },
       {
@@ -7751,6 +7751,13 @@
         "seasons": 2
       },
       {
+        "owner_code": "RPA",
+        "owner": "Ryan A.",
+        "team": "RPA",
+        "count": 3,
+        "seasons": 2
+      },
+      {
         "owner_code": "GSA",
         "owner": "Griff",
         "team": "GSA",
@@ -7763,13 +7770,6 @@
         "team": "MPA",
         "count": 2,
         "seasons": 1
-      },
-      {
-        "owner_code": "RPA",
-        "owner": "Ryan A.",
-        "team": "RPA",
-        "count": 2,
-        "seasons": 2
       },
       {
         "owner_code": "RCP",
@@ -7951,7 +7951,7 @@
         "owner": "Redacted Reardon & Jack Reardon",
         "team": "CWR",
         "count": 5,
-        "games": 110,
+        "games": 111,
         "rate": 0.045,
         "seasons": 7
       },
@@ -7960,7 +7960,7 @@
         "owner": "Arnav",
         "team": "AYP",
         "count": 4,
-        "games": 110,
+        "games": 111,
         "rate": 0.036,
         "seasons": 7
       },
@@ -7969,8 +7969,8 @@
         "owner": "Joe Kuhl & Censored Ward",
         "team": "J/J",
         "count": 3,
-        "games": 77,
-        "rate": 0.039,
+        "games": 78,
+        "rate": 0.038,
         "seasons": 5
       },
       {
@@ -7978,7 +7978,7 @@
         "owner": "Ryan A.",
         "team": "RPA",
         "count": 3,
-        "games": 93,
+        "games": 94,
         "rate": 0.032,
         "seasons": 6
       },
@@ -8005,7 +8005,7 @@
         "owner": "Spencer Yoder & Tim Grazier",
         "team": "S/T",
         "count": 2,
-        "games": 79,
+        "games": 80,
         "rate": 0.025,
         "seasons": 5
       },
@@ -8014,7 +8014,7 @@
         "owner": "Connor Kaminska",
         "team": "CGK",
         "count": 2,
-        "games": 112,
+        "games": 113,
         "rate": 0.018,
         "seasons": 7
       },
@@ -8023,8 +8023,8 @@
         "owner": "Stephen",
         "team": "SLS",
         "count": 1,
-        "games": 80,
-        "rate": 0.013,
+        "games": 81,
+        "rate": 0.012,
         "seasons": 5
       },
       {
@@ -8032,11 +8032,11 @@
         "owner": "Bill",
         "team": "WJK",
         "count": 1,
-        "games": 107,
+        "games": 108,
         "rate": 0.009,
         "seasons": 7
       }
     ]
   },
-  "updated_at": "2026-12-01T06:25:19.079346+00:00"
+  "updated_at": "2026-12-08T04:47:42.075448+00:00"
 }
