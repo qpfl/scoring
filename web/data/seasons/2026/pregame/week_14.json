@@ -690,7 +690,29 @@
           ]
         }
       ],
-      "records": [],
+      "records": [
+        {
+          "id": "pre_record_career",
+          "category": "player",
+          "subjects": [
+            "AYP"
+          ],
+          "template": "Baltimore Ravens is 6 points behind New Orleans Saints for 4th in career D/ST points, with 6.7 projected this week.",
+          "notability": 0.613,
+          "tags": [
+            "career",
+            "player-career-most-points-dst"
+          ],
+          "check": {
+            "type": "player_points",
+            "team": "AYP",
+            "player": "Baltimore Ravens",
+            "position": "D/ST",
+            "min": 6.0,
+            "over": true
+          }
+        }
+      ],
       "milestones": [],
       "series": {
         "games": 16,
@@ -720,5 +742,5 @@
     "AST": "Anagh",
     "WJK": "Bill"
   },
-  "generated_at": "2026-12-08T05:04:57.824364+00:00"
+  "generated_at": "2026-12-08T05:15:49.804741+00:00"
 }
