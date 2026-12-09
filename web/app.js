@@ -21017,10 +21017,19 @@ function renderPlayerGameLog(rows, seasonData, season, seasons, { loading = fals
             : Number(seasonData.lineup_week ?? seasonData.current_week);
         // Team links go where the career table's do for past seasons.
         const teamSubview = seasonData === data ? 'roster' : 'history';
+        // The NFL opponent, from the live season's schedule. Past seasons
+        // don't export one, so the column only appears when there is data.
+        const opponentCell = w => {
+            const opp = seasonData === data && w.nfl_team ? getWeekOpponent(w.nfl_team, w.week) : null;
+            if (!opp) return '—';
+            if (opp.bye) return 'BYE';
+            return escapeHtml(`${opp.is_home === false ? '@' : 'vs '}${opp.opponent}`);
+        };
+        const showOpp = rows.some(w => opponentCell(w) !== '—');
         body = `
             <div class="player-modal-table-wrap">
                 <table class="player-modal-table player-game-log-table">
-                    <thead><tr><th>Week</th><th>Team</th><th class="num">Score</th><th class="num">Rank</th><th class="num">Role</th></tr></thead>
+                    <thead><tr><th>Week</th><th>Team</th>${showOpp ? '<th>Opp</th>' : ''}<th class="num">Score</th><th class="num">Rank</th><th class="num">Role</th></tr></thead>
                     <tbody>
                         ${rows.map(w => {
                             const bd = w.breakdown ? renderBreakdown(w.breakdown) : '';
@@ -21043,6 +21052,7 @@ function renderPlayerGameLog(rows, seasonData, season, seasons, { loading = fals
                             <tr${w.bye ? ' class="player-game-log-bye"' : ''}>
                                 <td>${matchupLink(season, w.week, `Wk ${w.week}`)}</td>
                                 <td><span class="team-code">${w.freeAgent ? 'FA' : teamProfileButton(w.fantasyAbbrev, w.fantasyAbbrev, '', teamSubview, season)}</span></td>
+                                ${showOpp ? `<td class="game-log-opp">${opponentCell(w)}</td>` : ''}
                                 <td class="num">${scoreCell}</td>
                                 <td class="num">${rankCell}</td>
                                 <td class="num"><span class="${w.starter ? 'pm-starter' : 'pm-bench'}">${w.starter ? 'Start' : (w.freeAgent ? 'FA' : (w.taxi ? 'Taxi' : 'Bench'))}</span></td>
