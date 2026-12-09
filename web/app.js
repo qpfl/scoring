@@ -141,12 +141,16 @@ function latestTimestamp(...values) {
 async function loadSeasonBase(season, { forceRefresh = false } = {}) {
     const base = `data/seasons/${season}`;
     const isLive = season === LIVE_SEASON;
-    const [meta, standingsPayload, live] = await Promise.all([
+    const [meta, standingsPayload, live, pastOpponents] = await Promise.all([
         fetchJsonResource(`${base}/meta.json`, { forceRefresh }),
         fetchJsonResource(`${base}/standings.json`, { forceRefresh }),
         isLive
             ? fetchJsonResource(`${base}/live.json`, { forceRefresh, optional: true })
             : Promise.resolve(null),
+        // Finished seasons keep their NFL schedule in a static file.
+        isLive
+            ? Promise.resolve(null)
+            : fetchJsonResource(`${base}/game_opponents.json`, { forceRefresh, optional: true }),
     ]);
     const standings = unwrapStandings(standingsPayload);
     const seasonData = {
@@ -174,6 +178,7 @@ async function loadSeasonBase(season, { forceRefresh = false } = {}) {
         drafts: [],
         transactions: [],
         team_stats: live?.team_stats || {},
+        game_opponents: pastOpponents || {},
         is_historical: !isLive,
         updated_at: latestTimestamp(live?.updated_at, standingsPayload?.updated_at, meta.updated_at),
     };
@@ -3972,8 +3977,8 @@ function resolveNflTeamKey(lookup, team) {
 // Full-season opponent for a team in a given week, independent of the live roster
 // snapshot. Returns null when no schedule data is available for that week (falls back
 // to the live-projection fields), or { bye: true } when the team has no game that week.
-function getWeekOpponent(nflTeam, weekNum) {
-    const weekLookup = data.game_opponents && data.game_opponents[String(weekNum)];
+function getWeekOpponent(nflTeam, weekNum, seasonData = data) {
+    const weekLookup = seasonData.game_opponents && data.game_opponents[String(weekNum)];
     if (!weekLookup) return null;
     const key = resolveNflTeamKey(weekLookup, nflTeam);
     return key ? weekLookup[key] : { bye: true };
@@ -21017,10 +21022,10 @@ function renderPlayerGameLog(rows, seasonData, season, seasons, { loading = fals
             : Number(seasonData.lineup_week ?? seasonData.current_week);
         // Team links go where the career table's do for past seasons.
         const teamSubview = seasonData === data ? 'roster' : 'history';
-        // The NFL opponent, from the live season's schedule. Past seasons
-        // don't export one, so the column only appears when there is data.
+        // The NFL opponent. The column only appears for a season with
+        // schedule data.
         const opponentCell = w => {
-            const opp = seasonData === data && w.nfl_team ? getWeekOpponent(w.nfl_team, w.week) : null;
+            const opp = w.nfl_team ? getWeekOpponent(w.nfl_team, w.week, seasonData) : null;
             if (!opp) return '—';
             if (opp.bye) return 'BYE';
             return escapeHtml(`${opp.is_home === false ? '@' : 'vs '}${opp.opponent}`);

@@ -513,3 +513,15 @@ def test_week_player_ranks_are_cached_per_season():
     assert 'function getWeekPlayerScores(weekNum, seasonData = data)' in helper
     assert '_weekPlayerScoresCache.get(seasonData)' in helper
     assert '(seasonData.weeks || []).find(w => w.week === weekNum)' in helper
+
+
+def test_player_game_log_shows_nfl_opponent_for_past_seasons():
+    app = WEB_APP.read_text(encoding='utf-8')
+    base = app[app.index('async function loadSeasonBase(') : app.index('function escapeHtml(')]
+    assert '/game_opponents.json' in base
+    assert 'game_opponents: pastOpponents || {}' in base
+    renderer = app[
+        app.index('function renderPlayerGameLog(') : app.index('async function showPlayerGameLog(')
+    ]
+    assert 'getWeekOpponent(w.nfl_team, w.week, seasonData)' in renderer
+    assert '<th>Opp</th>' in renderer
