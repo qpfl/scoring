@@ -1,6 +1,6 @@
 {
   "week": 14,
-  "scored_at": "2026-12-09T04:39:46.751533+00:00",
+  "scored_at": "2026-12-09T04:52:33.676463+00:00",
   "teams": [
     {
       "name": "2 Billion Dollar Pitts",
@@ -1027,7 +1027,7 @@
           "position": "D/ST",
           "score": 0.0,
           "found": false,
-          "starter": true,
+          "starter": false,
           "projected_points": 6.7,
           "nfl_opponent": "WAS",
           "nfl_is_home": false,
@@ -1041,7 +1041,7 @@
           "position": "D/ST",
           "score": 0.0,
           "found": false,
-          "starter": false,
+          "starter": true,
           "projected_points": 6.7,
           "nfl_opponent": "IND",
           "nfl_is_home": true,
@@ -6511,7 +6511,7 @@
             "position": "D/ST",
             "score": 0.0,
             "found": false,
-            "starter": true,
+            "starter": false,
             "projected_points": 6.7,
             "nfl_opponent": "WAS",
             "nfl_is_home": false,
@@ -6525,7 +6525,7 @@
             "position": "D/ST",
             "score": 0.0,
             "found": false,
-            "starter": false,
+            "starter": true,
             "projected_points": 6.7,
             "nfl_opponent": "IND",
             "nfl_is_home": true,
