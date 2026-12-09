@@ -635,10 +635,15 @@
             "AST"
           ],
           "template": "Jared Goff faces former team {team:AST} (traded away Week 7, 2026; 22 starts, 534 points there, 2022-2026).",
-          "notability": 0.66,
+          "notability": 0.76,
           "tags": [
-            "bench"
-          ]
+            "starter"
+          ],
+          "check": {
+            "type": "win",
+            "team": "CWR",
+            "expect": true
+          }
         },
         {
           "id": "pre_revenge",
@@ -647,7 +652,7 @@
             "CWR",
             "AST"
           ],
-          "template": "Lamar Jackson faces former team {team:AST} (53 starts, 1,195 points there, 2020-2024). Averages 28 in 2 starts against them.",
+          "template": "Lamar Jackson faces former team {team:AST} (53 starts, 1,195 points there, 2020-2024). Averages 28 in 2 starts against them. On the bench for now.",
           "notability": 0.6,
           "tags": [
             "bench"
@@ -707,7 +712,25 @@
         }
       ],
       "records": [],
-      "milestones": [],
+      "milestones": [
+        {
+          "id": "pre_milestone_points",
+          "category": "player",
+          "subjects": [
+            "CWR"
+          ],
+          "template": "Ka'imi Fairbairn needs 6 points for 250 career points as a QPFL starter.",
+          "notability": 0.4,
+          "tags": [],
+          "check": {
+            "type": "player_points",
+            "team": "CWR",
+            "player": "Ka'imi Fairbairn",
+            "position": "K",
+            "min": 6.0
+          }
+        }
+      ],
       "series": {
         "games": 4,
         "wins": 4,
@@ -886,5 +909,5 @@
     "AST": "Anagh",
     "WJK": "Bill"
   },
-  "generated_at": "2026-12-09T01:39:34.623965+00:00"
+  "generated_at": "2026-12-09T04:25:38.039101+00:00"
 }
