@@ -556,6 +556,23 @@
           }
         },
         {
+          "id": "pre_player_hot",
+          "category": "player",
+          "subjects": [
+            "AST"
+          ],
+          "template": "Bryce Young has scored 20+ in 3 straight starts.",
+          "notability": 0.55,
+          "tags": [],
+          "check": {
+            "type": "player_points",
+            "team": "AST",
+            "player": "Bryce Young",
+            "position": "QB",
+            "min": 20
+          }
+        },
+        {
           "id": "pre_opponent_scoring",
           "category": "team",
           "subjects": [
@@ -576,6 +593,22 @@
           "template": "{team:CWR} {has:CWR} averaged 97.8 against {team:AST} in 4 meetings, 13.9 more than against everyone else.",
           "notability": 0.492,
           "tags": []
+        },
+        {
+          "id": "pre_projection_widest",
+          "category": "team",
+          "subjects": [
+            "CWR",
+            "AST"
+          ],
+          "template": "The week's biggest projected favorite: {team:CWR} by 23.9.",
+          "notability": 0.45,
+          "tags": [],
+          "check": {
+            "type": "win",
+            "team": "CWR",
+            "expect": true
+          }
         },
         {
           "id": "pre_scoring_ranks",
@@ -649,6 +682,24 @@
           "id": "pre_revenge",
           "category": "player",
           "subjects": [
+            "AST",
+            "CWR"
+          ],
+          "template": "T.J. Hockenson faces former team {team:CWR} (18 starts, 120 points there, 2023-2025). Averages 7.8 in 4 starts against them.",
+          "notability": 0.64,
+          "tags": [
+            "starter"
+          ],
+          "check": {
+            "type": "win",
+            "team": "AST",
+            "expect": true
+          }
+        },
+        {
+          "id": "pre_revenge",
+          "category": "player",
+          "subjects": [
             "CWR",
             "AST"
           ],
@@ -665,7 +716,7 @@
             "AST",
             "CWR"
           ],
-          "template": "Kyler Murray faces former team {team:CWR} (31 starts, 670 points there, 2020-2022).",
+          "template": "Kyler Murray faces former team {team:CWR} (31 starts, 670 points there, 2020-2022). On the bench for now.",
           "notability": 0.6,
           "tags": [
             "bench"
@@ -678,7 +729,7 @@
             "AST",
             "CWR"
           ],
-          "template": "CeeDee Lamb faces former team {team:CWR} (24 starts, 304 points there, 2022-2024). Averages 11.2 in 4 starts against them.",
+          "template": "CeeDee Lamb faces former team {team:CWR} (24 starts, 304 points there, 2022-2024). Averages 11.2 in 4 starts against them. On the bench for now.",
           "notability": 0.57,
           "tags": [
             "bench"
@@ -691,21 +742,8 @@
             "AST",
             "CWR"
           ],
-          "template": "Fernando Mendoza faces former team {team:CWR} (traded away Week 7, 2026).",
+          "template": "Fernando Mendoza faces former team {team:CWR} (traded away Week 7, 2026). On the bench for now.",
           "notability": 0.55,
-          "tags": [
-            "bench"
-          ]
-        },
-        {
-          "id": "pre_revenge",
-          "category": "player",
-          "subjects": [
-            "AST",
-            "CWR"
-          ],
-          "template": "T.J. Hockenson faces former team {team:CWR} (18 starts, 120 points there, 2023-2025). Averages 7.8 in 4 starts against them.",
-          "notability": 0.54,
           "tags": [
             "bench"
           ]
@@ -760,22 +798,6 @@
           "template": "{team:J/J} {has:J/J} averaged 69.6 against {team:AYP} in 16 meetings, 11.1 fewer than against everyone else.",
           "notability": 0.474,
           "tags": []
-        },
-        {
-          "id": "pre_projection_widest",
-          "category": "team",
-          "subjects": [
-            "J/J",
-            "AYP"
-          ],
-          "template": "The week's biggest projected favorite: {team:J/J} by 6.5.",
-          "notability": 0.45,
-          "tags": [],
-          "check": {
-            "type": "win",
-            "team": "J/J",
-            "expect": true
-          }
         },
         {
           "id": "pre_series_closest",
@@ -909,5 +931,5 @@
     "AST": "Anagh",
     "WJK": "Bill"
   },
-  "generated_at": "2026-12-10T00:14:33.723608+00:00"
+  "generated_at": "2026-12-10T02:46:56.194807+00:00"
 }
