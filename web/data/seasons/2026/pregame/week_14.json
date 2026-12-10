@@ -12,22 +12,6 @@
       "team2": "WJK",
       "storylines": [
         {
-          "id": "pre_projection_closest",
-          "category": "team",
-          "subjects": [
-            "GSA",
-            "WJK"
-          ],
-          "template": "The closest projected game of the week: {team:GSA} by 4.2.",
-          "notability": 0.45,
-          "tags": [],
-          "check": {
-            "type": "win",
-            "team": "GSA",
-            "expect": true
-          }
-        },
-        {
           "id": "pre_player_leader",
           "category": "player",
           "subjects": [
@@ -214,6 +198,22 @@
           ],
           "template": "{team:SLS} {has:SLS} won 4 straight.",
           "notability": 0.46,
+          "tags": [],
+          "check": {
+            "type": "win",
+            "team": "SLS",
+            "expect": true
+          }
+        },
+        {
+          "id": "pre_projection_closest",
+          "category": "team",
+          "subjects": [
+            "RPA",
+            "SLS"
+          ],
+          "template": "The closest projected game of the week: {team:SLS} by 4.1.",
+          "notability": 0.45,
           "tags": [],
           "check": {
             "type": "win",
@@ -931,5 +931,5 @@
     "AST": "Anagh",
     "WJK": "Bill"
   },
-  "generated_at": "2026-12-10T02:46:56.194807+00:00"
+  "generated_at": "2026-12-10T06:05:41.167870+00:00"
 }
