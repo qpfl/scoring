@@ -206,22 +206,6 @@
           }
         },
         {
-          "id": "pre_projection_closest",
-          "category": "team",
-          "subjects": [
-            "RPA",
-            "SLS"
-          ],
-          "template": "The closest projected game of the week: {team:SLS} by 4.1.",
-          "notability": 0.45,
-          "tags": [],
-          "check": {
-            "type": "win",
-            "team": "SLS",
-            "expect": true
-          }
-        },
-        {
           "id": "pre_player_leader",
           "category": "player",
           "subjects": [
@@ -409,6 +393,22 @@
           }
         },
         {
+          "id": "pre_projection_closest",
+          "category": "team",
+          "subjects": [
+            "CGK",
+            "S/T"
+          ],
+          "template": "The closest projected game of the week: {team:CGK} by 2.2.",
+          "notability": 0.45,
+          "tags": [],
+          "check": {
+            "type": "win",
+            "team": "CGK",
+            "expect": true
+          }
+        },
+        {
           "id": "pre_scoring_ranks",
           "category": "team",
           "subjects": [
@@ -416,6 +416,16 @@
             "CGK"
           ],
           "template": "Two of the league's top scorers meet: {team:S/T} (1st in points per game) and {team:CGK} (2nd).",
+          "notability": 0.45,
+          "tags": []
+        },
+        {
+          "id": "pre_player_leader",
+          "category": "player",
+          "subjects": [
+            "CGK"
+          ],
+          "template": "Josh Allen leads all QPFL QB starters this season with 283 points.",
           "notability": 0.45,
           "tags": []
         },
@@ -461,6 +471,27 @@
             "player": "Jahmyr Gibbs",
             "position": "RB",
             "min": 21.0,
+            "over": true
+          }
+        },
+        {
+          "id": "pre_record_season",
+          "category": "player",
+          "subjects": [
+            "CGK"
+          ],
+          "template": "Chicago Bears is 2 points behind Seattle Seahawks (2025) for 3rd in single-season D/ST points, with 6.7 projected this week.",
+          "notability": 0.633,
+          "tags": [
+            "season",
+            "player-season-most-points-dst"
+          ],
+          "check": {
+            "type": "player_points",
+            "team": "CGK",
+            "player": "Chicago Bears",
+            "position": "D/ST",
+            "min": 2.0,
             "over": true
           }
         },
@@ -931,5 +962,5 @@
     "AST": "Anagh",
     "WJK": "Bill"
   },
-  "generated_at": "2026-12-10T10:09:27.840906+00:00"
+  "generated_at": "2026-12-10T17:53:50.835826+00:00"
 }
