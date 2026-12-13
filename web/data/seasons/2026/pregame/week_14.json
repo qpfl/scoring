@@ -12,6 +12,22 @@
       "team2": "WJK",
       "storylines": [
         {
+          "id": "pre_projection_closest",
+          "category": "team",
+          "subjects": [
+            "GSA",
+            "WJK"
+          ],
+          "template": "The closest projected game of the week: {team:GSA} by 4.9.",
+          "notability": 0.45,
+          "tags": [],
+          "check": {
+            "type": "win",
+            "team": "GSA",
+            "expect": true
+          }
+        },
+        {
           "id": "pre_player_leader",
           "category": "player",
           "subjects": [
@@ -393,22 +409,6 @@
           }
         },
         {
-          "id": "pre_projection_closest",
-          "category": "team",
-          "subjects": [
-            "CGK",
-            "S/T"
-          ],
-          "template": "The closest projected game of the week: {team:CGK} by 2.6.",
-          "notability": 0.45,
-          "tags": [],
-          "check": {
-            "type": "win",
-            "team": "CGK",
-            "expect": true
-          }
-        },
-        {
           "id": "pre_scoring_ranks",
           "category": "team",
           "subjects": [
@@ -430,16 +430,6 @@
           "tags": []
         },
         {
-          "id": "pre_player_leader",
-          "category": "player",
-          "subjects": [
-            "S/T"
-          ],
-          "template": "Jahmyr Gibbs leads all QPFL RB starters this season with 288 points.",
-          "notability": 0.45,
-          "tags": []
-        },
-        {
           "id": "pre_last_meeting",
           "category": "team",
           "subjects": [
@@ -453,27 +443,6 @@
       ],
       "revenge": [],
       "records": [
-        {
-          "id": "pre_record_season",
-          "category": "player",
-          "subjects": [
-            "S/T"
-          ],
-          "template": "Jahmyr Gibbs is 21 points behind Christian McCaffrey (2023) for 1st in single-season RB points, with 20 projected this week.",
-          "notability": 0.8,
-          "tags": [
-            "season",
-            "player-season-most-points-rb"
-          ],
-          "check": {
-            "type": "player_points",
-            "team": "S/T",
-            "player": "Jahmyr Gibbs",
-            "position": "RB",
-            "min": 21.0,
-            "over": true
-          }
-        },
         {
           "id": "pre_record_season",
           "category": "player",
@@ -962,5 +931,5 @@
     "AST": "Anagh",
     "WJK": "Bill"
   },
-  "generated_at": "2026-12-13T16:08:31.209411+00:00"
+  "generated_at": "2026-12-13T16:46:22.156327+00:00"
 }
