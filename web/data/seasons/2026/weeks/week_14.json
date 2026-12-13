@@ -1,6 +1,6 @@
 {
   "week": 14,
-  "scored_at": "2026-12-12T11:42:05.703467+00:00",
+  "scored_at": "2026-12-13T01:21:55.975546+00:00",
   "teams": [
     {
       "name": "2 Billion Dollar Pitts",
@@ -1087,7 +1087,7 @@
           "score": 0.0,
           "found": false,
           "starter": true,
-          "projected_points": 3.0,
+          "projected_points": 3.2,
           "nfl_opponent": "MIA",
           "nfl_is_home": false,
           "kickoff": "2026-12-13T18:00:00+00:00",
@@ -1182,10 +1182,10 @@
       "total_score": 0.0,
       "avatar": "images/avatars/CWR/2026-w1.png",
       "projection_ready": true,
-      "projected_total": 92.7,
-      "win_probability": 0.9122,
+      "projected_total": 92.9,
+      "win_probability": 0.9139,
       "starters_remaining": 10,
-      "pregame_total": 92.7,
+      "pregame_total": 92.9,
       "score_rank": 6
     },
     {
@@ -1692,12 +1692,13 @@
           "score": 0.0,
           "found": false,
           "starter": false,
-          "projected_points": 8.3,
+          "projected_points": 0.0,
           "nfl_opponent": "PHI",
           "nfl_is_home": false,
           "kickoff": "2026-12-13T18:00:00+00:00",
           "game_final": false,
-          "on_bye": false
+          "on_bye": false,
+          "unavailable_reason": "out"
         },
         {
           "name": "CeeDee Lamb",
@@ -1996,7 +1997,7 @@
       "avatar": "images/avatars/AST/2026-w0.png",
       "projection_ready": true,
       "projected_total": 67.0,
-      "win_probability": 0.0878,
+      "win_probability": 0.0861,
       "starters_remaining": 8,
       "pregame_total": 68.8,
       "score_rank": 4
@@ -2910,12 +2911,13 @@
           "score": 0.0,
           "found": false,
           "starter": false,
-          "projected_points": 7.6,
+          "projected_points": 0.0,
           "nfl_opponent": "PIT",
           "nfl_is_home": true,
           "kickoff": "2026-12-15T01:15:00+00:00",
           "game_final": false,
-          "on_bye": false
+          "on_bye": false,
+          "unavailable_reason": "out"
         },
         {
           "name": "Matthew Golden",
@@ -3174,7 +3176,7 @@
       "total_score": 0.0,
       "projection_ready": true,
       "projected_total": 79.1,
-      "win_probability": 0.2876,
+      "win_probability": 0.2892,
       "starters_remaining": 9,
       "pregame_total": 86.5,
       "score_rank": 8
@@ -3474,7 +3476,7 @@
           "score": 0.0,
           "found": false,
           "starter": true,
-          "projected_points": 2.6,
+          "projected_points": 2.5,
           "nfl_opponent": "TEN",
           "nfl_is_home": true,
           "kickoff": "2026-12-13T18:00:00+00:00",
@@ -3567,10 +3569,10 @@
       "total_score": 0.0,
       "avatar": "images/avatars/GSA/2026-w10.png",
       "projection_ready": true,
-      "projected_total": 90.8,
-      "win_probability": 0.7124,
+      "projected_total": 90.7,
+      "win_probability": 0.7108,
       "starters_remaining": 10,
-      "pregame_total": 90.8,
+      "pregame_total": 90.7,
       "score_rank": 9
     },
     {
@@ -4275,7 +4277,7 @@
             "score": 0.0,
             "found": false,
             "starter": true,
-            "projected_points": 2.6,
+            "projected_points": 2.5,
             "nfl_opponent": "TEN",
             "nfl_is_home": true,
             "kickoff": "2026-12-13T18:00:00+00:00",
@@ -4368,10 +4370,10 @@
         "total_score": 0.0,
         "avatar": "images/avatars/GSA/2026-w10.png",
         "projection_ready": true,
-        "projected_total": 90.8,
-        "win_probability": 0.7124,
+        "projected_total": 90.7,
+        "win_probability": 0.7108,
         "starters_remaining": 10,
-        "pregame_total": 90.8,
+        "pregame_total": 90.7,
         "score_rank": 9
       },
       "team2": {
@@ -4504,12 +4506,13 @@
             "score": 0.0,
             "found": false,
             "starter": false,
-            "projected_points": 7.6,
+            "projected_points": 0.0,
             "nfl_opponent": "PIT",
             "nfl_is_home": true,
             "kickoff": "2026-12-15T01:15:00+00:00",
             "game_final": false,
-            "on_bye": false
+            "on_bye": false,
+            "unavailable_reason": "out"
           },
           {
             "name": "Matthew Golden",
@@ -4768,7 +4771,7 @@
         "total_score": 0.0,
         "projection_ready": true,
         "projected_total": 79.1,
-        "win_probability": 0.2876,
+        "win_probability": 0.2892,
         "starters_remaining": 9,
         "pregame_total": 86.5,
         "score_rank": 8
@@ -6656,7 +6659,7 @@
             "score": 0.0,
             "found": false,
             "starter": true,
-            "projected_points": 3.0,
+            "projected_points": 3.2,
             "nfl_opponent": "MIA",
             "nfl_is_home": false,
             "kickoff": "2026-12-13T18:00:00+00:00",
@@ -6751,10 +6754,10 @@
         "total_score": 0.0,
         "avatar": "images/avatars/CWR/2026-w1.png",
         "projection_ready": true,
-        "projected_total": 92.7,
-        "win_probability": 0.9122,
+        "projected_total": 92.9,
+        "win_probability": 0.9139,
         "starters_remaining": 10,
-        "pregame_total": 92.7,
+        "pregame_total": 92.9,
         "score_rank": 6
       },
       "team2": {
@@ -6854,12 +6857,13 @@
             "score": 0.0,
             "found": false,
             "starter": false,
-            "projected_points": 8.3,
+            "projected_points": 0.0,
             "nfl_opponent": "PHI",
             "nfl_is_home": false,
             "kickoff": "2026-12-13T18:00:00+00:00",
             "game_final": false,
-            "on_bye": false
+            "on_bye": false,
+            "unavailable_reason": "out"
           },
           {
             "name": "CeeDee Lamb",
@@ -7158,7 +7162,7 @@
         "avatar": "images/avatars/AST/2026-w0.png",
         "projection_ready": true,
         "projected_total": 67.0,
-        "win_probability": 0.0878,
+        "win_probability": 0.0861,
         "starters_remaining": 8,
         "pregame_total": 68.8,
         "score_rank": 4
