@@ -1,6 +1,6 @@
 {
   "week": 14,
-  "scored_at": "2026-12-13T06:13:46.495324+00:00",
+  "scored_at": "2026-12-13T16:08:20.978448+00:00",
   "teams": [
     {
       "name": "2 Billion Dollar Pitts",
@@ -2849,7 +2849,7 @@
           "position": "RB",
           "score": 0.0,
           "found": false,
-          "starter": true,
+          "starter": false,
           "projected_points": 0.0,
           "nfl_opponent": "ATL",
           "nfl_is_home": true,
@@ -2864,7 +2864,7 @@
           "position": "RB",
           "score": 0.0,
           "found": false,
-          "starter": false,
+          "starter": true,
           "projected_points": 6.2,
           "nfl_opponent": "KC",
           "nfl_is_home": true,
@@ -3175,10 +3175,10 @@
       ],
       "total_score": 0.0,
       "projection_ready": true,
-      "projected_total": 79.1,
-      "win_probability": 0.2892,
-      "starters_remaining": 9,
-      "pregame_total": 86.5,
+      "projected_total": 85.8,
+      "win_probability": 0.4079,
+      "starters_remaining": 10,
+      "pregame_total": 85.8,
       "score_rank": 8
     },
     {
@@ -3570,7 +3570,7 @@
       "avatar": "images/avatars/GSA/2026-w10.png",
       "projection_ready": true,
       "projected_total": 90.7,
-      "win_probability": 0.7108,
+      "win_probability": 0.5921,
       "starters_remaining": 10,
       "pregame_total": 90.7,
       "score_rank": 9
@@ -4371,7 +4371,7 @@
         "avatar": "images/avatars/GSA/2026-w10.png",
         "projection_ready": true,
         "projected_total": 90.7,
-        "win_probability": 0.7108,
+        "win_probability": 0.5921,
         "starters_remaining": 10,
         "pregame_total": 90.7,
         "score_rank": 9
@@ -4444,7 +4444,7 @@
             "position": "RB",
             "score": 0.0,
             "found": false,
-            "starter": true,
+            "starter": false,
             "projected_points": 0.0,
             "nfl_opponent": "ATL",
             "nfl_is_home": true,
@@ -4459,7 +4459,7 @@
             "position": "RB",
             "score": 0.0,
             "found": false,
-            "starter": false,
+            "starter": true,
             "projected_points": 6.2,
             "nfl_opponent": "KC",
             "nfl_is_home": true,
@@ -4770,10 +4770,10 @@
         ],
         "total_score": 0.0,
         "projection_ready": true,
-        "projected_total": 79.1,
-        "win_probability": 0.2892,
-        "starters_remaining": 9,
-        "pregame_total": 86.5,
+        "projected_total": 85.8,
+        "win_probability": 0.4079,
+        "starters_remaining": 10,
+        "pregame_total": 85.8,
         "score_rank": 8
       }
     },
