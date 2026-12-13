@@ -1,6 +1,6 @@
 {
   "week": 14,
-  "scored_at": "2026-12-13T01:21:55.975546+00:00",
+  "scored_at": "2026-12-13T06:12:30.382358+00:00",
   "teams": [
     {
       "name": "2 Billion Dollar Pitts",
@@ -1087,7 +1087,7 @@
           "score": 0.0,
           "found": false,
           "starter": true,
-          "projected_points": 3.2,
+          "projected_points": 3.1,
           "nfl_opponent": "MIA",
           "nfl_is_home": false,
           "kickoff": "2026-12-13T18:00:00+00:00",
@@ -1182,10 +1182,10 @@
       "total_score": 0.0,
       "avatar": "images/avatars/CWR/2026-w1.png",
       "projection_ready": true,
-      "projected_total": 92.9,
-      "win_probability": 0.9139,
+      "projected_total": 92.8,
+      "win_probability": 0.913,
       "starters_remaining": 10,
-      "pregame_total": 92.9,
+      "pregame_total": 92.8,
       "score_rank": 6
     },
     {
@@ -1257,7 +1257,7 @@
           "position": "RB",
           "score": 0.0,
           "found": false,
-          "starter": false,
+          "starter": true,
           "projected_points": 8.6,
           "nfl_opponent": "SF",
           "nfl_is_home": false,
@@ -1285,7 +1285,7 @@
           "position": "RB",
           "score": 0.0,
           "found": false,
-          "starter": true,
+          "starter": false,
           "projected_points": 9.2,
           "nfl_opponent": "BUF",
           "nfl_is_home": true,
@@ -1589,10 +1589,10 @@
       "total_score": 5.0,
       "avatar": "images/avatars/SLS/2026-w0.png",
       "projection_ready": true,
-      "projected_total": 85.5,
-      "win_probability": 0.6295,
+      "projected_total": 85.1,
+      "win_probability": 0.6225,
       "starters_remaining": 9,
-      "pregame_total": 87.3,
+      "pregame_total": 87.0,
       "score_rank": 3
     },
     {
@@ -1997,7 +1997,7 @@
       "avatar": "images/avatars/AST/2026-w0.png",
       "projection_ready": true,
       "projected_total": 67.0,
-      "win_probability": 0.0861,
+      "win_probability": 0.087,
       "starters_remaining": 8,
       "pregame_total": 68.8,
       "score_rank": 4
@@ -2382,7 +2382,7 @@
       "total_score": 8.0,
       "projection_ready": true,
       "projected_total": 79.0,
-      "win_probability": 0.3705,
+      "win_probability": 0.3775,
       "starters_remaining": 8,
       "pregame_total": 79.8,
       "score_rank": 2
@@ -5158,7 +5158,7 @@
         "total_score": 8.0,
         "projection_ready": true,
         "projected_total": 79.0,
-        "win_probability": 0.3705,
+        "win_probability": 0.3775,
         "starters_remaining": 8,
         "pregame_total": 79.8,
         "score_rank": 2
@@ -5232,7 +5232,7 @@
             "position": "RB",
             "score": 0.0,
             "found": false,
-            "starter": false,
+            "starter": true,
             "projected_points": 8.6,
             "nfl_opponent": "SF",
             "nfl_is_home": false,
@@ -5260,7 +5260,7 @@
             "position": "RB",
             "score": 0.0,
             "found": false,
-            "starter": true,
+            "starter": false,
             "projected_points": 9.2,
             "nfl_opponent": "BUF",
             "nfl_is_home": true,
@@ -5564,10 +5564,10 @@
         "total_score": 5.0,
         "avatar": "images/avatars/SLS/2026-w0.png",
         "projection_ready": true,
-        "projected_total": 85.5,
-        "win_probability": 0.6295,
+        "projected_total": 85.1,
+        "win_probability": 0.6225,
         "starters_remaining": 9,
-        "pregame_total": 87.3,
+        "pregame_total": 87.0,
         "score_rank": 3
       }
     },
@@ -6659,7 +6659,7 @@
             "score": 0.0,
             "found": false,
             "starter": true,
-            "projected_points": 3.2,
+            "projected_points": 3.1,
             "nfl_opponent": "MIA",
             "nfl_is_home": false,
             "kickoff": "2026-12-13T18:00:00+00:00",
@@ -6754,10 +6754,10 @@
         "total_score": 0.0,
         "avatar": "images/avatars/CWR/2026-w1.png",
         "projection_ready": true,
-        "projected_total": 92.9,
-        "win_probability": 0.9139,
+        "projected_total": 92.8,
+        "win_probability": 0.913,
         "starters_remaining": 10,
-        "pregame_total": 92.9,
+        "pregame_total": 92.8,
         "score_rank": 6
       },
       "team2": {
@@ -7162,7 +7162,7 @@
         "avatar": "images/avatars/AST/2026-w0.png",
         "projection_ready": true,
         "projected_total": 67.0,
-        "win_probability": 0.0861,
+        "win_probability": 0.087,
         "starters_remaining": 8,
         "pregame_total": 68.8,
         "score_rank": 4
