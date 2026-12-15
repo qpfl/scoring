@@ -532,7 +532,24 @@
       ],
       "revenge": [],
       "records": [],
-      "milestones": [],
+      "milestones": [
+        {
+          "id": "pre_milestone_starts",
+          "category": "player",
+          "subjects": [
+            "J/J"
+          ],
+          "template": "Chris Olave is set for career start 50.",
+          "notability": 0.35,
+          "tags": [],
+          "check": {
+            "type": "player_start",
+            "team": "J/J",
+            "player": "Chris Olave",
+            "position": "WR"
+          }
+        }
+      ],
       "series": {
         "games": 5,
         "wins": 2,
@@ -561,5 +578,5 @@
     "AST": "Anagh",
     "WJK": "Bill"
   },
-  "generated_at": "2026-12-15T16:27:04.965339+00:00"
+  "generated_at": "2026-12-15T17:43:12.037960+00:00"
 }
