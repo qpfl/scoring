@@ -23,6 +23,16 @@
           "tags": []
         },
         {
+          "id": "pre_player_leader",
+          "category": "player",
+          "subjects": [
+            "CGK"
+          ],
+          "template": "Josh Allen leads all QPFL QB starters this season with 325 points.",
+          "notability": 0.45,
+          "tags": []
+        },
+        {
           "id": "pre_form_bottom_half",
           "category": "team",
           "subjects": [
@@ -58,14 +68,59 @@
             "GSA"
           ],
           "template": "James Cook III faces former team {team:GSA} (18 starts, 224 points there, 2023-2024). Averages 11 in 2 starts against them.",
-          "notability": 0.54,
+          "notability": 0.64,
           "tags": [
-            "bench"
-          ]
+            "starter"
+          ],
+          "check": {
+            "type": "win",
+            "team": "CGK",
+            "expect": true
+          }
         }
       ],
-      "records": [],
-      "milestones": [],
+      "records": [
+        {
+          "id": "pre_record_season",
+          "category": "player",
+          "subjects": [
+            "CGK"
+          ],
+          "template": "Buffalo Bills is 1 point behind Kansas City Chiefs (2026) for 3rd in single-season OL points, with 1.6 projected this week.",
+          "notability": 0.633,
+          "tags": [
+            "season",
+            "player-season-most-points-ol"
+          ],
+          "check": {
+            "type": "player_points",
+            "team": "CGK",
+            "player": "Buffalo Bills",
+            "position": "OL",
+            "min": 1.0,
+            "over": true
+          }
+        }
+      ],
+      "milestones": [
+        {
+          "id": "pre_milestone_points",
+          "category": "player",
+          "subjects": [
+            "CGK"
+          ],
+          "template": "James Cook III needs 12 points for 750 career points as a QPFL starter.",
+          "notability": 0.45,
+          "tags": [],
+          "check": {
+            "type": "player_points",
+            "team": "CGK",
+            "player": "James Cook III",
+            "position": "RB",
+            "min": 12.0
+          }
+        }
+      ],
       "series": {
         "games": 15,
         "wins": 6,
@@ -409,5 +464,5 @@
     "AST": "Anagh",
     "WJK": "Bill"
   },
-  "generated_at": "2026-12-15T12:27:27.406873+00:00"
+  "generated_at": "2026-12-15T13:04:13.944740+00:00"
 }
