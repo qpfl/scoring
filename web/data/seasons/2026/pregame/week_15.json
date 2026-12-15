@@ -152,6 +152,16 @@
           "tags": []
         },
         {
+          "id": "pre_player_leader",
+          "category": "player",
+          "subjects": [
+            "RPA"
+          ],
+          "template": "Jaxon Smith-Njigba leads all QPFL WR starters this season with 236 points.",
+          "notability": 0.45,
+          "tags": []
+        },
+        {
           "id": "pre_last_meeting",
           "category": "team",
           "subjects": [
@@ -178,7 +188,70 @@
           ]
         }
       ],
-      "records": [],
+      "records": [
+        {
+          "id": "pre_record_season",
+          "category": "player",
+          "subjects": [
+            "RPA"
+          ],
+          "template": "Jaxon Smith-Njigba is 10 points behind Ja'Marr Chase (2024) for 1st in single-season WR points, with 12 projected this week.",
+          "notability": 0.8,
+          "tags": [
+            "season",
+            "player-season-most-points-wr"
+          ],
+          "check": {
+            "type": "player_points",
+            "team": "RPA",
+            "player": "Jaxon Smith-Njigba",
+            "position": "WR",
+            "min": 10.0,
+            "over": true
+          }
+        },
+        {
+          "id": "pre_record_career",
+          "category": "player",
+          "subjects": [
+            "RPA"
+          ],
+          "template": "Green Bay Packers is 2 points behind Kansas City Chiefs for 4th in career OL points, with 1.6 projected this week.",
+          "notability": 0.613,
+          "tags": [
+            "career",
+            "player-career-most-points-ol"
+          ],
+          "check": {
+            "type": "player_points",
+            "team": "RPA",
+            "player": "Green Bay Packers",
+            "position": "OL",
+            "min": 2.0,
+            "over": true
+          }
+        },
+        {
+          "id": "pre_record_thirties",
+          "category": "player",
+          "subjects": [
+            "RPA"
+          ],
+          "template": "A 30-point game would move Dak Prescott past Jalen Hurts for 4th in career 30-point games.",
+          "notability": 0.45,
+          "tags": [
+            "career",
+            "player-career-thirty-point-games"
+          ],
+          "check": {
+            "type": "player_points",
+            "team": "RPA",
+            "player": "Dak Prescott",
+            "position": "QB",
+            "min": 30
+          }
+        }
+      ],
       "milestones": [],
       "series": {
         "games": 8,
@@ -578,5 +651,5 @@
     "AST": "Anagh",
     "WJK": "Bill"
   },
-  "generated_at": "2026-12-15T17:43:12.037960+00:00"
+  "generated_at": "2026-12-15T18:24:28.487497+00:00"
 }
