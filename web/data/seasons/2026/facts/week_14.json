@@ -1,0 +1,1443 @@
+{
+  "season": 2026,
+  "week": 14,
+  "week_label": "Week 14",
+  "history_through": "2026 Week 13",
+  "headline": [
+    {
+      "id": "title_defense",
+      "category": "team",
+      "subjects": [
+        "CGK"
+      ],
+      "template": "Defending champion {team:CGK} {is:CGK} 11-3, the best start to a title defense in league history.",
+      "notability": 0.8,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "career_big_games",
+      "category": "player",
+      "subjects": [
+        "CGK"
+      ],
+      "template": "Josh Allen ({team:CGK}) has 16 career 40-point games, the most in league history.",
+      "notability": 0.7,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "owner_milestone",
+      "category": "team",
+      "subjects": [
+        "CGK"
+      ],
+      "template": "Kaminska reached 75 career wins, the first owner to get there.",
+      "notability": 0.75,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "pace_high",
+      "category": "team",
+      "subjects": [
+        "S/T"
+      ],
+      "template": "{team:S/T} {has:S/T} scored 1,432 points through 14 games, the most through 14 games in league history.",
+      "notability": 0.75,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "player_game",
+      "category": "player",
+      "subjects": [
+        "RPA"
+      ],
+      "template": "Jaxon Smith-Njigba ({team:RPA}) scored 35, just the 6th WR ever to score 35+.",
+      "notability": 0.663,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "lineup_cost",
+      "category": "team",
+      "subjects": [
+        "J/J"
+      ],
+      "template": "{team:J/J} lost to {team:AYP} by 15 but would have won by starting the best lineup on the roster (88), the 4th time this season.",
+      "notability": 0.72,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "same_week_record",
+      "category": "team",
+      "subjects": [
+        "J/J"
+      ],
+      "template": "{team:J/J} {has:J/J} never won a Week 14 game (0-7).",
+      "notability": 0.66,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "playoff_odds",
+      "category": "team",
+      "subjects": [
+        "CWR"
+      ],
+      "template": "{team:CWR} {is:CWR} 9-5; every team that started 9-5 has made the playoffs (6 for 6).",
+      "notability": 0.65,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "playoff_odds",
+      "category": "team",
+      "subjects": [
+        "S/T"
+      ],
+      "template": "{team:S/T} {is:S/T} 10-4; every team that started 10-4 has made the playoffs (5 for 5).",
+      "notability": 0.65,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "league_week_high",
+      "category": "league",
+      "subjects": [],
+      "template": "Teams averaged 96.4 points this week, the 5th-highest-scoring week in league history.",
+      "notability": 0.362,
+      "tags": [
+        "regular"
+      ]
+    }
+  ],
+  "more": [
+    {
+      "id": "revenge_game",
+      "category": "player",
+      "subjects": [
+        "CWR",
+        "AST"
+      ],
+      "template": "Jared Goff scored 29 for {team:CWR} against his old team, {team:AST}, for whom he made 22 starts (2022-2026).",
+      "notability": 0.54,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "streak_snapped",
+      "category": "team",
+      "subjects": [
+        "RPA"
+      ],
+      "template": "{team:RPA} snapped a 5-game losing streak.",
+      "notability": 0.6,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "points_against_high",
+      "category": "team",
+      "subjects": [
+        "J/J"
+      ],
+      "template": "Opponents have scored 1,420 points against {team:J/J} through 14 games, the most through 14 games in league history.",
+      "notability": 0.6,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "h2h_streak",
+      "category": "team",
+      "subjects": [
+        "CGK",
+        "S/T"
+      ],
+      "template": "{team:CGK} {has:CGK} won 6 straight against {team:S/T} (series: 9-1).",
+      "notability": 0.59,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "lineup_cost",
+      "category": "team",
+      "subjects": [
+        "AST"
+      ],
+      "template": "{team:AST} lost to {team:CWR} by 25 but would have won by starting the best lineup on the roster (115), the 3rd time this season.",
+      "notability": 0.58,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "h2h_streak",
+      "category": "team",
+      "subjects": [
+        "CWR",
+        "AST"
+      ],
+      "template": "{team:CWR} {has:CWR} won 5 straight against {team:AST} (series: 5-0).",
+      "notability": 0.55,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "schedule_luck_easy",
+      "category": "team",
+      "subjects": [
+        "CWR"
+      ],
+      "template": "Opponents have scored a combined 188.7 points below their season averages against {team:CWR} through 14 games, the most in league history.",
+      "notability": 0.55,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "schedule_luck_tough",
+      "category": "team",
+      "subjects": [
+        "J/J"
+      ],
+      "template": "Opponents have scored a combined 174.4 points above their season averages against {team:J/J} through 14 games, the most in league history.",
+      "notability": 0.55,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "position_group",
+      "category": "team",
+      "subjects": [
+        "RPA"
+      ],
+      "template": "{team:RPA}'s WRs combined for 43, the most in franchise history.",
+      "notability": 0.5,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "position_group",
+      "category": "team",
+      "subjects": [
+        "WJK"
+      ],
+      "template": "{team:WJK}'s RBs combined for 54, the most in franchise history.",
+      "notability": 0.5,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "position_group",
+      "category": "team",
+      "subjects": [
+        "WJK"
+      ],
+      "template": "{team:WJK}'s WRs combined for 46, the most in franchise history.",
+      "notability": 0.5,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "projection_beat",
+      "category": "team",
+      "subjects": [
+        "WJK"
+      ],
+      "template": "{team:WJK} beat a 85.8-point projection by 60.2, the most this season.",
+      "notability": 0.5,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "playoff_eliminated",
+      "category": "team",
+      "subjects": [
+        "AST"
+      ],
+      "template": "{team:AST} can no longer make the playoffs with 1 game to play.",
+      "notability": 0.4,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "playoff_eliminated",
+      "category": "team",
+      "subjects": [
+        "GSA"
+      ],
+      "template": "{team:GSA} can no longer make the playoffs with 1 game to play.",
+      "notability": 0.4,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "playoff_eliminated",
+      "category": "team",
+      "subjects": [
+        "RPA"
+      ],
+      "template": "{team:RPA} can no longer make the playoffs with 1 game to play.",
+      "notability": 0.4,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "team_score_high",
+      "category": "league",
+      "subjects": [
+        "WJK"
+      ],
+      "template": "{team:WJK}'s 146 was the 7th-highest score in league history.",
+      "notability": 0.311,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "scorigami_week",
+      "category": "league",
+      "subjects": [],
+      "template": "Every game was a scorigami (112-87, 76-61, 134-103, 146-72 and 95-78), first-time finals that take the league to 488 unique final scores.",
+      "notability": 0.3,
+      "tags": [
+        "regular"
+      ]
+    }
+  ],
+  "all": [
+    {
+      "id": "title_defense",
+      "category": "team",
+      "subjects": [
+        "CGK"
+      ],
+      "template": "Defending champion {team:CGK} {is:CGK} 11-3, the best start to a title defense in league history.",
+      "notability": 0.8,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "career_big_games",
+      "category": "player",
+      "subjects": [
+        "CGK"
+      ],
+      "template": "Josh Allen ({team:CGK}) has 16 career 40-point games, the most in league history.",
+      "notability": 0.7,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "owner_milestone",
+      "category": "team",
+      "subjects": [
+        "CGK"
+      ],
+      "template": "Kaminska reached 75 career wins, the first owner to get there.",
+      "notability": 0.75,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "pace_high",
+      "category": "team",
+      "subjects": [
+        "S/T"
+      ],
+      "template": "{team:S/T} {has:S/T} scored 1,432 points through 14 games, the most through 14 games in league history.",
+      "notability": 0.75,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "player_game",
+      "category": "player",
+      "subjects": [
+        "RPA"
+      ],
+      "template": "Jaxon Smith-Njigba ({team:RPA}) scored 35, just the 6th WR ever to score 35+.",
+      "notability": 0.663,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "lineup_cost",
+      "category": "team",
+      "subjects": [
+        "J/J"
+      ],
+      "template": "{team:J/J} lost to {team:AYP} by 15 but would have won by starting the best lineup on the roster (88), the 4th time this season.",
+      "notability": 0.72,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "same_week_record",
+      "category": "team",
+      "subjects": [
+        "J/J"
+      ],
+      "template": "{team:J/J} {has:J/J} never won a Week 14 game (0-7).",
+      "notability": 0.66,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "playoff_odds",
+      "category": "team",
+      "subjects": [
+        "CWR"
+      ],
+      "template": "{team:CWR} {is:CWR} 9-5; every team that started 9-5 has made the playoffs (6 for 6).",
+      "notability": 0.65,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "playoff_odds",
+      "category": "team",
+      "subjects": [
+        "S/T"
+      ],
+      "template": "{team:S/T} {is:S/T} 10-4; every team that started 10-4 has made the playoffs (5 for 5).",
+      "notability": 0.65,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "revenge_game",
+      "category": "player",
+      "subjects": [
+        "CWR",
+        "AST"
+      ],
+      "template": "Jared Goff scored 29 for {team:CWR} against his old team, {team:AST}, for whom he made 22 starts (2022-2026).",
+      "notability": 0.54,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "streak_snapped",
+      "category": "team",
+      "subjects": [
+        "RPA"
+      ],
+      "template": "{team:RPA} snapped a 5-game losing streak.",
+      "notability": 0.6,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "points_against_high",
+      "category": "team",
+      "subjects": [
+        "J/J"
+      ],
+      "template": "Opponents have scored 1,420 points against {team:J/J} through 14 games, the most through 14 games in league history.",
+      "notability": 0.6,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "h2h_streak",
+      "category": "team",
+      "subjects": [
+        "CGK",
+        "S/T"
+      ],
+      "template": "{team:CGK} {has:CGK} won 6 straight against {team:S/T} (series: 9-1).",
+      "notability": 0.59,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "lineup_cost",
+      "category": "team",
+      "subjects": [
+        "AST"
+      ],
+      "template": "{team:AST} lost to {team:CWR} by 25 but would have won by starting the best lineup on the roster (115), the 3rd time this season.",
+      "notability": 0.58,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "h2h_streak",
+      "category": "team",
+      "subjects": [
+        "CWR",
+        "AST"
+      ],
+      "template": "{team:CWR} {has:CWR} won 5 straight against {team:AST} (series: 5-0).",
+      "notability": 0.55,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "schedule_luck_easy",
+      "category": "team",
+      "subjects": [
+        "CWR"
+      ],
+      "template": "Opponents have scored a combined 188.7 points below their season averages against {team:CWR} through 14 games, the most in league history.",
+      "notability": 0.55,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "schedule_luck_tough",
+      "category": "team",
+      "subjects": [
+        "J/J"
+      ],
+      "template": "Opponents have scored a combined 174.4 points above their season averages against {team:J/J} through 14 games, the most in league history.",
+      "notability": 0.55,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "standings_new_leader",
+      "category": "team",
+      "subjects": [
+        "CGK",
+        "S/T"
+      ],
+      "template": "{team:CGK} took over first place in the standings from {team:S/T}.",
+      "notability": 0.54,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "player_loyalty",
+      "category": "player",
+      "subjects": [
+        "CGK"
+      ],
+      "template": "Christian McCaffrey made his 75th start for {team:CGK}.",
+      "notability": 0.45,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "revenge_game",
+      "category": "player",
+      "subjects": [
+        "J/J",
+        "AYP"
+      ],
+      "template": "Chris Olave scored 20 for {team:J/J} against his old team, {team:AYP}, for whom he made 24 starts (2022-2024).",
+      "notability": 0.45,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "position_group",
+      "category": "team",
+      "subjects": [
+        "RPA"
+      ],
+      "template": "{team:RPA}'s WRs combined for 43, the most in franchise history.",
+      "notability": 0.5,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "position_group",
+      "category": "team",
+      "subjects": [
+        "WJK"
+      ],
+      "template": "{team:WJK}'s RBs combined for 54, the most in franchise history.",
+      "notability": 0.5,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "position_group",
+      "category": "team",
+      "subjects": [
+        "WJK"
+      ],
+      "template": "{team:WJK}'s WRs combined for 46, the most in franchise history.",
+      "notability": 0.5,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "projection_beat",
+      "category": "team",
+      "subjects": [
+        "WJK"
+      ],
+      "template": "{team:WJK} beat a 85.8-point projection by 60.2, the most this season.",
+      "notability": 0.5,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "league_week_high",
+      "category": "league",
+      "subjects": [],
+      "template": "Teams averaged 96.4 points this week, the 5th-highest-scoring week in league history.",
+      "notability": 0.362,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "playoff_eliminated",
+      "category": "team",
+      "subjects": [
+        "AST"
+      ],
+      "template": "{team:AST} can no longer make the playoffs with 1 game to play.",
+      "notability": 0.4,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "playoff_eliminated",
+      "category": "team",
+      "subjects": [
+        "GSA"
+      ],
+      "template": "{team:GSA} can no longer make the playoffs with 1 game to play.",
+      "notability": 0.4,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "playoff_eliminated",
+      "category": "team",
+      "subjects": [
+        "RPA"
+      ],
+      "template": "{team:RPA} can no longer make the playoffs with 1 game to play.",
+      "notability": 0.4,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "team_score_high",
+      "category": "league",
+      "subjects": [
+        "WJK"
+      ],
+      "template": "{team:WJK}'s 146 was the 7th-highest score in league history.",
+      "notability": 0.311,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "scorigami_week",
+      "category": "league",
+      "subjects": [],
+      "template": "Every game was a scorigami (112-87, 76-61, 134-103, 146-72 and 95-78), first-time finals that take the league to 488 unique final scores.",
+      "notability": 0.3,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "team_score_high",
+      "category": "team",
+      "subjects": [
+        "CGK"
+      ],
+      "template": "{team:CGK}'s 134 was the 4th-most points in franchise history.",
+      "notability": 0.348,
+      "tags": [
+        "regular"
+      ]
+    }
+  ],
+  "recaps": [
+    {
+      "team1": "WJK",
+      "team2": "GSA",
+      "notes": [
+        {
+          "id": "recap_league_blowout",
+          "category": "team",
+          "subjects": [
+            "WJK",
+            "GSA"
+          ],
+          "template": "A 74-point win, the 19th-largest margin in league history (525 games).",
+          "notability": 0.611,
+          "tags": []
+        },
+        {
+          "id": "recap_upset",
+          "category": "team",
+          "subjects": [
+            "WJK",
+            "GSA"
+          ],
+          "template": "An upset: {team:WJK} won despite a projected 4.9-point deficit.",
+          "notability": 0.549,
+          "tags": []
+        },
+        {
+          "id": "position_group",
+          "category": "team",
+          "subjects": [
+            "WJK"
+          ],
+          "template": "{team:WJK}'s RBs combined for 54, the most in franchise history.",
+          "notability": 0.5,
+          "tags": [
+            "regular"
+          ]
+        },
+        {
+          "id": "position_group",
+          "category": "team",
+          "subjects": [
+            "WJK"
+          ],
+          "template": "{team:WJK}'s WRs combined for 46, the most in franchise history.",
+          "notability": 0.5,
+          "tags": [
+            "regular"
+          ]
+        },
+        {
+          "id": "projection_beat",
+          "category": "team",
+          "subjects": [
+            "WJK"
+          ],
+          "template": "{team:WJK} beat a 85.8-point projection by 60.2, the most this season.",
+          "notability": 0.5,
+          "tags": [
+            "regular"
+          ]
+        },
+        {
+          "id": "recap_series_blowout",
+          "category": "team",
+          "subjects": [
+            "WJK",
+            "GSA"
+          ],
+          "template": "The 74-point margin was the 2nd-largest in 14 meetings between them.",
+          "notability": 0.5,
+          "tags": []
+        },
+        {
+          "id": "recap_season_blowout",
+          "category": "team",
+          "subjects": [
+            "WJK",
+            "GSA"
+          ],
+          "template": "The 74-point margin is the largest of the 2026 season.",
+          "notability": 0.5,
+          "tags": []
+        },
+        {
+          "id": "recap_series_streak",
+          "category": "team",
+          "subjects": [
+            "WJK",
+            "GSA"
+          ],
+          "template": "That's 2 straight for {team:WJK} against {team:GSA}.",
+          "notability": 0.43,
+          "tags": []
+        },
+        {
+          "id": "playoff_eliminated",
+          "category": "team",
+          "subjects": [
+            "GSA"
+          ],
+          "template": "{team:GSA} can no longer make the playoffs with 1 game to play.",
+          "notability": 0.4,
+          "tags": [
+            "regular"
+          ]
+        },
+        {
+          "id": "recap_series_record",
+          "category": "team",
+          "subjects": [
+            "WJK",
+            "GSA"
+          ],
+          "template": "{team:GSA} still leads the series 10-4 after 14 meetings.",
+          "notability": 0.4,
+          "tags": []
+        },
+        {
+          "id": "recap_series_highest_scoring",
+          "category": "team",
+          "subjects": [
+            "WJK",
+            "GSA"
+          ],
+          "template": "Their 218 combined points were the 2nd-highest-scoring meeting of 14.",
+          "notability": 0.4,
+          "tags": []
+        },
+        {
+          "id": "recap_week_top",
+          "category": "team",
+          "subjects": [
+            "WJK"
+          ],
+          "template": "{team:WJK}'s 146 was the week's highest score.",
+          "notability": 0.4,
+          "tags": []
+        },
+        {
+          "id": "recap_top_player",
+          "category": "player",
+          "subjects": [
+            "WJK"
+          ],
+          "template": "Chuba Hubbard (RB) led the game with 37 points for {team:WJK}.",
+          "notability": 0.35,
+          "tags": [
+            "Chuba Hubbard"
+          ]
+        },
+        {
+          "id": "team_score_high",
+          "category": "league",
+          "subjects": [
+            "WJK"
+          ],
+          "template": "{team:WJK}'s 146 was the 7th-highest score in league history.",
+          "notability": 0.311,
+          "tags": [
+            "regular"
+          ]
+        },
+        {
+          "id": "recap_bench_points",
+          "category": "team",
+          "subjects": [
+            "WJK"
+          ],
+          "template": "{team:WJK} left 20 points on the bench (best possible lineup: 166).",
+          "notability": 0.3,
+          "tags": []
+        },
+        {
+          "id": "recap_scorigami",
+          "category": "team",
+          "subjects": [
+            "WJK",
+            "GSA"
+          ],
+          "template": "Scorigami: the first 146-72 final in QPFL history.",
+          "notability": 0.3,
+          "tags": []
+        }
+      ]
+    },
+    {
+      "team1": "RPA",
+      "team2": "SLS",
+      "notes": [
+        {
+          "id": "player_game",
+          "category": "player",
+          "subjects": [
+            "RPA"
+          ],
+          "template": "Jaxon Smith-Njigba ({team:RPA}) scored 35, just the 6th WR ever to score 35+.",
+          "notability": 0.663,
+          "tags": [
+            "regular"
+          ]
+        },
+        {
+          "id": "streak_snapped",
+          "category": "team",
+          "subjects": [
+            "RPA"
+          ],
+          "template": "{team:RPA} snapped a 5-game losing streak.",
+          "notability": 0.6,
+          "tags": [
+            "regular"
+          ]
+        },
+        {
+          "id": "recap_upset",
+          "category": "team",
+          "subjects": [
+            "RPA",
+            "SLS"
+          ],
+          "template": "An upset: {team:RPA} won despite a projected 7.3-point deficit.",
+          "notability": 0.573,
+          "tags": []
+        },
+        {
+          "id": "position_group",
+          "category": "team",
+          "subjects": [
+            "RPA"
+          ],
+          "template": "{team:RPA}'s WRs combined for 43, the most in franchise history.",
+          "notability": 0.5,
+          "tags": [
+            "regular"
+          ]
+        },
+        {
+          "id": "recap_series_streak",
+          "category": "team",
+          "subjects": [
+            "RPA",
+            "SLS"
+          ],
+          "template": "That's 2 straight for {team:RPA} against {team:SLS}.",
+          "notability": 0.43,
+          "tags": []
+        },
+        {
+          "id": "playoff_eliminated",
+          "category": "team",
+          "subjects": [
+            "RPA"
+          ],
+          "template": "{team:RPA} can no longer make the playoffs with 1 game to play.",
+          "notability": 0.4,
+          "tags": [
+            "regular"
+          ]
+        },
+        {
+          "id": "recap_series_record",
+          "category": "team",
+          "subjects": [
+            "RPA",
+            "SLS"
+          ],
+          "template": "{team:SLS} still leads the series 7-4 after 11 meetings.",
+          "notability": 0.4,
+          "tags": []
+        },
+        {
+          "id": "recap_bench_points",
+          "category": "team",
+          "subjects": [
+            "RPA"
+          ],
+          "template": "{team:RPA} left 18 points on the bench (best possible lineup: 113).",
+          "notability": 0.3,
+          "tags": []
+        },
+        {
+          "id": "recap_scorigami",
+          "category": "team",
+          "subjects": [
+            "RPA",
+            "SLS"
+          ],
+          "template": "Scorigami: the first 95-78 final in QPFL history.",
+          "notability": 0.3,
+          "tags": []
+        }
+      ]
+    },
+    {
+      "team1": "CGK",
+      "team2": "S/T",
+      "notes": [
+        {
+          "id": "title_defense",
+          "category": "team",
+          "subjects": [
+            "CGK"
+          ],
+          "template": "Defending champion {team:CGK} {is:CGK} 11-3, the best start to a title defense in league history.",
+          "notability": 0.8,
+          "tags": [
+            "regular"
+          ]
+        },
+        {
+          "id": "owner_milestone",
+          "category": "team",
+          "subjects": [
+            "CGK"
+          ],
+          "template": "Kaminska reached 75 career wins, the first owner to get there.",
+          "notability": 0.75,
+          "tags": [
+            "regular"
+          ]
+        },
+        {
+          "id": "pace_high",
+          "category": "team",
+          "subjects": [
+            "S/T"
+          ],
+          "template": "{team:S/T} {has:S/T} scored 1,432 points through 14 games, the most through 14 games in league history.",
+          "notability": 0.75,
+          "tags": [
+            "regular"
+          ]
+        },
+        {
+          "id": "career_big_games",
+          "category": "player",
+          "subjects": [
+            "CGK"
+          ],
+          "template": "Josh Allen ({team:CGK}) has 16 career 40-point games, the most in league history.",
+          "notability": 0.7,
+          "tags": [
+            "regular"
+          ]
+        },
+        {
+          "id": "playoff_odds",
+          "category": "team",
+          "subjects": [
+            "S/T"
+          ],
+          "template": "{team:S/T} {is:S/T} 10-4; every team that started 10-4 has made the playoffs (5 for 5).",
+          "notability": 0.65,
+          "tags": [
+            "regular"
+          ]
+        },
+        {
+          "id": "h2h_streak",
+          "category": "team",
+          "subjects": [
+            "CGK",
+            "S/T"
+          ],
+          "template": "{team:CGK} {has:CGK} won 6 straight against {team:S/T} (series: 9-1).",
+          "notability": 0.59,
+          "tags": [
+            "regular"
+          ]
+        },
+        {
+          "id": "standings_new_leader",
+          "category": "team",
+          "subjects": [
+            "CGK",
+            "S/T"
+          ],
+          "template": "{team:CGK} took over first place in the standings from {team:S/T}.",
+          "notability": 0.54,
+          "tags": [
+            "regular"
+          ]
+        },
+        {
+          "id": "player_loyalty",
+          "category": "player",
+          "subjects": [
+            "CGK"
+          ],
+          "template": "Christian McCaffrey made his 75th start for {team:CGK}.",
+          "notability": 0.45,
+          "tags": [
+            "regular"
+          ]
+        },
+        {
+          "id": "recap_series_blowout",
+          "category": "team",
+          "subjects": [
+            "CGK",
+            "S/T"
+          ],
+          "template": "The 31-point margin was the 3rd-largest in 10 meetings between them.",
+          "notability": 0.45,
+          "tags": []
+        },
+        {
+          "id": "recap_series_highest_scoring",
+          "category": "team",
+          "subjects": [
+            "CGK",
+            "S/T"
+          ],
+          "template": "Their 237 combined points were the 2nd-highest-scoring meeting of 10.",
+          "notability": 0.4,
+          "tags": []
+        },
+        {
+          "id": "recap_projection_beat",
+          "category": "team",
+          "subjects": [
+            "CGK"
+          ],
+          "template": "{team:CGK} beat a 89.7-point projection by 44.3.",
+          "notability": 0.4,
+          "tags": []
+        },
+        {
+          "id": "recap_projection_beat",
+          "category": "team",
+          "subjects": [
+            "S/T"
+          ],
+          "template": "{team:S/T} beat a 75.5-point projection by 27.5.",
+          "notability": 0.4,
+          "tags": []
+        },
+        {
+          "id": "recap_top_player",
+          "category": "player",
+          "subjects": [
+            "CGK"
+          ],
+          "template": "Josh Allen (QB) led the game with 42 points for {team:CGK}.",
+          "notability": 0.35,
+          "tags": [
+            "Josh Allen"
+          ]
+        },
+        {
+          "id": "team_score_high",
+          "category": "team",
+          "subjects": [
+            "CGK"
+          ],
+          "template": "{team:CGK}'s 134 was the 4th-most points in franchise history.",
+          "notability": 0.348,
+          "tags": [
+            "regular"
+          ]
+        },
+        {
+          "id": "recap_scorigami",
+          "category": "team",
+          "subjects": [
+            "CGK",
+            "S/T"
+          ],
+          "template": "Scorigami: the first 134-103 final in QPFL history.",
+          "notability": 0.3,
+          "tags": []
+        }
+      ]
+    },
+    {
+      "team1": "CWR",
+      "team2": "AST",
+      "notes": [
+        {
+          "id": "playoff_odds",
+          "category": "team",
+          "subjects": [
+            "CWR"
+          ],
+          "template": "{team:CWR} {is:CWR} 9-5; every team that started 9-5 has made the playoffs (6 for 6).",
+          "notability": 0.65,
+          "tags": [
+            "regular"
+          ]
+        },
+        {
+          "id": "lineup_cost",
+          "category": "team",
+          "subjects": [
+            "AST"
+          ],
+          "template": "{team:AST} lost to {team:CWR} by 25 but would have won by starting the best lineup on the roster (115), the 3rd time this season.",
+          "notability": 0.58,
+          "tags": [
+            "regular"
+          ]
+        },
+        {
+          "id": "h2h_streak",
+          "category": "team",
+          "subjects": [
+            "CWR",
+            "AST"
+          ],
+          "template": "{team:CWR} {has:CWR} won 5 straight against {team:AST} (series: 5-0).",
+          "notability": 0.55,
+          "tags": [
+            "regular"
+          ]
+        },
+        {
+          "id": "schedule_luck_easy",
+          "category": "team",
+          "subjects": [
+            "CWR"
+          ],
+          "template": "Opponents have scored a combined 188.7 points below their season averages against {team:CWR} through 14 games, the most in league history.",
+          "notability": 0.55,
+          "tags": [
+            "regular"
+          ]
+        },
+        {
+          "id": "revenge_game",
+          "category": "player",
+          "subjects": [
+            "CWR",
+            "AST"
+          ],
+          "template": "Jared Goff scored 29 for {team:CWR} against his old team, {team:AST}, for whom he made 22 starts (2022-2026).",
+          "notability": 0.54,
+          "tags": [
+            "regular"
+          ]
+        },
+        {
+          "id": "playoff_eliminated",
+          "category": "team",
+          "subjects": [
+            "AST"
+          ],
+          "template": "{team:AST} can no longer make the playoffs with 1 game to play.",
+          "notability": 0.4,
+          "tags": [
+            "regular"
+          ]
+        },
+        {
+          "id": "recap_season_high",
+          "category": "team",
+          "subjects": [
+            "CWR"
+          ],
+          "template": "112 was {team:CWR}'s season high (tied).",
+          "notability": 0.35,
+          "tags": []
+        },
+        {
+          "id": "recap_top_player",
+          "category": "player",
+          "subjects": [
+            "AST"
+          ],
+          "template": "Bryce Young (QB) led the game with 36 points for {team:AST}.",
+          "notability": 0.35,
+          "tags": [
+            "Bryce Young"
+          ]
+        },
+        {
+          "id": "recap_scorigami",
+          "category": "team",
+          "subjects": [
+            "CWR",
+            "AST"
+          ],
+          "template": "Scorigami: the first 112-87 final in QPFL history.",
+          "notability": 0.3,
+          "tags": []
+        }
+      ]
+    },
+    {
+      "team1": "AYP",
+      "team2": "J/J",
+      "notes": [
+        {
+          "id": "lineup_cost",
+          "category": "team",
+          "subjects": [
+            "J/J"
+          ],
+          "template": "{team:J/J} lost to {team:AYP} by 15 but would have won by starting the best lineup on the roster (88), the 4th time this season.",
+          "notability": 0.72,
+          "tags": [
+            "regular"
+          ]
+        },
+        {
+          "id": "same_week_record",
+          "category": "team",
+          "subjects": [
+            "J/J"
+          ],
+          "template": "{team:J/J} {has:J/J} never won a Week 14 game (0-7).",
+          "notability": 0.66,
+          "tags": [
+            "regular"
+          ]
+        },
+        {
+          "id": "points_against_high",
+          "category": "team",
+          "subjects": [
+            "J/J"
+          ],
+          "template": "Opponents have scored 1,420 points against {team:J/J} through 14 games, the most through 14 games in league history.",
+          "notability": 0.6,
+          "tags": [
+            "regular"
+          ]
+        },
+        {
+          "id": "recap_upset",
+          "category": "team",
+          "subjects": [
+            "AYP",
+            "J/J"
+          ],
+          "template": "An upset: {team:AYP} won despite a projected 6.6-point deficit.",
+          "notability": 0.566,
+          "tags": []
+        },
+        {
+          "id": "schedule_luck_tough",
+          "category": "team",
+          "subjects": [
+            "J/J"
+          ],
+          "template": "Opponents have scored a combined 174.4 points above their season averages against {team:J/J} through 14 games, the most in league history.",
+          "notability": 0.55,
+          "tags": [
+            "regular"
+          ]
+        },
+        {
+          "id": "revenge_game",
+          "category": "player",
+          "subjects": [
+            "J/J",
+            "AYP"
+          ],
+          "template": "Chris Olave scored 20 for {team:J/J} against his old team, {team:AYP}, for whom he made 24 starts (2022-2024).",
+          "notability": 0.45,
+          "tags": [
+            "regular"
+          ]
+        },
+        {
+          "id": "recap_series_record",
+          "category": "team",
+          "subjects": [
+            "AYP",
+            "J/J"
+          ],
+          "template": "{team:AYP} leads the series 11-6 after 17 meetings.",
+          "notability": 0.4,
+          "tags": []
+        },
+        {
+          "id": "recap_week_bottom",
+          "category": "team",
+          "subjects": [
+            "J/J"
+          ],
+          "template": "{team:J/J}'s 61 was the week's lowest score.",
+          "notability": 0.4,
+          "tags": []
+        },
+        {
+          "id": "recap_top_player",
+          "category": "player",
+          "subjects": [
+            "AYP"
+          ],
+          "template": "Sam Darnold (QB) led the game with 39 points for {team:AYP}.",
+          "notability": 0.35,
+          "tags": [
+            "Sam Darnold"
+          ]
+        },
+        {
+          "id": "recap_bench_points",
+          "category": "team",
+          "subjects": [
+            "AYP"
+          ],
+          "template": "{team:AYP} left 19 points on the bench (best possible lineup: 95).",
+          "notability": 0.3,
+          "tags": []
+        },
+        {
+          "id": "recap_scorigami",
+          "category": "team",
+          "subjects": [
+            "AYP",
+            "J/J"
+          ],
+          "template": "Scorigami: the first 76-61 final in QPFL history.",
+          "notability": 0.3,
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "names": {
+    "GSA": "Griff",
+    "CGK": "Kaminska",
+    "RPA": "Ryan",
+    "S/T": "Spencer/Tim",
+    "CWR": "Redacted/Jack",
+    "J/J": "Joe/Joe",
+    "SLS": "Stephen",
+    "AYP": "Arnav",
+    "AST": "Anagh",
+    "WJK": "Bill"
+  },
+  "generated_at": "2026-12-15T06:09:13.788768+00:00"
+}
