@@ -372,3 +372,34 @@ def test_toilet_bowl_is_the_bottom_four_seeds():
     assert result['toiletSlots'] == 4
     assert [label for label, _ in result['shares']] == ['Playoffs', 'Mid Bowl', 'Toilet Bowl']
     assert abs(result['shares'][2][1] - 1) < 1e-9
+
+
+def test_clinch_counts_rivals_who_play_each_other():
+    # Final week: the two teams chasing the fourth-place team play each other,
+    # so only one can catch it. Bounded separately, both could.
+    result = run_machine("""
+        const team = (abbrev, rp, wins) => ({ abbrev, rank_points: rp, wins, losses: 14 - wins });
+        const standings = [
+            team('AAA', 16, 11), team('BBB', 15, 10), team('CCC', 12.5, 9),
+            team('DDD', 11.5, 8), team('EEE', 11, 8), team('FFF', 9.5, 6),
+            team('GGG', 8.5, 5), team('HHH', 8.5, 5), team('S/T', 6.5, 5), team('J/J', 6, 3),
+        ];
+        const game = (a, b) => ({ week: 15, team1Abbrev: a, team2Abbrev: b });
+        const games = [
+            game('GGG', 'AAA'), game('FFF', 'CCC'), game('EEE', 'DDD'),
+            game('BBB', 'S/T'), game('J/J', 'HHH'),
+        ];
+        const pick = s => Object.fromEntries(['CCC', 'DDD', 'EEE'].map(t => [t, s[t].clinched]));
+        return {
+            scheduled: pick(computePlayoffStatus(standings, 1, {}, games)),
+            unscheduled: pick(computePlayoffStatus(standings, 1)),
+            // Swap opponents so DDD and EEE no longer meet: CCC is not safe.
+            apart: pick(computePlayoffStatus(standings, 1, {}, [
+                game('GGG', 'AAA'), game('FFF', 'DDD'), game('EEE', 'CCC'),
+                game('BBB', 'S/T'), game('J/J', 'HHH'),
+            ])),
+        };
+    """)
+    assert result['scheduled'] == {'CCC': True, 'DDD': False, 'EEE': False}
+    assert result['unscheduled'] == {'CCC': False, 'DDD': False, 'EEE': False}
+    assert result['apart']['CCC'] is False

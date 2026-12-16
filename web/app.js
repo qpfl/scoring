@@ -4525,7 +4525,9 @@ function renderStandings() {
     );
     const postseasonStatus = computePlayoffStatus(
         displayedStandings,
-        postseasonContext.remainingWeeks
+        postseasonContext.remainingWeeks,
+        {},
+        data.is_historical ? [] : remainingMatchupsAfter(postseasonContext.completedThrough)
     );
     const standingsPeriod = document.getElementById('standings-as-of');
     if (standingsPeriod) {
@@ -5253,6 +5255,12 @@ function getCompletedWeekScoresByTeam(completedThrough = REGULAR_SEASON_LAST_WEE
     return out;
 }
 
+// Regular-season matchups still to be played after `completedThrough`.
+function remainingMatchupsAfter(completedThrough) {
+    const done = (data.schedule || []).map(w => w.week).filter(week => week <= completedThrough);
+    return getRemainingMatchups(done);
+}
+
 function getRemainingMatchups(completedWeeks) {
     // Returns [{ week, team1Abbrev, team2Abbrev }, ...] for regular-season weeks
     // in data.schedule that aren't already in `weeks` (completed).
@@ -5285,60 +5293,97 @@ function getRemainingMatchups(completedWeeks) {
 // `fixedRecords` ({ abbrev: { wins, losses } }) narrows the bounds for games
 // whose winner a Playoff Machine scenario has already picked: a picked win is
 // a guaranteed RP and win, a picked loss is an RP and win that can't happen.
-function computePlayoffStatus(standings, remainingWeeksCount, fixedRecords = {}) {
-    const MAX_RP_PER_WEEK = 1.5;
+//
+// `games` ([{ team1Abbrev, team2Abbrev }]) are the remaining undecided
+// matchups. Rivals who play each other can't both win, so every combination
+// of winners is played out and a team is only clinched (or eliminated) if it
+// holds in all of them. Past PLAYOFF_STATUS_MAX_GAMES games the rest are
+// bounded independently, which can only make the check more cautious.
+const PLAYOFF_STATUS_MAX_GAMES = 12;
+
+function computePlayoffStatus(standings, remainingWeeksCount, fixedRecords = {}, games = []) {
     const format = seasonFormat();
     const order = new Map(standings.map((team, index) => [team.abbrev, index]));
-    const bounds = team => {
+    const known = new Set(order.keys());
+    const open = games
+        .filter(g => known.has(g.team1Abbrev) && known.has(g.team2Abbrev))
+        .slice(0, PLAYOFF_STATUS_MAX_GAMES);
+    const scheduled = {};
+    for (const g of open) {
+        scheduled[g.team1Abbrev] = (scheduled[g.team1Abbrev] || 0) + 1;
+        scheduled[g.team2Abbrev] = (scheduled[g.team2Abbrev] || 0) + 1;
+    }
+    // Bounds before the enumerated games: those add the same win to both ends.
+    const base = standings.map(team => {
         const rp = team.rank_points || 0;
         const wins = team.wins || 0;
         const fixed = fixedRecords[team.abbrev] || { wins: 0, losses: 0 };
+        const unpicked = Math.max(0, remainingWeeksCount - fixed.wins - fixed.losses
+            - (scheduled[team.abbrev] || 0));
         return {
+            abbrev: team.abbrev,
             minRP: rp + fixed.wins + 0.5 * (fixed.tops || 0),
-            maxRP: rp + MAX_RP_PER_WEEK * remainingWeeksCount - fixed.losses - 0.5 * (fixed.bottoms || 0),
+            maxRP: rp + fixed.wins + unpicked
+                + 0.5 * (remainingWeeksCount - (fixed.bottoms || 0)),
             minWins: wins + fixed.wins,
-            maxWins: wins + remainingWeeksCount - fixed.losses,
+            maxWins: wins + fixed.wins + unpicked,
         };
-    };
-    const result = {};
-    for (const a of standings) {
-        const {
-            minRP: aMinRP, maxRP: aMaxRP, minWins: aMinWins, maxWins: aMaxWins,
-        } = bounds(a);
-        let canPassA = 0;
-        let definitelyAboveA = 0;
-        for (const b of standings) {
-            if (b.abbrev === a.abbrev) continue;
-            const {
-                minRP: bMinRP, maxRP: bMaxRP, minWins: bMinWins, maxWins: bMaxWins,
-            } = bounds(b);
+    });
+    const index = new Map(base.map((b, i) => [b.abbrev, i]));
+    const ranksAhead = (b, a) => (order.get(b) ?? Infinity) < (order.get(a) ?? Infinity);
 
-            let couldPass = bMaxRP > aMinRP;
-            if (bMaxRP === aMinRP) {
-                couldPass = bMaxWins > aMinWins;
-                if (bMaxWins === aMinWins) {
-                    couldPass = remainingWeeksCount > 0
-                        || (order.get(b.abbrev) ?? Infinity) < (order.get(a.abbrev) ?? Infinity);
-                }
-            }
-            if (couldPass) canPassA++;
+    // Most rivals that could pass each team, and fewest certain to finish above
+    // it, across every way the enumerated games can go.
+    const mostCanPass = base.map(() => 0);
+    const fewestAbove = base.map(() => Infinity);
+    const outcomeWins = base.map(() => 0);
+    for (let mask = 0; mask < (1 << open.length); mask++) {
+        outcomeWins.fill(0);
+        open.forEach((g, bit) => {
+            const winner = (mask >> bit) & 1 ? g.team2Abbrev : g.team1Abbrev;
+            outcomeWins[index.get(winner)] += 1;
+        });
+        for (let ai = 0; ai < base.length; ai++) {
+            const a = base[ai];
+            const aw = outcomeWins[ai];
+            let canPassA = 0;
+            let definitelyAboveA = 0;
+            for (let bi = 0; bi < base.length; bi++) {
+                if (bi === ai) continue;
+                const b = base[bi];
+                const bw = outcomeWins[bi];
 
-            let guaranteedAbove = bMinRP > aMaxRP;
-            if (bMinRP === aMaxRP) {
-                guaranteedAbove = bMinWins > aMaxWins;
-                if (bMinWins === aMaxWins && remainingWeeksCount === 0) {
-                    guaranteedAbove = (order.get(b.abbrev) ?? Infinity)
-                        < (order.get(a.abbrev) ?? Infinity);
+                let couldPass = b.maxRP + bw > a.minRP + aw;
+                if (b.maxRP + bw === a.minRP + aw) {
+                    couldPass = b.maxWins + bw > a.minWins + aw;
+                    if (b.maxWins + bw === a.minWins + aw) {
+                        couldPass = remainingWeeksCount > 0 || ranksAhead(b.abbrev, a.abbrev);
+                    }
                 }
+                if (couldPass) canPassA++;
+
+                let guaranteedAbove = b.minRP + bw > a.maxRP + aw;
+                if (b.minRP + bw === a.maxRP + aw) {
+                    guaranteedAbove = b.minWins + bw > a.maxWins + aw;
+                    if (b.minWins + bw === a.maxWins + aw && remainingWeeksCount === 0) {
+                        guaranteedAbove = ranksAhead(b.abbrev, a.abbrev);
+                    }
+                }
+                if (guaranteedAbove) definitelyAboveA++;
             }
-            if (guaranteedAbove) definitelyAboveA++;
+            mostCanPass[ai] = Math.max(mostCanPass[ai], canPassA);
+            fewestAbove[ai] = Math.min(fewestAbove[ai], definitelyAboveA);
         }
-        result[a.abbrev] = {
-            clinched: canPassA < format.slots,
-            eliminated: definitelyAboveA >= format.slots,
-            toiletBowlClinched: definitelyAboveA >= standings.length - format.toiletSlots,
-        };
     }
+
+    const result = {};
+    base.forEach((team, i) => {
+        result[team.abbrev] = {
+            clinched: mostCanPass[i] < format.slots,
+            eliminated: fewestAbove[i] >= format.slots,
+            toiletBowlClinched: fewestAbove[i] >= standings.length - format.toiletSlots,
+        };
+    });
     return result;
 }
 
@@ -5661,7 +5706,8 @@ function summarizePlayoffSim(ctx, run, fixed = null, halves = null) {
     const statusMap = computePlayoffStatus(
         ctx.standings,
         ctx.format.lastWeek - ctx.cutoff,
-        fixedPickRecords(ctx, fixed, halves)
+        fixedPickRecords(ctx, fixed, halves),
+        ctx.remaining.filter(m => !fixed?.get(playoffPickKey(m.week, m.team1Abbrev, m.team2Abbrev)))
     );
     const byTeam = {};
     const neutralOdds = Math.min(1, ctx.format.slots / ctx.standings.length);
