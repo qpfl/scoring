@@ -24,7 +24,13 @@ def test_unresolvable_or_structured_players_pass_through():
 
 
 def test_trade_html_renders_position_labels():
-    body = trade_html('accepted', 'now', 'Bill (WJK)', 'Joe/Joe (J/J)',
-                      ['D/ST Detroit Lions (DET)'], ['D/ST Los Angeles Rams (LAR)'])
+    body = trade_html(
+        'accepted',
+        'now',
+        'Bill (WJK)',
+        'Joe/Joe (J/J)',
+        ['D/ST Detroit Lions (DET)'],
+        ['D/ST Los Angeles Rams (LAR)'],
+    )
     assert 'D/ST Detroit Lions (DET)' in body
     assert 'D/ST Los Angeles Rams (LAR)' in body

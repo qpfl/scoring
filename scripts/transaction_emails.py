@@ -28,7 +28,11 @@ def resolve_trade_player(
     """
     if not isinstance(player, str):
         return player
-    for rosters, team in ((rosters_before, giver), (rosters_after, receiver), (rosters_after, giver)):
+    for rosters, team in (
+        (rosters_before, giver),
+        (rosters_after, receiver),
+        (rosters_after, giver),
+    ):
         for entry in (rosters or {}).get(team, []) or []:
             if isinstance(entry, Mapping) and entry.get('name') == player:
                 return dict(entry)
