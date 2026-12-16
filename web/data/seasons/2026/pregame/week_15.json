@@ -23,22 +23,6 @@
           "tags": []
         },
         {
-          "id": "pre_projection_closest",
-          "category": "team",
-          "subjects": [
-            "GSA",
-            "CGK"
-          ],
-          "template": "The closest projected game of the week: {team:CGK} by 3.9.",
-          "notability": 0.45,
-          "tags": [],
-          "check": {
-            "type": "win",
-            "team": "CGK",
-            "expect": true
-          }
-        },
-        {
           "id": "pre_player_leader",
           "category": "player",
           "subjects": [
@@ -673,6 +657,39 @@
       "team2": "AST",
       "storylines": [
         {
+          "id": "pre_player_hot",
+          "category": "player",
+          "subjects": [
+            "AST"
+          ],
+          "template": "Bryce Young has scored 20+ in 4 straight starts.",
+          "notability": 0.6,
+          "tags": [],
+          "check": {
+            "type": "player_points",
+            "team": "AST",
+            "player": "Bryce Young",
+            "position": "QB",
+            "min": 20
+          }
+        },
+        {
+          "id": "pre_projection_closest",
+          "category": "team",
+          "subjects": [
+            "J/J",
+            "AST"
+          ],
+          "template": "The closest projected game of the week: {team:J/J} by 0.6.",
+          "notability": 0.45,
+          "tags": [],
+          "check": {
+            "type": "win",
+            "team": "J/J",
+            "expect": true
+          }
+        },
+        {
           "id": "pre_scoring_ranks",
           "category": "team",
           "subjects": [
@@ -725,6 +742,23 @@
       "records": [],
       "milestones": [
         {
+          "id": "pre_milestone_points",
+          "category": "player",
+          "subjects": [
+            "AST"
+          ],
+          "template": "Bryce Young needs 8 points for 250 career points as a QPFL starter.",
+          "notability": 0.4,
+          "tags": [],
+          "check": {
+            "type": "player_points",
+            "team": "AST",
+            "player": "Bryce Young",
+            "position": "QB",
+            "min": 8.0
+          }
+        },
+        {
           "id": "pre_milestone_starts",
           "category": "player",
           "subjects": [
@@ -738,6 +772,38 @@
             "team": "J/J",
             "player": "Chris Olave",
             "position": "WR"
+          }
+        },
+        {
+          "id": "pre_milestone_starts",
+          "category": "player",
+          "subjects": [
+            "AST"
+          ],
+          "template": "Tony Pollard is set for career start 50.",
+          "notability": 0.35,
+          "tags": [],
+          "check": {
+            "type": "player_start",
+            "team": "AST",
+            "player": "Tony Pollard",
+            "position": "RB"
+          }
+        },
+        {
+          "id": "pre_milestone_starts",
+          "category": "player",
+          "subjects": [
+            "AST"
+          ],
+          "template": "Sean McVay is set for career start 50.",
+          "notability": 0.35,
+          "tags": [],
+          "check": {
+            "type": "player_start",
+            "team": "AST",
+            "player": "Sean McVay",
+            "position": "HC"
           }
         }
       ],
@@ -769,5 +835,5 @@
     "AST": "Anagh",
     "WJK": "Bill"
   },
-  "generated_at": "2026-12-16T21:36:11.410703+00:00"
+  "generated_at": "2026-12-16T21:53:25.842632+00:00"
 }
