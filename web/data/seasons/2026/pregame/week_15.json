@@ -23,6 +23,32 @@
           "tags": []
         },
         {
+          "id": "pre_projection_closest",
+          "category": "team",
+          "subjects": [
+            "GSA",
+            "CGK"
+          ],
+          "template": "The closest projected game of the week: {team:CGK} by 3.9.",
+          "notability": 0.45,
+          "tags": [],
+          "check": {
+            "type": "win",
+            "team": "CGK",
+            "expect": true
+          }
+        },
+        {
+          "id": "pre_player_leader",
+          "category": "player",
+          "subjects": [
+            "GSA"
+          ],
+          "template": "George Kittle leads all QPFL TE starters this season with 125 points.",
+          "notability": 0.45,
+          "tags": []
+        },
+        {
           "id": "pre_player_leader",
           "category": "player",
           "subjects": [
@@ -84,6 +110,27 @@
           "id": "pre_record_season",
           "category": "player",
           "subjects": [
+            "GSA"
+          ],
+          "template": "San Francisco 49ers is 4 points behind Minnesota Vikings (2026) for 3rd in single-season D/ST points, with 6.7 projected this week.",
+          "notability": 0.633,
+          "tags": [
+            "season",
+            "player-season-most-points-dst"
+          ],
+          "check": {
+            "type": "player_points",
+            "team": "GSA",
+            "player": "San Francisco 49ers",
+            "position": "D/ST",
+            "min": 4.0,
+            "over": true
+          }
+        },
+        {
+          "id": "pre_record_season",
+          "category": "player",
+          "subjects": [
             "CGK"
           ],
           "template": "Buffalo Bills is 1 point behind Kansas City Chiefs (2026) for 3rd in single-season OL points, with 1.6 projected this week.",
@@ -100,9 +147,47 @@
             "min": 1.0,
             "over": true
           }
+        },
+        {
+          "id": "pre_record_season",
+          "category": "player",
+          "subjects": [
+            "GSA"
+          ],
+          "template": "George Kittle is 8 points behind George Kittle (2024) for 5th in single-season TE points, with 7.7 projected this week.",
+          "notability": 0.6,
+          "tags": [
+            "season",
+            "player-season-most-points-te"
+          ],
+          "check": {
+            "type": "player_points",
+            "team": "GSA",
+            "player": "George Kittle",
+            "position": "TE",
+            "min": 8.0,
+            "over": true
+          }
         }
       ],
       "milestones": [
+        {
+          "id": "pre_milestone_points",
+          "category": "player",
+          "subjects": [
+            "GSA"
+          ],
+          "template": "Ja'Marr Chase needs 7 points for 1,000 career points as a QPFL starter.",
+          "notability": 0.475,
+          "tags": [],
+          "check": {
+            "type": "player_points",
+            "team": "GSA",
+            "player": "Ja'Marr Chase",
+            "position": "WR",
+            "min": 7.0
+          }
+        },
         {
           "id": "pre_milestone_points",
           "category": "player",
@@ -118,6 +203,23 @@
             "player": "James Cook III",
             "position": "RB",
             "min": 12.0
+          }
+        },
+        {
+          "id": "pre_milestone_points",
+          "category": "player",
+          "subjects": [
+            "GSA"
+          ],
+          "template": "Kenneth Walker III needs 16 points for 500 career points as a QPFL starter.",
+          "notability": 0.425,
+          "tags": [],
+          "check": {
+            "type": "player_points",
+            "team": "GSA",
+            "player": "Kenneth Walker III",
+            "position": "RB",
+            "min": 16.0
           }
         }
       ],
@@ -150,22 +252,6 @@
           "template": "{team:CWR} {has:CWR} averaged 74 against {team:RPA} in 8 meetings, 11.4 fewer than against everyone else.",
           "notability": 0.476,
           "tags": []
-        },
-        {
-          "id": "pre_projection_closest",
-          "category": "team",
-          "subjects": [
-            "RPA",
-            "CWR"
-          ],
-          "template": "The closest projected game of the week: {team:RPA} by 4.4.",
-          "notability": 0.45,
-          "tags": [],
-          "check": {
-            "type": "win",
-            "team": "RPA",
-            "expect": true
-          }
         },
         {
           "id": "pre_player_leader",
@@ -683,5 +769,5 @@
     "AST": "Anagh",
     "WJK": "Bill"
   },
-  "generated_at": "2026-12-16T19:32:44.506697+00:00"
+  "generated_at": "2026-12-16T21:36:11.410703+00:00"
 }
