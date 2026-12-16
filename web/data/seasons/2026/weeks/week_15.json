@@ -1,6 +1,6 @@
 {
   "week": 15,
-  "scored_at": "2026-12-16T21:53:15.206290+00:00",
+  "scored_at": "2026-12-16T22:53:36.123239+00:00",
   "teams": [
     {
       "name": "2 Billion Dollar Pitts",
@@ -691,7 +691,7 @@
           "score": 0.0,
           "found": false,
           "starter": false,
-          "projected_points": -0.8,
+          "projected_points": -0.9,
           "nfl_opponent": "LA",
           "nfl_is_home": false,
           "kickoff": "2026-12-20T21:25:00+00:00",
@@ -1133,7 +1133,7 @@
           "kickoff": "2026-12-18T01:15:00+00:00",
           "game_final": false,
           "on_bye": false,
-          "unavailable_reason": "doubtful"
+          "unavailable_reason": "out"
         },
         {
           "name": "Travis Hunter",
@@ -1846,7 +1846,7 @@
           "score": 0.0,
           "found": false,
           "starter": true,
-          "projected_points": 1.8,
+          "projected_points": 1.9,
           "nfl_opponent": "DAL",
           "nfl_is_home": true,
           "kickoff": "2026-12-20T21:25:00+00:00",
@@ -1953,10 +1953,10 @@
       "total_score": 0.0,
       "avatar": "images/avatars/AST/2026-w0.png",
       "projection_ready": true,
-      "projected_total": 80.8,
-      "win_probability": 0.4871,
+      "projected_total": 80.9,
+      "win_probability": 0.4892,
       "starters_remaining": 10,
-      "pregame_total": 80.8,
+      "pregame_total": 80.9,
       "score_rank": 5
     },
     {
@@ -2525,7 +2525,7 @@
           "kickoff": "2026-12-20T18:00:00+00:00",
           "game_final": false,
           "on_bye": false,
-          "unavailable_reason": "out"
+          "unavailable_reason": "ir"
         },
         {
           "name": "Jake Ferguson",
@@ -2726,7 +2726,7 @@
       "total_score": 0.0,
       "projection_ready": true,
       "projected_total": 81.4,
-      "win_probability": 0.5129,
+      "win_probability": 0.5108,
       "starters_remaining": 10,
       "pregame_total": 81.4,
       "score_rank": 7
@@ -5440,7 +5440,7 @@
             "kickoff": "2026-12-18T01:15:00+00:00",
             "game_final": false,
             "on_bye": false,
-            "unavailable_reason": "doubtful"
+            "unavailable_reason": "out"
           },
           {
             "name": "Travis Hunter",
@@ -6566,7 +6566,7 @@
             "score": 0.0,
             "found": false,
             "starter": false,
-            "projected_points": -0.8,
+            "projected_points": -0.9,
             "nfl_opponent": "LA",
             "nfl_is_home": false,
             "kickoff": "2026-12-20T21:25:00+00:00",
@@ -7236,7 +7236,7 @@
             "kickoff": "2026-12-20T18:00:00+00:00",
             "game_final": false,
             "on_bye": false,
-            "unavailable_reason": "out"
+            "unavailable_reason": "ir"
           },
           {
             "name": "Jake Ferguson",
@@ -7437,7 +7437,7 @@
         "total_score": 0.0,
         "projection_ready": true,
         "projected_total": 81.4,
-        "win_probability": 0.5129,
+        "win_probability": 0.5108,
         "starters_remaining": 10,
         "pregame_total": 81.4,
         "score_rank": 7
@@ -7722,7 +7722,7 @@
             "score": 0.0,
             "found": false,
             "starter": true,
-            "projected_points": 1.8,
+            "projected_points": 1.9,
             "nfl_opponent": "DAL",
             "nfl_is_home": true,
             "kickoff": "2026-12-20T21:25:00+00:00",
@@ -7829,10 +7829,10 @@
         "total_score": 0.0,
         "avatar": "images/avatars/AST/2026-w0.png",
         "projection_ready": true,
-        "projected_total": 80.8,
-        "win_probability": 0.4871,
+        "projected_total": 80.9,
+        "win_probability": 0.4892,
         "starters_remaining": 10,
-        "pregame_total": 80.8,
+        "pregame_total": 80.9,
         "score_rank": 5
       }
     }
