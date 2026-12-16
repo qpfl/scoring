@@ -152,6 +152,22 @@
           "tags": []
         },
         {
+          "id": "pre_projection_closest",
+          "category": "team",
+          "subjects": [
+            "RPA",
+            "CWR"
+          ],
+          "template": "The closest projected game of the week: {team:RPA} by 4.4.",
+          "notability": 0.45,
+          "tags": [],
+          "check": {
+            "type": "win",
+            "team": "RPA",
+            "expect": true
+          }
+        },
+        {
           "id": "pre_player_leader",
           "category": "player",
           "subjects": [
@@ -181,7 +197,7 @@
             "CWR",
             "RPA"
           ],
-          "template": "Jaylen Waddle faces former team {team:RPA} (traded away Week 9, 2025; 36 starts, 358 points there, 2021-2025).",
+          "template": "Jaylen Waddle faces former team {team:RPA} (traded away Week 9, 2025; 36 starts, 358 points there, 2021-2025). On the bench for now.",
           "notability": 0.7,
           "tags": [
             "bench"
@@ -282,6 +298,22 @@
           "template": "{team:WJK} (4th) and {team:SLS} (5th) meet on either side of the playoff line.",
           "notability": 0.55,
           "tags": []
+        },
+        {
+          "id": "pre_projection_widest",
+          "category": "team",
+          "subjects": [
+            "SLS",
+            "WJK"
+          ],
+          "template": "The week's biggest projected favorite: {team:WJK} by 9.7.",
+          "notability": 0.45,
+          "tags": [],
+          "check": {
+            "type": "win",
+            "team": "WJK",
+            "expect": true
+          }
         },
         {
           "id": "pre_series_widest",
@@ -651,5 +683,5 @@
     "AST": "Anagh",
     "WJK": "Bill"
   },
-  "generated_at": "2026-12-16T02:07:52.527832+00:00"
+  "generated_at": "2026-12-16T03:04:47.831219+00:00"
 }
