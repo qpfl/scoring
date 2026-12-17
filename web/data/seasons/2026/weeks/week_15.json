@@ -1,6 +1,6 @@
 {
   "week": 15,
-  "scored_at": "2026-12-17T02:44:07.926828+00:00",
+  "scored_at": "2026-12-17T15:38:05.129975+00:00",
   "teams": [
     {
       "name": "2 Billion Dollar Pitts",
@@ -734,12 +734,13 @@
           "position": "QB",
           "score": 0.0,
           "found": false,
-          "projected_points": 20.7,
+          "projected_points": 0.0,
           "nfl_opponent": "NYJ",
           "nfl_is_home": true,
           "kickoff": "2026-12-20T21:05:00+00:00",
           "game_final": false,
-          "on_bye": false
+          "on_bye": false,
+          "unavailable_reason": "backup"
         },
         {
           "name": "Jayden Higgins",
@@ -6609,12 +6610,13 @@
             "position": "QB",
             "score": 0.0,
             "found": false,
-            "projected_points": 20.7,
+            "projected_points": 0.0,
             "nfl_opponent": "NYJ",
             "nfl_is_home": true,
             "kickoff": "2026-12-20T21:05:00+00:00",
             "game_final": false,
-            "on_bye": false
+            "on_bye": false,
+            "unavailable_reason": "backup"
           },
           {
             "name": "Jayden Higgins",
