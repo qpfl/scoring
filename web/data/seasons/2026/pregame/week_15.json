@@ -370,22 +370,6 @@
           "tags": []
         },
         {
-          "id": "pre_projection_widest",
-          "category": "team",
-          "subjects": [
-            "SLS",
-            "WJK"
-          ],
-          "template": "The week's biggest projected favorite: {team:WJK} by 9.8.",
-          "notability": 0.45,
-          "tags": [],
-          "check": {
-            "type": "win",
-            "team": "WJK",
-            "expect": true
-          }
-        },
-        {
           "id": "pre_series_widest",
           "category": "team",
           "subjects": [
@@ -500,6 +484,22 @@
             "type": "team_points",
             "team": "S/T",
             "min": 100
+          }
+        },
+        {
+          "id": "pre_projection_widest",
+          "category": "team",
+          "subjects": [
+            "S/T",
+            "AYP"
+          ],
+          "template": "The week's biggest projected favorite: {team:S/T} by 33.4.",
+          "notability": 0.45,
+          "tags": [],
+          "check": {
+            "type": "win",
+            "team": "S/T",
+            "expect": true
           }
         },
         {
@@ -632,6 +632,27 @@
             "player": "Minnesota Vikings",
             "position": "D/ST",
             "min": 6.0,
+            "over": true
+          }
+        },
+        {
+          "id": "pre_record_career",
+          "category": "player",
+          "subjects": [
+            "AYP"
+          ],
+          "template": "Baltimore Ravens is 1 point behind New Orleans Saints for 4th in career D/ST points, with 6.7 projected this week.",
+          "notability": 0.613,
+          "tags": [
+            "career",
+            "player-career-most-points-dst"
+          ],
+          "check": {
+            "type": "player_points",
+            "team": "AYP",
+            "player": "Baltimore Ravens",
+            "position": "D/ST",
+            "min": 1.0,
             "over": true
           }
         }
@@ -835,5 +856,5 @@
     "AST": "Anagh",
     "WJK": "Bill"
   },
-  "generated_at": "2026-12-17T15:55:45.141174+00:00"
+  "generated_at": "2026-12-17T17:21:34.374994+00:00"
 }
