@@ -379,3 +379,167 @@ def test_housekeeping_commits_are_left_out():
         'Fix mobile formatting and add top half badges.',
         'Add Playoff Machine and Rooting Guide to Standings',
     ]
+
+
+def _profile(abbrev, ppg, seed=None, qb=20.0, rb=20.0):
+    return {
+        'abbrev': abbrev,
+        'seed': seed,
+        'games': 15,
+        'record': {'wins': 11, 'losses': 4, 'ties': 0},
+        'ppg': ppg,
+        'ppg_rank': 1,
+        'pa_pg': 88.3,
+        'last': [
+            {'week': 13, 'opponent': 'NEW', 'score': 91.0, 'opp_score': 94.0, 'result': 'L'},
+            {'week': 14, 'opponent': 'NEW', 'score': 134.0, 'opp_score': 72.0, 'result': 'W'},
+            {'week': 15, 'opponent': 'NEW', 'score': 120.0, 'opp_score': 90.0, 'result': 'W'},
+        ],
+        'last_avg': 115.0,
+        'last_delta': 14.8,
+        'high': {'week': 14, 'opponent': 'S/T', 'score': 134.0, 'opp_score': 72.0, 'result': 'W'},
+        'low': {'week': 12, 'opponent': 'NEW', 'score': 52.0, 'opp_score': 60.0, 'result': 'L'},
+        'stdev': 21.1,
+        'top_half': 11,
+        'efficiency': 82.9,
+        'bench_pg': 20.6,
+        'mvps': [{'name': 'Josh Allen', 'position': 'QB', 'starts': 15, 'points': 390, 'ppg': 26}],
+        'positions': {'QB': {'avg': qb, 'rank': 1}, 'RB': {'avg': rb, 'rank': 3}},
+        'pedigree': {
+            'wins': 5,
+            'losses': 4,
+            'ties': 0,
+            'appearances': 5,
+            'finals': 4,
+            'titles': 1,
+            'title_seasons': [2025],
+        },
+    }
+
+
+def _playoff_files(pregame=True):
+    files = _files()
+    meta = files[f'{BASE}/meta.json']
+    meta['schedule'][1] = {
+        'week': 4,
+        'is_playoffs': True,
+        'matchups': [
+            {'bracket': 'toilet_bowl', 'game': 'toilet_1', 'team1': 'S/T', 'team2': 'NEW'},
+            {
+                'bracket': 'playoffs',
+                'game': 'semi_1',
+                'team1': 'CGK',
+                'team2': 'GSA',
+                'seed1': 1,
+                'seed2': 4,
+            },
+        ],
+    }
+    if pregame:
+        # Stored from GSA's side: the newsletter flips it to match the schedule.
+        files[f'{BASE}/pregame/week_4.json'] = {
+            'matchups': [
+                {
+                    'team1': 'GSA',
+                    'team2': 'CGK',
+                    'breakdown': {
+                        'team1': _profile('GSA', 91.5, 4, qb=30.0, rb=10.0),
+                        'team2': _profile('CGK', 100.2, 1, qb=20.0, rb=20.5),
+                        'head_to_head': {
+                            'this_season': [
+                                {'week': 3, 'score': 106.0, 'opp_score': 100.0, 'result': 'W'}
+                            ],
+                            'all_time': {'wins': 4, 'losses': 9, 'ties': 0},
+                            'playoffs': {'wins': 1, 'losses': 0, 'ties': 0},
+                            'avg_for': 70.3,
+                            'avg_against': 91.9,
+                            'last_meeting': None,
+                        },
+                        'position_edges': {
+                            'team1': [{'position': 'QB', 'edge': 10.0}],
+                            'team2': [{'position': 'RB', 'edge': 10.5}],
+                        },
+                        'carry_in': None,
+                    },
+                }
+            ]
+        }
+    return files
+
+
+def test_playoff_newsletter_breaks_down_each_matchup_in_bracket_order():
+    _, text = _text(build_newsletter_document(_sources(_playoff_files())))
+
+    assert 'Playoff Breakdown' in text
+    semi = text.index('Semifinal: (1) Kaminska vs (4) Griff')
+    toilet = text.index('Toilet Bowl: Spencer/Tim vs Pat/Sam')
+    assert semi < toilet < text.index('Reminders and Requests')
+    # The toilet bowl had no breakdown stored.
+    assert 'Breakdown not generated yet.' in text[toilet:]
+
+    section = text[semi:toilet]
+    assert '(1) Kaminska\n(4) Griff\nRecord\n11-4\n11-4' in section
+    assert 'Points per week\n100.2 (1st)\n91.5 (1st)' in section
+    assert 'Last 3 scores\n91 L, 134 W, 120 W' in section
+    assert 'Season high\n134 (Wk 14 vs Spencer/Tim)' in section
+    assert 'Top-half weeks\n11 of 15' in section
+    assert 'Lineup efficiency\n82.9%' in section
+    assert 'Playoff record\n5-4 (5 trips)' in section
+    assert 'Titles\n1 (2025)' in section
+
+    # Flipped to Kaminska's side, the schedule's team1.
+    assert 'This season: Griff won 106-100 (Wk 3)' in section
+    assert 'All-time: Kaminska leads 9-4; average score Kaminska 91.9, Griff 70.3' in section
+    assert 'In the playoffs: Kaminska 0-1 against Griff' in section
+    assert 'QB\n20 (1st)\n30 (1st)\nGriff +10' in section
+    assert 'RB\n20.5 (3rd)\n10 (3rd)\nKaminska +10.5' in section
+    assert 'Kaminska edges: RB +10.5' in section
+    assert 'Griff edges: QB +10' in section
+    assert 'Kaminska MVPs: Josh Allen (QB) 26/wk' in section
+
+
+def test_playoff_newsletter_without_pregame_notes_leaves_placeholders():
+    _, text = _text(build_newsletter_document(_sources(_playoff_files(pregame=False))))
+    assert 'Playoff Breakdown' in text
+    assert text.count('Breakdown not generated yet.') == 2
+
+
+def test_regular_season_newsletter_has_no_breakdown_and_skips_the_pregame_read():
+    reads = []
+    files = _files()
+
+    def read(path):
+        reads.append(path)
+        return files.get(path)
+
+    sources = load_newsletter_sources(read, 2026)
+    _, text = _text(build_newsletter_document(sources))
+    assert 'Playoff Breakdown' not in text
+    assert 'Season in Review' not in text
+    assert not any('/pregame/' in path for path in reads)
+
+
+def test_final_newsletter_reviews_every_team_in_finish_order():
+    files = _files()
+    champion = {
+        **_profile('CGK', 100.2, 1),
+        'place': 1,
+        'postseason': [
+            {'week': 16, 'opponent': 'GSA', 'score': 106.0, 'opp_score': 70.0, 'result': 'W'},
+            {'week': 17, 'opponent': 'S/T', 'score': 102.0, 'opp_score': 92.0, 'result': 'W'},
+        ],
+        'postseason_avg': 104.0,
+    }
+    runner_up = {**_profile('S/T', 98.5, 2, qb=5.0), 'place': 2, 'postseason': []}
+    files[f'{BASE}/facts/week_3.json'] = {
+        'headline': [],
+        'season_profiles': {'teams': [champion, runner_up]},
+    }
+    _, text = _text(build_newsletter_document(_sources(files)))
+
+    review = text[text.index('Season in Review') :]
+    assert review.index('1st: (1) Kaminska') < review.index('2nd: (2) Spencer/Tim')
+    assert 'Postseason\n106 W, 102 W (avg 104)' in review
+    assert 'Last 3' not in review
+    assert 'MVPs: Josh Allen (QB) 26/wk' in review
+    assert 'Strengths: QB (1st, 20/wk), RB (3rd, 20/wk)' in review

@@ -26,6 +26,7 @@ from scripts.export_weekly_facts import (
     load_history,
     load_trades,
     owner_names,
+    standings_seeds,
     write_facts,
 )
 from scripts.hof_records import profile_key_lookup
@@ -105,7 +106,8 @@ def upcoming_rows(meta: dict, season: int, week: int) -> tuple[list[TeamGame], b
     rows = []
     for matchup in entry.get('matchups', []):
         t1, t2 = matchup.get('team1'), matchup.get('team2')
-        if not isinstance(t1, str) or not isinstance(t2, str):
+        # Finals stay TBD until the semifinals are decided.
+        if not isinstance(t1, str) or not isinstance(t2, str) or 'TBD' in (t1, t2):
             continue
         bracket = bracket_for(matchup, week, season)
         for abbrev, opp in ((t1, t2), (t2, t1)):
@@ -177,6 +179,7 @@ def main() -> None:
         owner_code=hof._owner_identity_code,
         is_rivalry=is_rivalry,
         team_projections=load_team_projections(season, week),
+        seeds=standings_seeds(season),
     )
     notes['names'] = owner_names(season)
     path = pregame_path(season, week)

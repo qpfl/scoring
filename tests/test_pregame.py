@@ -508,3 +508,35 @@ def test_matchups_carry_the_owners_series_coming_in():
         'points_for': 290.0,
         'points_against': 255.0,
     }
+
+
+def test_playoff_weeks_carry_a_stat_breakdown_for_the_newsletter():
+    games = _matchup(2026, 1, 'GSA', 100, 'CGK', 90) + _matchup(2026, 2, 'GSA', 80, 'CGK', 95)
+    players = [_player(2026, 1, 'Ace', 30, 'GSA', 'CGK', position='QB')]
+
+    playoff = _run(games, _upcoming(2026, 16, 'GSA', 'CGK', wf.PLAYOFFS), players,
+                   seeds={'GSA': 1, 'CGK': 4})  # fmt: skip
+    breakdown = playoff['matchups'][0]['breakdown']
+    assert breakdown['team1']['abbrev'] == 'GSA' and breakdown['team1']['seed'] == 1
+    assert breakdown['team1']['ppg'] == 90
+    assert breakdown['team1']['positions']['QB']['avg'] == 15  # 30 over two weeks
+    assert breakdown['head_to_head']['all_time'] == {'wins': 1, 'losses': 1, 'ties': 0}
+
+    regular = _run(games, _upcoming(2026, 5, 'GSA', 'CGK'), players)
+    assert 'breakdown' not in regular['matchups'][0]
+
+
+def test_unresolved_finals_matchups_are_not_previewed():
+    meta = {
+        'schedule': [
+            {
+                'week': 17,
+                'matchups': [
+                    {'bracket': 'championship', 'team1': 'TBD', 'team2': 'TBD'},
+                    {'bracket': 'mid_bowl', 'team1': 'SLS', 'team2': 'RPA', 'two_week': True},
+                ],
+            }
+        ]
+    }
+    rows, _rivalry = export.upcoming_rows(meta, 2026, 17)
+    assert sorted(r.abbrev for r in rows) == ['RPA', 'SLS']

@@ -165,6 +165,13 @@ def load_newsletter_sources(
         results_week = current - 1
 
     facts = read(f'{base}/facts/week_{results_week}.json') if results_week > 0 else None
+    # Playoff previews carry per-team stat breakdowns (scripts/export_pregame.py).
+    upcoming_entry = _schedule_entry(meta, results_week + 1)
+    pregame = (
+        read(f'{base}/pregame/week_{results_week + 1}.json')
+        if upcoming_entry and upcoming_entry.get('is_playoffs')
+        else None
+    )
 
     return {
         'season': season,
@@ -175,6 +182,7 @@ def load_newsletter_sources(
         'facts': facts if isinstance(facts, dict) else None,
         'upcoming_week': results_week + 1,
         'upcoming': week(results_week + 1),
+        'pregame': pregame if isinstance(pregame, dict) else None,
         'website_updates': _load_website_updates(
             list_commits,
             website_updates_window(week(results_week), week(results_week + 1), now),
@@ -481,13 +489,13 @@ def _paragraph(
     return f'<w:p>{ppr}{runs}</w:p>'
 
 
-def _cell(text: str, width: int, header: bool) -> str:
+def _cell(text: str, width: int, header: bool, align: str = 'center', bold: bool = False) -> str:
     margins = ''.join(
         f'<w:{side} w:w="100" w:type="dxa"/>' for side in ('top', 'left', 'bottom', 'right')
     )
     paragraph = (
-        '<w:p><w:pPr><w:spacing w:line="240" w:lineRule="auto"/><w:jc w:val="center"/></w:pPr>'
-        f'{_run(text, bold=header, underline=header)}</w:p>'
+        f'<w:p><w:pPr><w:spacing w:line="240" w:lineRule="auto"/><w:jc w:val="{align}"/></w:pPr>'
+        f'{_run(text, bold=header or bold, underline=header)}</w:p>'
     )
     return (
         f'<w:tc><w:tcPr><w:tcW w:w="{width}" w:type="dxa"/><w:tcMar>{margins}</w:tcMar></w:tcPr>'
@@ -495,19 +503,46 @@ def _cell(text: str, width: int, header: bool) -> str:
     )
 
 
-def _standings_table(standings: list[dict]) -> str:
+def _table(
+    columns: list[tuple[str, int]],
+    rows: list[list[str]],
+    label_column: bool = False,
+    header: bool = True,
+) -> str:
+    """A borderless table with an underlined header row (unless `header` is
+    off). With `label_column`, the first column is a bold, left-aligned row
+    label (stat tables)."""
     borders = ''.join(
         f'<w:{edge} w:val="nil"/>'
         for edge in ('top', 'left', 'bottom', 'right', 'insideH', 'insideV')
     )
-    grid = ''.join(f'<w:gridCol w:w="{width}"/>' for _, width in STANDINGS_COLUMNS)
+    grid = ''.join(f'<w:gridCol w:w="{width}"/>' for _, width in columns)
+    out = []
+    if header:
+        out.append(
+            '<w:tr><w:trPr><w:tblHeader/></w:trPr>'
+            + ''.join(_cell(label, width, True) for label, width in columns)
+            + '</w:tr>'
+        )
+    for values in rows:
+        cells = []
+        for index, (value, (_, width)) in enumerate(zip(values, columns, strict=True)):
+            label = label_column and index == 0
+            cells.append(
+                _cell(value, width, False, align='left' if label else 'center', bold=label)
+            )
+        out.append('<w:tr><w:trPr><w:cantSplit/></w:trPr>' + ''.join(cells) + '</w:tr>')
+    total = sum(width for _, width in columns)
+    return (
+        f'<w:tbl><w:tblPr><w:tblW w:w="{total}" w:type="dxa"/><w:jc w:val="center"/>'
+        f'<w:tblBorders>{borders}</w:tblBorders><w:tblLayout w:type="fixed"/></w:tblPr>'
+        f'<w:tblGrid>{grid}</w:tblGrid>{"".join(out)}</w:tbl>'
+    )
+
+
+def _standings_table(standings: list[dict]) -> str:
     rows = [
-        '<w:tr><w:trPr><w:tblHeader/></w:trPr>'
-        + ''.join(_cell(label, width, True) for label, width in STANDINGS_COLUMNS)
-        + '</w:tr>'
-    ]
-    for team in standings:
-        values = [
+        [
             f'{team.get("name", "")} - {team.get("abbrev", "")}',
             _number(team.get('rank_points')),
             _number(team.get('wins')),
@@ -515,19 +550,396 @@ def _standings_table(standings: list[dict]) -> str:
             _number(team.get('points_for')),
             _number(team.get('points_against')),
         ]
-        rows.append(
-            '<w:tr><w:trPr><w:cantSplit/></w:trPr>'
-            + ''.join(
-                _cell(value, width, False)
-                for value, (_, width) in zip(values, STANDINGS_COLUMNS, strict=True)
-            )
-            + '</w:tr>'
-        )
-    return (
-        '<w:tbl><w:tblPr><w:tblW w:w="9360" w:type="dxa"/><w:jc w:val="center"/>'
-        f'<w:tblBorders>{borders}</w:tblBorders><w:tblLayout w:type="fixed"/></w:tblPr>'
-        f'<w:tblGrid>{grid}</w:tblGrid>{"".join(rows)}</w:tbl>'
+        for team in standings
+    ]
+    return _table(STANDINGS_COLUMNS, rows)
+
+
+# --------------------------------------------------------------------------- #
+# Playoff breakdowns
+# --------------------------------------------------------------------------- #
+
+# Bracket order and labels for the breakdown sections (qpfl/schedule.py).
+BRACKET_ORDER = (
+    'playoffs',
+    'championship',
+    'consolation_cup',
+    'mid_bowl',
+    'sewer_series',
+    'toilet_bowl',
+)
+BRACKET_LABELS = {
+    'playoffs': 'Semifinal',
+    'championship': 'Championship',
+    'consolation_cup': 'Consolation Cup',
+    'mid_bowl': 'Mid Bowl',
+    'sewer_series': 'Sewer Series',
+    'toilet_bowl': 'Toilet Bowl',
+}
+# Mirrors qpfl.team_breakdown.EDGE_MIN_POINTS: smaller gaps read as even.
+EDGE_MIN_POINTS = 1.0
+COMPARE_COLUMNS = [('', 2760), ('', 3300), ('', 3300)]
+POSITION_COLUMNS = [('Pos', 1560), ('', 2600), ('', 2600), ('Edge', 2600)]
+PROFILE_COLUMNS = [('', 3360), ('', 6000)]
+
+
+def _ordinal(value) -> str:
+    try:
+        number = int(value)
+    except (TypeError, ValueError):
+        return ''
+    suffix = (
+        'th' if 10 <= number % 100 <= 20 else {1: 'st', 2: 'nd', 3: 'rd'}.get(number % 10, 'th')
     )
+    return f'{number}{suffix}'
+
+
+def _signed(value) -> str:
+    try:
+        value = float(value)
+    except (TypeError, ValueError):
+        return ''
+    return f'+{_number(value)}' if value > 0 else _number(value)
+
+
+def _record_text(tally: dict | None) -> str:
+    tally = tally or {}
+    text = f'{_number(tally.get("wins") or 0)}-{_number(tally.get("losses") or 0)}'
+    return f'{text}-{_number(tally["ties"])}' if tally.get('ties') else text
+
+
+def _game_text(game: dict | None, names: dict[str, str]) -> str:
+    if not game:
+        return ''
+    return (
+        f'{_number(game.get("score"))} (Wk {game.get("week")} vs '
+        f'{_team_label(game.get("opponent"), names)})'
+    )
+
+
+def _scores_text(games: list[dict]) -> str:
+    """'91 L, 134 W'. A two-week matchup's first leg has no result of its own."""
+    parts = []
+    for game in games:
+        result = game.get('result') if game.get('result') in ('W', 'L', 'T') else ''
+        parts.append(f'{_number(game.get("score"))} {result}'.strip())
+    return ', '.join(parts)
+
+
+def _pedigree_text(pedigree: dict | None) -> tuple[str, str]:
+    pedigree = pedigree or {}
+    trips = pedigree.get('appearances') or 0
+    playoff = (
+        f'{_record_text(pedigree)} ({trips} trip{"s" if trips != 1 else ""})' if trips else 'None'
+    )
+    seasons = pedigree.get('title_seasons') or []
+    titles = f'{len(seasons)} ({", ".join(str(s) for s in seasons)})' if seasons else '0'
+    return playoff, titles
+
+
+def _profile_rows(profile: dict, names: dict[str, str]) -> list[tuple[str, str]]:
+    """(label, value) rows for one team, shared by the matchup and wrap-up tables."""
+    playoff, titles = _pedigree_text(profile.get('pedigree'))
+    games = profile.get('games') or 0
+    ppg_rank = _ordinal(profile.get('ppg_rank'))
+    efficiency = profile.get('efficiency')
+    return [
+        ('Record', _record_text(profile.get('record'))),
+        ('Points per week', f'{_number(profile.get("ppg"))} ({ppg_rank})' if ppg_rank else ''),
+        ('Allowed per week', _number(profile.get('pa_pg'))),
+        (
+            'Last 3 average',
+            f'{_number(profile.get("last_avg"))} ({_signed(profile.get("last_delta"))})',
+        ),
+        ('Last 3 scores', _scores_text(profile.get('last') or [])),
+        ('Season high', _game_text(profile.get('high'), names)),
+        ('Season low', _game_text(profile.get('low'), names)),
+        ('Std. deviation', _number(profile.get('stdev'))),
+        ('Top-half weeks', f'{profile.get("top_half", 0)} of {games}'),
+        ('Lineup efficiency', f'{_number(efficiency)}%' if efficiency is not None else 'n/a'),
+        ('Bench points/week', _number(profile.get('bench_pg')) or 'n/a'),
+        ('Playoff record', playoff),
+        ('Titles', titles),
+    ]
+
+
+def _team_heading(profile: dict, names: dict[str, str]) -> str:
+    seed = profile.get('seed')
+    name = _team_label(profile.get('abbrev'), names)
+    return f'({seed}) {name}' if seed else name
+
+
+def _mvp_text(profile: dict) -> str:
+    return ', '.join(
+        f'{m["name"]} ({m["position"]}) {_number(m["ppg"])}/wk' for m in profile.get('mvps') or []
+    )
+
+
+def _h2h_lines(breakdown: dict, names: dict[str, str]) -> list[str]:
+    a = _team_label(breakdown['team1'].get('abbrev'), names)
+    b = _team_label(breakdown['team2'].get('abbrev'), names)
+    h2h = breakdown.get('head_to_head') or {}
+    lines = []
+
+    def meeting(game: dict) -> str:
+        mine, theirs = game.get('score') or 0, game.get('opp_score') or 0
+        hi, lo = (mine, theirs) if mine >= theirs else (theirs, mine)
+        if mine == theirs:
+            return f'tied {_number(mine)}-{_number(theirs)} (Wk {game.get("week")})'
+        winner = a if mine > theirs else b
+        return f'{winner} won {_number(hi)}-{_number(lo)} (Wk {game.get("week")})'
+
+    this_season = h2h.get('this_season') or []
+    if this_season:
+        lines.append(f'This season: {"; ".join(meeting(g) for g in this_season)}')
+    else:
+        lines.append("This season: haven't met")
+
+    all_time = h2h.get('all_time') or {}
+    wins, losses = all_time.get('wins') or 0, all_time.get('losses') or 0
+    if wins or losses or all_time.get('ties'):
+        if wins > losses:
+            lead = f'{a} leads {_record_text(all_time)}'
+        elif losses > wins:
+            flipped = {'wins': losses, 'losses': wins, 'ties': all_time.get('ties')}
+            lead = f'{b} leads {_record_text(flipped)}'
+        else:
+            lead = f'Series tied {_record_text(all_time)}'
+        averages = ''
+        if h2h.get('avg_for') is not None:
+            averages = (
+                f'; average score {a} {_number(h2h["avg_for"])}, '
+                f'{b} {_number(h2h.get("avg_against"))}'
+            )
+        lines.append(f'All-time: {lead}{averages}')
+        last = h2h.get('last_meeting')
+        if last and not this_season:
+            lines.append(f'Last meeting ({last.get("season")}): {meeting(last)}')
+    else:
+        lines.append('All-time: first meeting')
+
+    playoffs = h2h.get('playoffs') or {}
+    if any(playoffs.get(k) for k in ('wins', 'losses', 'ties')):
+        lines.append(f'In the playoffs: {a} {_record_text(playoffs)} against {b}')
+
+    carry = breakdown.get('carry_in')
+    if carry:
+        leader, margin = (a, carry) if carry > 0 else (b, -carry)
+        lines.append(f'{leader} carries a {_number(margin)}-point lead into the second leg')
+    elif carry == 0:
+        lines.append('The first leg ended level')
+    return lines
+
+
+def _edges_line(edges: list[dict], name: str) -> str:
+    if not edges:
+        return f'{name} edges: none'
+    return f'{name} edges: ' + ', '.join(f'{e["position"]} +{_number(e["edge"])}' for e in edges)
+
+
+def _position_rows(one: dict, two: dict, names: dict[str, str]) -> list[list[str]]:
+    a = _team_label(one.get('abbrev'), names)
+    b = _team_label(two.get('abbrev'), names)
+    rows = []
+    for pos, first in (one.get('positions') or {}).items():
+        second = (two.get('positions') or {}).get(pos)
+        if not second:
+            continue
+        gap = round(float(first['avg']) - float(second['avg']), 1)
+        if abs(gap) < EDGE_MIN_POINTS:
+            edge = 'Even'
+        else:
+            edge = f'{a if gap > 0 else b} +{_number(abs(gap))}'
+        rows.append(
+            [
+                pos,
+                f'{_number(first["avg"])} ({_ordinal(first["rank"])})',
+                f'{_number(second["avg"])} ({_ordinal(second["rank"])})',
+                edge,
+            ]
+        )
+    return rows
+
+
+def _matchup_heading(matchup: dict, names: dict[str, str]) -> str:
+    bracket = matchup.get('bracket') or ''
+    label = BRACKET_LABELS.get(bracket, bracket.replace('_', ' ').title() or 'Matchup')
+    if matchup.get('two_week'):
+        label += ' (leg 2 of 2)' if matchup.get('cumulative_with') else ' (leg 1 of 2)'
+
+    def side(team, seed) -> str:
+        name = _team_label(team, names)
+        return f'({seed}) {name}' if seed else name
+
+    return (
+        f'{label}: {side(matchup.get("team1"), matchup.get("seed1"))} vs '
+        f'{side(matchup.get("team2"), matchup.get("seed2"))}'
+    )
+
+
+def _find_breakdown(pregame: dict | None, team1, team2) -> tuple[dict | None, bool]:
+    """The pregame breakdown for this pair, and whether its sides are swapped."""
+    for matchup in (pregame or {}).get('matchups') or []:
+        breakdown = matchup.get('breakdown')
+        if not breakdown:
+            continue
+        pair = (matchup.get('team1'), matchup.get('team2'))
+        if pair == (team1, team2):
+            return breakdown, False
+        if pair == (team2, team1):
+            return breakdown, True
+    return None, False
+
+
+def _swap(breakdown: dict) -> dict:
+    """The same breakdown from team2's side."""
+    h2h = dict(breakdown.get('head_to_head') or {})
+
+    def flip_game(game: dict) -> dict:
+        flipped = {**game, 'score': game.get('opp_score'), 'opp_score': game.get('score')}
+        flipped['result'] = {'W': 'L', 'L': 'W'}.get(game.get('result'), game.get('result'))
+        return flipped
+
+    def flip_tally(tally: dict | None) -> dict:
+        tally = tally or {}
+        return {'wins': tally.get('losses'), 'losses': tally.get('wins'), 'ties': tally.get('ties')}
+
+    h2h['this_season'] = [flip_game(g) for g in h2h.get('this_season') or []]
+    h2h['all_time'] = flip_tally(h2h.get('all_time'))
+    h2h['playoffs'] = flip_tally(h2h.get('playoffs'))
+    h2h['avg_for'], h2h['avg_against'] = h2h.get('avg_against'), h2h.get('avg_for')
+    if h2h.get('last_meeting'):
+        h2h['last_meeting'] = flip_game(h2h['last_meeting'])
+    edges = breakdown.get('position_edges') or {}
+    carry = breakdown.get('carry_in')
+    return {
+        'team1': breakdown['team2'],
+        'team2': breakdown['team1'],
+        'head_to_head': h2h,
+        'position_edges': {'team1': edges.get('team2'), 'team2': edges.get('team1')},
+        'carry_in': -carry if isinstance(carry, (int, float)) else carry,
+    }
+
+
+def _breakdown_body(matchup: dict, breakdown: dict, names: dict[str, str]) -> list[str]:
+    one, two = breakdown['team1'], breakdown['team2']
+    a, b = _team_label(one.get('abbrev'), names), _team_label(two.get('abbrev'), names)
+    rows = [
+        [label, first, second]
+        for (label, first), (_, second) in zip(
+            _profile_rows(one, names), _profile_rows(two, names), strict=True
+        )
+    ]
+    columns = [
+        COMPARE_COLUMNS[0],
+        (_team_heading(one, names), 3300),
+        (_team_heading(two, names), 3300),
+    ]
+    body = [
+        _paragraph(_run(_matchup_heading(matchup, names), bold=True)),
+        _table(columns, rows, label_column=True),
+        _paragraph(),
+        _paragraph(_run('Head to head', italic=True)),
+    ]
+    body.extend(_paragraph(_run(line), bullet=True) for line in _h2h_lines(breakdown, names))
+    body.append(_paragraph())
+    body.append(_paragraph(_run('Average starters by position', italic=True)))
+    body.append(
+        _table(
+            [POSITION_COLUMNS[0], (a, 2600), (b, 2600), POSITION_COLUMNS[3]],
+            _position_rows(one, two, names),
+        )
+    )
+    edges = breakdown.get('position_edges') or {}
+    body.append(_paragraph(_run(_edges_line(edges.get('team1') or [], a)), bullet=True))
+    body.append(_paragraph(_run(_edges_line(edges.get('team2') or [], b)), bullet=True))
+    for profile, name in ((one, a), (two, b)):
+        mvps = _mvp_text(profile)
+        if mvps:
+            body.append(_paragraph(_run(f'{name} MVPs: {mvps}'), bullet=True))
+    body.append(_paragraph())
+    return body
+
+
+def _breakdown_section(
+    entry: dict | None, pregame: dict | None, names: dict[str, str]
+) -> list[str]:
+    """Each upcoming playoff matchup's stat breakdown, bracket by bracket."""
+    if not entry or not entry.get('is_playoffs'):
+        return []
+    body = [_paragraph(_run('Playoff Breakdown'), style='Heading2')]
+    matchups = sorted(
+        entry.get('matchups') or [],
+        key=lambda m: (
+            BRACKET_ORDER.index(m.get('bracket'))
+            if m.get('bracket') in BRACKET_ORDER
+            else len(BRACKET_ORDER)
+        ),
+    )
+    for matchup in matchups:
+        team1, team2 = matchup.get('team1'), matchup.get('team2')
+        if not team1 or not team2 or 'TBD' in (team1, team2):
+            continue
+        breakdown, swapped = _find_breakdown(pregame, team1, team2)
+        if breakdown is None:
+            body.append(_paragraph(_run(_matchup_heading(matchup, names), bold=True)))
+            body.append(_paragraph(_run('Breakdown not generated yet.'), indent=720))
+            body.append(_paragraph())
+            continue
+        body.extend(_breakdown_body(matchup, _swap(breakdown) if swapped else breakdown, names))
+    if len(body) == 1:
+        body.append(_paragraph(_run('Matchups not set yet.'), indent=720))
+    return body
+
+
+def _strength_lines(profile: dict) -> list[str]:
+    positions = sorted(
+        (profile.get('positions') or {}).items(), key=lambda item: (item[1]['rank'], item[0])
+    )
+    if not positions:
+        return []
+
+    def describe(items) -> str:
+        return ', '.join(
+            f'{pos} ({_ordinal(v["rank"])}, {_number(v["avg"])}/wk)' for pos, v in items
+        )
+
+    return [
+        f'Strengths: {describe(positions[:2])}',
+        f'Weak spots: {describe(positions[-2:][::-1])}',
+    ]
+
+
+def _season_review_section(facts: dict | None, names: dict[str, str]) -> list[str]:
+    """The final newsletter's per-team season wrap-up (scripts/export_weekly_facts.py)."""
+    profiles = (facts or {}).get('season_profiles') or {}
+    teams = profiles.get('teams') or []
+    if not teams:
+        return []
+    body = [_paragraph(_run('Season in Review'), style='Heading2')]
+    for profile in teams:
+        place = profile.get('place')
+        heading = _team_heading(profile, names)
+        title = f'{_ordinal(place)}: {heading}' if place else heading
+        rows = [[label, value] for label, value in _profile_rows(profile, names)]
+        postseason = profile.get('postseason') or []
+        if postseason:
+            rows.insert(
+                3,
+                [
+                    'Postseason',
+                    f'{_scores_text(postseason)} (avg {_number(profile.get("postseason_avg"))})',
+                ],
+            )
+        rows = [r for r in rows if r[0] not in ('Last 3 average', 'Last 3 scores')]
+        body.append(_paragraph(_run(title, bold=True)))
+        body.append(_table(PROFILE_COLUMNS, rows, label_column=True, header=False))
+        mvps = _mvp_text(profile)
+        if mvps:
+            body.append(_paragraph(_run(f'MVPs: {mvps}'), bullet=True))
+        body.extend(_paragraph(_run(line), bullet=True) for line in _strength_lines(profile))
+        body.append(_paragraph())
+    return body
 
 
 STYLES_XML = f"""<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
@@ -654,6 +1066,10 @@ def build_newsletter_document(sources: dict, generated_at: datetime | None = Non
     for line in _nfl_lines(sources.get('upcoming')):
         body.append(_paragraph(_run(line)))
     body.append(_paragraph())
+
+    # Stat breakdowns: playoff previews, then the final week's season wrap-up
+    body.extend(_breakdown_section(upcoming_entry, sources.get('pregame'), names))
+    body.extend(_season_review_section(sources.get('facts'), names))
 
     # Handwritten sections
     body.append(_paragraph(_run('Reminders and Requests'), style='Heading2'))
