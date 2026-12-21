@@ -18,6 +18,7 @@ sys.path.insert(0, str(Path(__file__).parent.parent))
 from api.newsletter_export import short_names
 from qpfl.constants import SEASONS_DIR, SHARED_DIR
 from qpfl.recap import generate_recaps, merge_with_weekly
+from qpfl.team_breakdown import final_places, season_profiles
 from qpfl.weekly_facts import (
     CONSOLATION,
     PLAYOFFS,
@@ -358,11 +359,59 @@ def load_history(current_season: int, completed_through: int) -> tuple[list, lis
 def owner_names(season: int) -> dict[str, str]:
     """The newsletter's owner short names (Griff, Kaminska, Spencer/Tim), so
     the site's card and the newsletter name teams the same way."""
+    meta = _meta(season)
+    return short_names(meta) if meta else {}
+
+
+def _meta(season: int) -> dict:
     meta_path = SEASONS_DIR / str(season) / 'meta.json'
     if not meta_path.exists():
         return {}
     with open(meta_path) as f:
-        return short_names(json.load(f))
+        return json.load(f)
+
+
+def standings_seeds(season: int) -> dict[str, int]:
+    """Playoff seeds: the standings' own seed, else regular-season finish order.
+    Seeds are fixed once the regular season ends, so a regenerated week can use them."""
+    path = SEASONS_DIR / str(season) / 'standings.json'
+    if not path.exists():
+        return {}
+    with open(path) as f:
+        payload = json.load(f)
+    rows = payload.get('completed_standings') or payload.get('standings') or []
+    seeds = {}
+    for index, row in enumerate(rows):
+        if row.get('abbrev'):
+            seed = row.get('seed')
+            seeds[row['abbrev']] = seed if isinstance(seed, int) else index + 1
+    return seeds
+
+
+def final_week(meta: dict) -> int | None:
+    """The season's last playoff week (the championship), from meta's playoff format."""
+    weeks = (meta.get('playoff_format') or {}).get('playoff_weeks') or []
+    return max(weeks) if weeks else None
+
+
+def season_wrap(
+    team_games: list[TeamGame], player_games: list[PlayerGame], season: int, week: int
+) -> dict | None:
+    """Every team's season profile for the final newsletter, once the
+    championship week is the week being described."""
+    meta = _meta(season)
+    if week != final_week(meta):
+        return None
+    entry = next((w for w in meta.get('schedule', []) if w.get('week') == week), None)
+    finals = [g for g in team_games if g.season == season and g.week == week]
+    return season_profiles(
+        team_games,
+        player_games,
+        season,
+        week,
+        seeds=standings_seeds(season),
+        places=final_places(entry, finals),
+    )
 
 
 def facts_path(season: int, week: int) -> Path:
@@ -442,6 +491,9 @@ def main() -> None:
             generate_recaps(team_games, player_games, season, week), facts['all']
         )
         facts['names'] = names
+        wrap = season_wrap(team_games, player_games, season, week)
+        if wrap:
+            facts['season_profiles'] = wrap
         path = facts_path(season, week)
         changed = write_facts(facts, path)
         status = 'wrote' if changed else 'unchanged'

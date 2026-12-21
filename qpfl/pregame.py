@@ -19,6 +19,7 @@ from collections import defaultdict
 from collections.abc import Callable, Iterable, Mapping
 from dataclasses import dataclass
 
+from qpfl.team_breakdown import SeasonView, matchup_breakdown
 from qpfl.weekly_facts import (
     CAREER_MILESTONES,
     CONSOLATION,
@@ -45,6 +46,7 @@ from qpfl.weekly_facts import (
     number,
     ordinal,
     record,
+    regular_season_weeks,
     team,
     when,
 )
@@ -1006,12 +1008,15 @@ def generate_pregame(
     owner_code: Callable[[str], str] | None = None,
     is_rivalry: bool = False,
     team_projections: Mapping[str, float] | None = None,
+    seeds: Mapping[str, int] | None = None,
 ) -> dict:
     """Notes for each of the week's matchups, from games before it only.
 
     `upcoming` holds one TeamGame row per team for the week (scores unused),
     which carries the owners and franchises each side plays for.
     `team_projections` maps each team to its pregame projected total.
+    Playoff weeks also carry a stat `breakdown` per matchup for the newsletter
+    (qpfl.team_breakdown); `seeds` labels each team's seed there.
     """
     target = (season, week)
     ctx = WeekContext(
@@ -1028,6 +1033,11 @@ def generate_pregame(
 
     weeks = _season_weeks(ctx)
     pairs = _matchups(upcoming)
+    view = (
+        SeasonView(team_games, player_games, season, target)
+        if week > regular_season_weeks(season)
+        else None
+    )
     projections = _projection_storylines(pairs, rosters, team_projections)
     matchups = []
     for a, b in pairs:
@@ -1063,6 +1073,10 @@ def generate_pregame(
                 'series': _series_summary(ctx, a),
             }
         )
+        if view is not None:
+            matchups[-1]['breakdown'] = matchup_breakdown(
+                view, ctx.team_all, a, b, _series(ctx, a), target, seeds
+            )
     return {
         'season': season,
         'week': week,
