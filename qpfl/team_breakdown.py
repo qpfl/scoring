@@ -157,18 +157,20 @@ def _mvps(view: SeasonView, abbrev: str) -> list[dict]:
         if p.abbrev == abbrev:
             totals[p.player_key].append(p.score)
             names[p.player_key] = (p.name, p.position)
+    qualified = sorted(
+        (key for key, scores in totals.items() if len(scores) >= MVP_MIN_STARTS),
+        key=lambda key: (-sum(totals[key]) / len(totals[key]), -sum(totals[key]), names[key][0]),
+    )
     rows = [
         {
             'name': names[key][0],
             'position': names[key][1],
-            'starts': len(scores),
-            'points': round(sum(scores), 1),
-            'ppg': round(sum(scores) / len(scores), 1),
+            'starts': len(totals[key]),
+            'points': round(sum(totals[key]), 1),
+            'ppg': round(sum(totals[key]) / len(totals[key]), 1),
         }
-        for key, scores in totals.items()
-        if len(scores) >= MVP_MIN_STARTS
+        for key in qualified
     ]
-    rows.sort(key=lambda row: (-row['ppg'], -row['points'], row['name']))
     return rows[:MVP_COUNT]
 
 
