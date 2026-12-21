@@ -393,29 +393,7 @@
         }
       ],
       "revenge": [],
-      "records": [
-        {
-          "id": "pre_record_season",
-          "category": "player",
-          "subjects": [
-            "SLS"
-          ],
-          "template": "Detroit Lions is 2 points behind Buffalo Bills (2026) for 4th in single-season OL points, with 1.6 projected this week.",
-          "notability": 0.613,
-          "tags": [
-            "season",
-            "player-season-most-points-ol"
-          ],
-          "check": {
-            "type": "player_points",
-            "team": "SLS",
-            "player": "Detroit Lions",
-            "position": "OL",
-            "min": 2.0,
-            "over": true
-          }
-        }
-      ],
+      "records": [],
       "milestones": [
         {
           "id": "pre_milestone_points",
@@ -856,5 +834,5 @@
     "AST": "Anagh",
     "WJK": "Bill"
   },
-  "generated_at": "2026-12-20T23:01:09.637553+00:00"
+  "generated_at": "2026-12-21T00:19:12.668580+00:00"
 }
