@@ -366,13 +366,15 @@ def weekly_awards(
     Each award names the team (that week's code) and, for player awards, the
     player. An award with no candidate (no projections, no bench) is left out.
     """
-    sides = [g for g in team_games if g.season == season and g.week == week]
+    # A score of 0 is a game that was never played (old playoff placeholders),
+    # skipped as everywhere else in the facts.
+    sides = [g for g in team_games if g.season == season and g.week == week and g.score > 0]
     if not sides:
         return []
     players = [p for p in player_games if p.season == season and p.week == week]
     starters = [p for p in players if p.starter]
     bench = [p for p in players if not p.starter]
-    decided = [g for g in sides if g.decided and g.single_game]
+    decided = [g for g in sides if g.decided and g.single_game and g.opp_score > 0]
     awards: list[dict[str, Any]] = []
 
     def add(award_id, label, emoji, team, value, **extra):

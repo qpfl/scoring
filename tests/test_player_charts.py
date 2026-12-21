@@ -95,6 +95,23 @@ def test_weekly_awards_pick_each_winner():
     assert charts.weekly_awards(history, players, 2026, 9) == []
 
 
+def test_weekly_awards_skip_unplayed_zero_score_games():
+    # Old playoff weeks carry placeholder games scored 0: not a low score,
+    # not a blowout, and not points left on the bench.
+    history = [
+        *game(2024, 17, 'A', 110, 'B', 74),
+        *game(2024, 17, 'C', 121, 'D', 0, optimal=130),
+        *game(2024, 17, 'E', 0, 'F', 0),
+    ]
+    awards = {a['id']: a for a in charts.weekly_awards(history, [], 2024, 17)}
+    assert awards['low_score']['team'] == 'B' and awards['low_score']['value'] == 74
+    assert awards['high_score']['team'] == 'C'
+    assert awards['blowout']['team'] == 'A' and awards['blowout']['value'] == 36
+    assert awards['nail_biter']['team'] == 'A'
+    assert 'left_on_bench' in awards and awards['left_on_bench']['team'] == 'C'
+    assert charts.weekly_awards(game(2024, 16, 'E', 0, 'F', 0), [], 2024, 16) == []
+
+
 def test_costliest_drops_follow_players_to_new_teams_in_season_only():
     timeline = {
         (2026, 1): {'josh allen': 'A', 'kept': 'A'},
