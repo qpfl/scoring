@@ -1019,5 +1019,90 @@
     "AST": "Anagh",
     "WJK": "Bill"
   },
-  "generated_at": "2026-12-08T05:51:11.963635+00:00"
+  "awards": [
+    {
+      "id": "mvp",
+      "label": "MVP",
+      "emoji": "\u2b50",
+      "team": "WJK",
+      "value": 37.0,
+      "player": "Brock Purdy",
+      "position": "QB"
+    },
+    {
+      "id": "high_score",
+      "label": "High score",
+      "emoji": "\ud83d\udd25",
+      "team": "S/T",
+      "value": 121.0,
+      "opp": "CWR"
+    },
+    {
+      "id": "low_score",
+      "label": "Low score",
+      "emoji": "\ud83e\uddca",
+      "team": "AYP",
+      "value": 59.0,
+      "opp": "SLS"
+    },
+    {
+      "id": "blowout",
+      "label": "Biggest blowout",
+      "emoji": "\u2694\ufe0f",
+      "team": "S/T",
+      "value": 36.0,
+      "opp": "CWR",
+      "score": [
+        121.0,
+        85.0
+      ]
+    },
+    {
+      "id": "nail_biter",
+      "label": "Nail-biter",
+      "emoji": "\ud83d\ude2c",
+      "team": "WJK",
+      "value": 3.0,
+      "opp": "CGK",
+      "score": [
+        94.0,
+        91.0
+      ]
+    },
+    {
+      "id": "upset",
+      "label": "Upset of the week",
+      "emoji": "\u26a1",
+      "team": "WJK",
+      "value": -7.4,
+      "opp": "CGK",
+      "score": [
+        94.0,
+        91.0
+      ],
+      "projected": [
+        83.0,
+        90.4
+      ]
+    },
+    {
+      "id": "bench_mvp",
+      "label": "Bench MVP",
+      "emoji": "\ud83e\ude91",
+      "team": "S/T",
+      "value": 28.0,
+      "player": "Bo Nix",
+      "position": "QB"
+    },
+    {
+      "id": "left_on_bench",
+      "label": "Most left on the bench",
+      "emoji": "\ud83e\udd26",
+      "team": "GSA",
+      "value": 37.0,
+      "score": 78.0,
+      "optimal": 115.0
+    }
+  ],
+  "generated_at": "2026-12-21T23:02:51.636182+00:00"
 }
