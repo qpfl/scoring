@@ -1,6 +1,6 @@
 {
   "week": 15,
-  "scored_at": "2026-12-21T13:44:58.856831+00:00",
+  "scored_at": "2026-12-21T19:15:56.280010+00:00",
   "teams": [
     {
       "name": "2 Billion Dollar Pitts",
@@ -771,7 +771,8 @@
           "nfl_is_home": true,
           "kickoff": "2026-12-20T18:00:00+00:00",
           "game_final": true,
-          "on_bye": false
+          "on_bye": false,
+          "unavailable_reason": "game_day_inactive"
         },
         {
           "name": "Minnesota Vikings",
@@ -2947,7 +2948,8 @@
           "nfl_is_home": false,
           "kickoff": "2026-12-20T18:00:00+00:00",
           "game_final": true,
-          "on_bye": false
+          "on_bye": false,
+          "unavailable_reason": "game_day_inactive"
         },
         {
           "name": "De'Von Achane",
@@ -3073,7 +3075,8 @@
           "nfl_is_home": false,
           "kickoff": "2026-12-20T21:25:00+00:00",
           "game_final": true,
-          "on_bye": false
+          "on_bye": false,
+          "unavailable_reason": "game_day_inactive"
         },
         {
           "name": "Eli Raridon",
@@ -7899,7 +7902,8 @@
             "nfl_is_home": true,
             "kickoff": "2026-12-20T18:00:00+00:00",
             "game_final": true,
-            "on_bye": false
+            "on_bye": false,
+            "unavailable_reason": "game_day_inactive"
           },
           {
             "name": "Minnesota Vikings",
@@ -8649,7 +8653,8 @@
             "nfl_is_home": false,
             "kickoff": "2026-12-20T18:00:00+00:00",
             "game_final": true,
-            "on_bye": false
+            "on_bye": false,
+            "unavailable_reason": "game_day_inactive"
           },
           {
             "name": "De'Von Achane",
@@ -8775,7 +8780,8 @@
             "nfl_is_home": false,
             "kickoff": "2026-12-20T21:25:00+00:00",
             "game_final": true,
-            "on_bye": false
+            "on_bye": false,
+            "unavailable_reason": "game_day_inactive"
           },
           {
             "name": "Eli Raridon",
