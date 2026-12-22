@@ -12,6 +12,23 @@
       "team2": "CWR",
       "storylines": [
         {
+          "id": "pre_player_hot",
+          "category": "player",
+          "subjects": [
+            "CGK"
+          ],
+          "template": "Josh Allen has scored 20+ in 3 straight starts.",
+          "notability": 0.55,
+          "tags": [],
+          "check": {
+            "type": "player_points",
+            "team": "CGK",
+            "player": "Josh Allen",
+            "position": "QB",
+            "min": 20
+          }
+        },
+        {
           "id": "pre_opponent_scoring",
           "category": "team",
           "subjects": [
@@ -20,6 +37,16 @@
           ],
           "template": "{team:CWR} {has:CWR} averaged 94.3 against {team:CGK} in 13 meetings, 11.4 more than against everyone else.",
           "notability": 0.476,
+          "tags": []
+        },
+        {
+          "id": "pre_player_leader",
+          "category": "player",
+          "subjects": [
+            "CGK"
+          ],
+          "template": "Josh Allen leads all QPFL QB starters this season with 364 points.",
+          "notability": 0.45,
           "tags": []
         },
         {
@@ -72,8 +99,48 @@
         }
       ],
       "revenge": [],
-      "records": [],
-      "milestones": [],
+      "records": [
+        {
+          "id": "pre_record_season",
+          "category": "player",
+          "subjects": [
+            "CGK"
+          ],
+          "template": "Buffalo Bills is 1 point behind Kansas City Chiefs (2026) for 3rd in single-season OL points, with 1.6 projected this week.",
+          "notability": 0.633,
+          "tags": [
+            "season",
+            "player-season-most-points-ol"
+          ],
+          "check": {
+            "type": "player_points",
+            "team": "CGK",
+            "player": "Buffalo Bills",
+            "position": "OL",
+            "min": 1.0,
+            "over": true
+          }
+        }
+      ],
+      "milestones": [
+        {
+          "id": "pre_milestone_points",
+          "category": "player",
+          "subjects": [
+            "CGK"
+          ],
+          "template": "James Cook III needs 1 point for 750 career points as a QPFL starter.",
+          "notability": 0.45,
+          "tags": [],
+          "check": {
+            "type": "player_points",
+            "team": "CGK",
+            "player": "James Cook III",
+            "position": "RB",
+            "min": 1.0
+          }
+        }
+      ],
       "series": {
         "games": 13,
         "wins": 5,
@@ -2027,5 +2094,5 @@
     "AST": "Anagh",
     "WJK": "Bill"
   },
-  "generated_at": "2026-12-22T13:47:03.652142+00:00"
+  "generated_at": "2026-12-22T14:24:46.707293+00:00"
 }
