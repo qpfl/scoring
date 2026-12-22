@@ -889,6 +889,23 @@
           }
         },
         {
+          "id": "pre_player_hot",
+          "category": "player",
+          "subjects": [
+            "WJK"
+          ],
+          "template": "Brock Purdy has scored 20+ in 3 straight starts.",
+          "notability": 0.55,
+          "tags": [],
+          "check": {
+            "type": "player_points",
+            "team": "WJK",
+            "player": "Brock Purdy",
+            "position": "QB",
+            "min": 20
+          }
+        },
+        {
           "id": "pre_form_top_half",
           "category": "team",
           "subjects": [
@@ -927,7 +944,29 @@
         }
       ],
       "revenge": [],
-      "records": [],
+      "records": [
+        {
+          "id": "pre_record_season",
+          "category": "player",
+          "subjects": [
+            "WJK"
+          ],
+          "template": "Jacksonville Jaguars is 7 points behind San Francisco 49ers (2026) for 3rd in single-season D/ST points, with 6.7 projected this week.",
+          "notability": 0.633,
+          "tags": [
+            "season",
+            "player-season-most-points-dst"
+          ],
+          "check": {
+            "type": "player_points",
+            "team": "WJK",
+            "player": "Jacksonville Jaguars",
+            "position": "D/ST",
+            "min": 7.0,
+            "over": true
+          }
+        }
+      ],
       "milestones": [],
       "series": {
         "games": 11,
@@ -2094,5 +2133,5 @@
     "AST": "Anagh",
     "WJK": "Bill"
   },
-  "generated_at": "2026-12-22T14:24:46.707293+00:00"
+  "generated_at": "2026-12-22T15:32:52.096355+00:00"
 }
