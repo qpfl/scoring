@@ -479,6 +479,23 @@
       "team2": "SLS",
       "storylines": [
         {
+          "id": "pre_player_hot",
+          "category": "player",
+          "subjects": [
+            "S/T"
+          ],
+          "template": "Cam Ward has scored 20+ in 5 straight starts.",
+          "notability": 0.65,
+          "tags": [],
+          "check": {
+            "type": "player_points",
+            "team": "S/T",
+            "player": "Cam Ward",
+            "position": "QB",
+            "min": 20
+          }
+        },
+        {
           "id": "pre_opponent_scoring",
           "category": "team",
           "subjects": [
@@ -487,6 +504,16 @@
           ],
           "template": "{team:S/T} {has:S/T} averaged 76.5 against {team:SLS} in 11 meetings, 12.5 fewer than against everyone else.",
           "notability": 0.483,
+          "tags": []
+        },
+        {
+          "id": "pre_player_leader",
+          "category": "player",
+          "subjects": [
+            "S/T"
+          ],
+          "template": "Jahmyr Gibbs leads all QPFL RB starters this season with 314 points.",
+          "notability": 0.45,
           "tags": []
         },
         {
@@ -529,6 +556,69 @@
           "id": "pre_record_season",
           "category": "player",
           "subjects": [
+            "S/T"
+          ],
+          "template": "Minnesota Vikings is 5 points behind Pittsburgh Steelers (2020) for 2nd in single-season D/ST points, with 6.7 projected this week.",
+          "notability": 0.675,
+          "tags": [
+            "season",
+            "player-season-most-points-dst"
+          ],
+          "check": {
+            "type": "player_points",
+            "team": "S/T",
+            "player": "Minnesota Vikings",
+            "position": "D/ST",
+            "min": 5.0,
+            "over": true
+          }
+        },
+        {
+          "id": "pre_record_career",
+          "category": "player",
+          "subjects": [
+            "S/T"
+          ],
+          "template": "Jahmyr Gibbs is 24 points behind Josh Jacobs for 4th in career RB points, with 19.6 projected this week.",
+          "notability": 0.613,
+          "tags": [
+            "career",
+            "player-career-most-points-rb"
+          ],
+          "check": {
+            "type": "player_points",
+            "team": "S/T",
+            "player": "Jahmyr Gibbs",
+            "position": "RB",
+            "min": 24.0,
+            "over": true
+          }
+        },
+        {
+          "id": "pre_record_season",
+          "category": "player",
+          "subjects": [
+            "S/T"
+          ],
+          "template": "San Francisco 49ers is 2 points behind San Francisco 49ers (2024) for 5th in single-season OL points, with 1.6 projected this week.",
+          "notability": 0.6,
+          "tags": [
+            "season",
+            "player-season-most-points-ol"
+          ],
+          "check": {
+            "type": "player_points",
+            "team": "S/T",
+            "player": "San Francisco 49ers",
+            "position": "OL",
+            "min": 2.0,
+            "over": true
+          }
+        },
+        {
+          "id": "pre_record_season",
+          "category": "player",
+          "subjects": [
             "SLS"
           ],
           "template": "Detroit Lions is 1 point behind San Francisco 49ers (2024) for 5th in single-season OL points, with 1.6 projected this week.",
@@ -548,6 +638,39 @@
         }
       ],
       "milestones": [
+        {
+          "id": "pre_milestone_points",
+          "category": "player",
+          "subjects": [
+            "S/T"
+          ],
+          "template": "Jahmyr Gibbs needs 6 points for 1,000 career points as a QPFL starter.",
+          "notability": 0.475,
+          "tags": [],
+          "check": {
+            "type": "player_points",
+            "team": "S/T",
+            "player": "Jahmyr Gibbs",
+            "position": "RB",
+            "min": 6.0
+          }
+        },
+        {
+          "id": "pre_milestone_starts",
+          "category": "player",
+          "subjects": [
+            "S/T"
+          ],
+          "template": "Trey McBride is set for career start 50.",
+          "notability": 0.35,
+          "tags": [],
+          "check": {
+            "type": "player_start",
+            "team": "S/T",
+            "player": "Trey McBride",
+            "position": "TE"
+          }
+        },
         {
           "id": "pre_milestone_owner_games",
           "category": "team",
@@ -2160,5 +2283,5 @@
     "AST": "Anagh",
     "WJK": "Bill"
   },
-  "generated_at": "2026-12-22T18:24:54.141145+00:00"
+  "generated_at": "2026-12-22T18:58:51.836655+00:00"
 }
