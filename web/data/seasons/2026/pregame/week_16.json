@@ -1384,10 +1384,15 @@
             "AYP"
           ],
           "template": "T.J. Hockenson faces former team {team:AYP} (36 starts, 224 points there, 2020-2022). Averages 11.5 in 2 starts against them.",
-          "notability": 0.6,
+          "notability": 0.7,
           "tags": [
-            "bench"
-          ]
+            "starter"
+          ],
+          "check": {
+            "type": "win",
+            "team": "AST",
+            "expect": true
+          }
         }
       ],
       "records": [],
@@ -2155,5 +2160,5 @@
     "AST": "Anagh",
     "WJK": "Bill"
   },
-  "generated_at": "2026-12-22T17:01:42.308643+00:00"
+  "generated_at": "2026-12-22T18:24:54.141145+00:00"
 }
