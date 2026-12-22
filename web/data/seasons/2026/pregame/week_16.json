@@ -40,6 +40,22 @@
           "tags": []
         },
         {
+          "id": "pre_projection_closest",
+          "category": "team",
+          "subjects": [
+            "CGK",
+            "CWR"
+          ],
+          "template": "The closest projected game of the week: {team:CWR} by 0.5.",
+          "notability": 0.45,
+          "tags": [],
+          "check": {
+            "type": "win",
+            "team": "CWR",
+            "expect": true
+          }
+        },
+        {
           "id": "pre_player_leader",
           "category": "player",
           "subjects": [
@@ -505,6 +521,22 @@
           "template": "{team:S/T} {has:S/T} averaged 76.5 against {team:SLS} in 11 meetings, 12.5 fewer than against everyone else.",
           "notability": 0.483,
           "tags": []
+        },
+        {
+          "id": "pre_projection_widest",
+          "category": "team",
+          "subjects": [
+            "S/T",
+            "SLS"
+          ],
+          "template": "The week's biggest projected favorite: {team:S/T} by 8.9.",
+          "notability": 0.45,
+          "tags": [],
+          "check": {
+            "type": "win",
+            "team": "S/T",
+            "expect": true
+          }
         },
         {
           "id": "pre_player_leader",
@@ -2283,5 +2315,5 @@
     "AST": "Anagh",
     "WJK": "Bill"
   },
-  "generated_at": "2026-12-22T20:34:38.913459+00:00"
+  "generated_at": "2026-12-22T20:38:19.809492+00:00"
 }
