@@ -524,7 +524,29 @@
         }
       ],
       "revenge": [],
-      "records": [],
+      "records": [
+        {
+          "id": "pre_record_season",
+          "category": "player",
+          "subjects": [
+            "SLS"
+          ],
+          "template": "Detroit Lions is 1 point behind San Francisco 49ers (2024) for 5th in single-season OL points, with 1.6 projected this week.",
+          "notability": 0.6,
+          "tags": [
+            "season",
+            "player-season-most-points-ol"
+          ],
+          "check": {
+            "type": "player_points",
+            "team": "SLS",
+            "player": "Detroit Lions",
+            "position": "OL",
+            "min": 1.0,
+            "over": true
+          }
+        }
+      ],
       "milestones": [
         {
           "id": "pre_milestone_owner_games",
@@ -2133,5 +2155,5 @@
     "AST": "Anagh",
     "WJK": "Bill"
   },
-  "generated_at": "2026-12-22T15:32:52.096355+00:00"
+  "generated_at": "2026-12-22T16:34:27.374482+00:00"
 }
