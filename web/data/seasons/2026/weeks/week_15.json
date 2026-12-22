@@ -1,6 +1,6 @@
 {
   "week": 15,
-  "scored_at": "2026-12-22T07:19:36.552522+00:00",
+  "scored_at": "2026-12-22T12:56:27.917606+00:00",
   "teams": [
     {
       "name": "2 Billion Dollar Pitts",
@@ -2181,7 +2181,8 @@
           "nfl_is_home": true,
           "kickoff": "2026-12-22T01:15:00+00:00",
           "game_final": true,
-          "on_bye": false
+          "on_bye": false,
+          "unavailable_reason": "game_day_inactive"
         },
         {
           "name": "Eddy Pineiro",
@@ -9402,7 +9403,8 @@
             "nfl_is_home": true,
             "kickoff": "2026-12-22T01:15:00+00:00",
             "game_final": true,
-            "on_bye": false
+            "on_bye": false,
+            "unavailable_reason": "game_day_inactive"
           },
           {
             "name": "Eddy Pineiro",
