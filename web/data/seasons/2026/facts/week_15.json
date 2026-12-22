@@ -1,0 +1,1324 @@
+{
+  "season": 2026,
+  "week": 15,
+  "week_label": "Week 15",
+  "history_through": "2026 Week 14",
+  "headline": [
+    {
+      "id": "same_week_score_low",
+      "category": "league",
+      "subjects": [
+        "CWR"
+      ],
+      "template": "{team:CWR}'s 38 was the lowest Week 15 score in league history.",
+      "notability": 0.7,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "lineup_cost",
+      "category": "team",
+      "subjects": [
+        "WJK"
+      ],
+      "template": "{team:WJK} lost to {team:SLS} by 1 but would have won by starting the best lineup on the roster (108), the 6th time this season.",
+      "notability": 0.8,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "title_defense",
+      "category": "team",
+      "subjects": [
+        "CGK"
+      ],
+      "template": "Defending champion {team:CGK} {is:CGK} 12-3, the best start to a title defense in league history.",
+      "notability": 0.8,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "lineup_cost",
+      "category": "team",
+      "subjects": [
+        "AYP"
+      ],
+      "template": "{team:AYP} lost to {team:S/T} by 6 but would have won by starting the best lineup on the roster (83), the 3rd time this season.",
+      "notability": 0.7,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "lineup_cost",
+      "category": "team",
+      "subjects": [
+        "AST"
+      ],
+      "template": "{team:AST} lost to {team:J/J} by 4 but would have won by starting the best lineup on the roster (123), the 4th time this season.",
+      "notability": 0.64,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "points_against_high",
+      "category": "team",
+      "subjects": [
+        "J/J"
+      ],
+      "template": "Opponents have scored 1,535 points against {team:J/J} through 15 games, the most through 15 games in league history.",
+      "notability": 0.6,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "same_week_record",
+      "category": "team",
+      "subjects": [
+        "WJK"
+      ],
+      "template": "{team:WJK} {has:WJK} never won a Week 15 game (0-5).",
+      "notability": 0.6,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "owner_passed_points",
+      "category": "team",
+      "subjects": [
+        "J/J"
+      ],
+      "template": "Joe W. passed Arnav for 4th place on the all-time career points list.",
+      "notability": 0.588,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "same_week_score_high",
+      "category": "league",
+      "subjects": [
+        "CGK"
+      ],
+      "template": "{team:CGK}'s 140 was the 2nd-highest Week 15 score in league history.",
+      "notability": 0.462,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "player_swing",
+      "category": "player",
+      "subjects": [
+        "SLS",
+        "WJK"
+      ],
+      "template": "{team:SLS} beat {team:WJK} by 1; without Joe Burrow's 20 points it would have been a loss.",
+      "notability": 0.508,
+      "tags": [
+        "regular"
+      ]
+    }
+  ],
+  "more": [
+    {
+      "id": "h2h_drought",
+      "category": "team",
+      "subjects": [
+        "RPA",
+        "CWR"
+      ],
+      "template": "{team:RPA} beat {team:CWR} for the first time since Week 3, 2024 (series: 5-4).",
+      "notability": 0.55,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "schedule_luck_easy",
+      "category": "team",
+      "subjects": [
+        "CWR"
+      ],
+      "template": "Opponents have scored a combined 203.6 points below their season averages against {team:CWR} through 15 games, the most in league history.",
+      "notability": 0.55,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "schedule_luck_tough",
+      "category": "team",
+      "subjects": [
+        "J/J"
+      ],
+      "template": "Opponents have scored a combined 207.3 points above their season averages against {team:J/J} through 15 games, the most in league history.",
+      "notability": 0.55,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "team_score_high",
+      "category": "team",
+      "subjects": [
+        "CGK"
+      ],
+      "template": "{team:CGK}'s 140 was the 2nd-most points in franchise history and the most since Week 15, 2025.",
+      "notability": 0.528,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "team_score_low",
+      "category": "team",
+      "subjects": [
+        "CWR"
+      ],
+      "template": "{team:CWR}'s 38 was the 2nd-fewest points in franchise history.",
+      "notability": 0.528,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "playoff_clinched",
+      "category": "team",
+      "subjects": [
+        "SLS"
+      ],
+      "template": "{team:SLS} clinched a playoff spot.",
+      "notability": 0.5,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "pace_high",
+      "category": "team",
+      "subjects": [
+        "CGK"
+      ],
+      "template": "{team:CGK} {has:CGK} scored 1,509 points through 15 games, the 2nd-most through 15 games in league history.",
+      "notability": 0.495,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "h2h_lead",
+      "category": "team",
+      "subjects": [
+        "S/T",
+        "AYP"
+      ],
+      "template": "{team:S/T} beat {team:AYP} to break a tie in the all-time series and take a 7-6 lead.",
+      "notability": 0.45,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "player_swing",
+      "category": "player",
+      "subjects": [
+        "J/J",
+        "AST"
+      ],
+      "template": "{team:J/J} beat {team:AST} by 4; without Jordan Love's 30 points it would have been a loss.",
+      "notability": 0.383,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "pace_high",
+      "category": "team",
+      "subjects": [
+        "S/T"
+      ],
+      "template": "{team:S/T} {has:S/T} scored 1,500 points through 15 games, the 3rd-most through 15 games in league history.",
+      "notability": 0.388,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "scorigami_week",
+      "category": "league",
+      "subjects": [],
+      "template": "Every game was a scorigami (119-115, 68-62, 140-86, 74-38 and 98-97), first-time finals that take the league to 493 unique final scores.",
+      "notability": 0.3,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "team_score_high",
+      "category": "team",
+      "subjects": [
+        "AST"
+      ],
+      "template": "{team:AST}'s 115 was tied for the 4th-most points in franchise history and the most since Week 8, 2024.",
+      "notability": 0.348,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "player_swing",
+      "category": "player",
+      "subjects": [
+        "S/T",
+        "AYP"
+      ],
+      "template": "{team:S/T} beat {team:AYP} by 6; without Jahmyr Gibbs's 26 points it would have been a loss.",
+      "notability": 0.3,
+      "tags": [
+        "regular"
+      ]
+    }
+  ],
+  "all": [
+    {
+      "id": "same_week_score_low",
+      "category": "league",
+      "subjects": [
+        "CWR"
+      ],
+      "template": "{team:CWR}'s 38 was the lowest Week 15 score in league history.",
+      "notability": 0.7,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "lineup_cost",
+      "category": "team",
+      "subjects": [
+        "WJK"
+      ],
+      "template": "{team:WJK} lost to {team:SLS} by 1 but would have won by starting the best lineup on the roster (108), the 6th time this season.",
+      "notability": 0.8,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "title_defense",
+      "category": "team",
+      "subjects": [
+        "CGK"
+      ],
+      "template": "Defending champion {team:CGK} {is:CGK} 12-3, the best start to a title defense in league history.",
+      "notability": 0.8,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "lineup_cost",
+      "category": "team",
+      "subjects": [
+        "AYP"
+      ],
+      "template": "{team:AYP} lost to {team:S/T} by 6 but would have won by starting the best lineup on the roster (83), the 3rd time this season.",
+      "notability": 0.7,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "lineup_cost",
+      "category": "team",
+      "subjects": [
+        "AST"
+      ],
+      "template": "{team:AST} lost to {team:J/J} by 4 but would have won by starting the best lineup on the roster (123), the 4th time this season.",
+      "notability": 0.64,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "points_against_high",
+      "category": "team",
+      "subjects": [
+        "J/J"
+      ],
+      "template": "Opponents have scored 1,535 points against {team:J/J} through 15 games, the most through 15 games in league history.",
+      "notability": 0.6,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "same_week_record",
+      "category": "team",
+      "subjects": [
+        "WJK"
+      ],
+      "template": "{team:WJK} {has:WJK} never won a Week 15 game (0-5).",
+      "notability": 0.6,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "owner_passed_points",
+      "category": "team",
+      "subjects": [
+        "J/J"
+      ],
+      "template": "Joe W. passed Arnav for 4th place on the all-time career points list.",
+      "notability": 0.588,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "same_week_score_high",
+      "category": "league",
+      "subjects": [
+        "CGK"
+      ],
+      "template": "{team:CGK}'s 140 was the 2nd-highest Week 15 score in league history.",
+      "notability": 0.462,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "player_swing",
+      "category": "player",
+      "subjects": [
+        "SLS",
+        "WJK"
+      ],
+      "template": "{team:SLS} beat {team:WJK} by 1; without Joe Burrow's 20 points it would have been a loss.",
+      "notability": 0.508,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "h2h_drought",
+      "category": "team",
+      "subjects": [
+        "RPA",
+        "CWR"
+      ],
+      "template": "{team:RPA} beat {team:CWR} for the first time since Week 3, 2024 (series: 5-4).",
+      "notability": 0.55,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "schedule_luck_easy",
+      "category": "team",
+      "subjects": [
+        "CWR"
+      ],
+      "template": "Opponents have scored a combined 203.6 points below their season averages against {team:CWR} through 15 games, the most in league history.",
+      "notability": 0.55,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "schedule_luck_tough",
+      "category": "team",
+      "subjects": [
+        "J/J"
+      ],
+      "template": "Opponents have scored a combined 207.3 points above their season averages against {team:J/J} through 15 games, the most in league history.",
+      "notability": 0.55,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "team_score_high",
+      "category": "team",
+      "subjects": [
+        "CGK"
+      ],
+      "template": "{team:CGK}'s 140 was the 2nd-most points in franchise history and the most since Week 15, 2025.",
+      "notability": 0.528,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "team_score_low",
+      "category": "team",
+      "subjects": [
+        "CWR"
+      ],
+      "template": "{team:CWR}'s 38 was the 2nd-fewest points in franchise history.",
+      "notability": 0.528,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "playoff_clinched",
+      "category": "team",
+      "subjects": [
+        "CWR"
+      ],
+      "template": "{team:CWR} clinched a playoff spot.",
+      "notability": 0.5,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "playoff_clinched",
+      "category": "team",
+      "subjects": [
+        "SLS"
+      ],
+      "template": "{team:SLS} clinched a playoff spot.",
+      "notability": 0.5,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "pace_high",
+      "category": "team",
+      "subjects": [
+        "CGK"
+      ],
+      "template": "{team:CGK} {has:CGK} scored 1,509 points through 15 games, the 2nd-most through 15 games in league history.",
+      "notability": 0.495,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "h2h_lead",
+      "category": "team",
+      "subjects": [
+        "S/T",
+        "AYP"
+      ],
+      "template": "{team:S/T} beat {team:AYP} to break a tie in the all-time series and take a 7-6 lead.",
+      "notability": 0.45,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "player_swing",
+      "category": "player",
+      "subjects": [
+        "J/J",
+        "AST"
+      ],
+      "template": "{team:J/J} beat {team:AST} by 4; without Jordan Love's 30 points it would have been a loss.",
+      "notability": 0.383,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "h2h_even",
+      "category": "team",
+      "subjects": [
+        "J/J",
+        "AST"
+      ],
+      "template": "{team:J/J} beat {team:AST} to even the all-time series at 3-3.",
+      "notability": 0.4,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "pace_high",
+      "category": "team",
+      "subjects": [
+        "S/T"
+      ],
+      "template": "{team:S/T} {has:S/T} scored 1,500 points through 15 games, the 3rd-most through 15 games in league history.",
+      "notability": 0.388,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "scorigami_week",
+      "category": "league",
+      "subjects": [],
+      "template": "Every game was a scorigami (119-115, 68-62, 140-86, 74-38 and 98-97), first-time finals that take the league to 493 unique final scores.",
+      "notability": 0.3,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "team_score_high",
+      "category": "team",
+      "subjects": [
+        "AST"
+      ],
+      "template": "{team:AST}'s 115 was tied for the 4th-most points in franchise history and the most since Week 8, 2024.",
+      "notability": 0.348,
+      "tags": [
+        "regular"
+      ]
+    },
+    {
+      "id": "player_swing",
+      "category": "player",
+      "subjects": [
+        "S/T",
+        "AYP"
+      ],
+      "template": "{team:S/T} beat {team:AYP} by 6; without Jahmyr Gibbs's 26 points it would have been a loss.",
+      "notability": 0.3,
+      "tags": [
+        "regular"
+      ]
+    }
+  ],
+  "recaps": [
+    {
+      "team1": "CGK",
+      "team2": "GSA",
+      "notes": [
+        {
+          "id": "title_defense",
+          "category": "team",
+          "subjects": [
+            "CGK"
+          ],
+          "template": "Defending champion {team:CGK} {is:CGK} 12-3, the best start to a title defense in league history.",
+          "notability": 0.8,
+          "tags": [
+            "regular"
+          ]
+        },
+        {
+          "id": "recap_series_blowout",
+          "category": "team",
+          "subjects": [
+            "CGK",
+            "GSA"
+          ],
+          "template": "The 54-point margin was the largest in 16 meetings between them.",
+          "notability": 0.55,
+          "tags": []
+        },
+        {
+          "id": "team_score_high",
+          "category": "team",
+          "subjects": [
+            "CGK"
+          ],
+          "template": "{team:CGK}'s 140 was the 2nd-most points in franchise history and the most since Week 15, 2025.",
+          "notability": 0.528,
+          "tags": [
+            "regular"
+          ]
+        },
+        {
+          "id": "pace_high",
+          "category": "team",
+          "subjects": [
+            "CGK"
+          ],
+          "template": "{team:CGK} {has:CGK} scored 1,509 points through 15 games, the 2nd-most through 15 games in league history.",
+          "notability": 0.495,
+          "tags": [
+            "regular"
+          ]
+        },
+        {
+          "id": "recap_series_streak",
+          "category": "team",
+          "subjects": [
+            "CGK",
+            "GSA"
+          ],
+          "template": "That's 3 straight for {team:CGK} against {team:GSA}.",
+          "notability": 0.47,
+          "tags": []
+        },
+        {
+          "id": "same_week_score_high",
+          "category": "league",
+          "subjects": [
+            "CGK"
+          ],
+          "template": "{team:CGK}'s 140 was the 2nd-highest Week 15 score in league history.",
+          "notability": 0.462,
+          "tags": [
+            "regular"
+          ]
+        },
+        {
+          "id": "recap_series_record",
+          "category": "team",
+          "subjects": [
+            "CGK",
+            "GSA"
+          ],
+          "template": "{team:CGK} leads the series 9-6-1 after 16 meetings.",
+          "notability": 0.4,
+          "tags": []
+        },
+        {
+          "id": "recap_series_highest_scoring",
+          "category": "team",
+          "subjects": [
+            "CGK",
+            "GSA"
+          ],
+          "template": "Their 226 combined points were the 2nd-highest-scoring meeting of 16.",
+          "notability": 0.4,
+          "tags": []
+        },
+        {
+          "id": "recap_projection_beat",
+          "category": "team",
+          "subjects": [
+            "CGK"
+          ],
+          "template": "{team:CGK} beat a 90-point projection by 50.",
+          "notability": 0.4,
+          "tags": []
+        },
+        {
+          "id": "recap_week_top",
+          "category": "team",
+          "subjects": [
+            "CGK"
+          ],
+          "template": "{team:CGK}'s 140 was the week's highest score.",
+          "notability": 0.4,
+          "tags": []
+        },
+        {
+          "id": "recap_top_player",
+          "category": "player",
+          "subjects": [
+            "CGK"
+          ],
+          "template": "Josh Allen (QB) led the game with 39 points for {team:CGK}.",
+          "notability": 0.35,
+          "tags": [
+            "Josh Allen"
+          ]
+        },
+        {
+          "id": "recap_bench_points",
+          "category": "team",
+          "subjects": [
+            "GSA"
+          ],
+          "template": "{team:GSA} left 33 points on the bench (best possible lineup: 119).",
+          "notability": 0.3,
+          "tags": []
+        },
+        {
+          "id": "recap_scorigami",
+          "category": "team",
+          "subjects": [
+            "CGK",
+            "GSA"
+          ],
+          "template": "Scorigami: the first 140-86 final in QPFL history.",
+          "notability": 0.3,
+          "tags": []
+        }
+      ]
+    },
+    {
+      "team1": "RPA",
+      "team2": "CWR",
+      "notes": [
+        {
+          "id": "same_week_score_low",
+          "category": "league",
+          "subjects": [
+            "CWR"
+          ],
+          "template": "{team:CWR}'s 38 was the lowest Week 15 score in league history.",
+          "notability": 0.7,
+          "tags": [
+            "regular"
+          ]
+        },
+        {
+          "id": "h2h_drought",
+          "category": "team",
+          "subjects": [
+            "RPA",
+            "CWR"
+          ],
+          "template": "{team:RPA} beat {team:CWR} for the first time since Week 3, 2024 (series: 5-4).",
+          "notability": 0.55,
+          "tags": [
+            "regular"
+          ]
+        },
+        {
+          "id": "schedule_luck_easy",
+          "category": "team",
+          "subjects": [
+            "CWR"
+          ],
+          "template": "Opponents have scored a combined 203.6 points below their season averages against {team:CWR} through 15 games, the most in league history.",
+          "notability": 0.55,
+          "tags": [
+            "regular"
+          ]
+        },
+        {
+          "id": "recap_series_blowout",
+          "category": "team",
+          "subjects": [
+            "RPA",
+            "CWR"
+          ],
+          "template": "The 36-point margin was the largest in 9 meetings between them.",
+          "notability": 0.55,
+          "tags": []
+        },
+        {
+          "id": "recap_upset",
+          "category": "team",
+          "subjects": [
+            "RPA",
+            "CWR"
+          ],
+          "template": "An upset: {team:RPA} won despite a projected 4-point deficit.",
+          "notability": 0.54,
+          "tags": []
+        },
+        {
+          "id": "team_score_low",
+          "category": "team",
+          "subjects": [
+            "CWR"
+          ],
+          "template": "{team:CWR}'s 38 was the 2nd-fewest points in franchise history.",
+          "notability": 0.528,
+          "tags": [
+            "regular"
+          ]
+        },
+        {
+          "id": "playoff_clinched",
+          "category": "team",
+          "subjects": [
+            "CWR"
+          ],
+          "template": "{team:CWR} clinched a playoff spot.",
+          "notability": 0.5,
+          "tags": [
+            "regular"
+          ]
+        },
+        {
+          "id": "recap_series_lowest_scoring",
+          "category": "team",
+          "subjects": [
+            "RPA",
+            "CWR"
+          ],
+          "template": "Their 112 combined points were the lowest-scoring meeting of 9.",
+          "notability": 0.4,
+          "tags": []
+        },
+        {
+          "id": "recap_week_bottom",
+          "category": "team",
+          "subjects": [
+            "CWR"
+          ],
+          "template": "{team:CWR}'s 38 was the week's lowest score.",
+          "notability": 0.4,
+          "tags": []
+        },
+        {
+          "id": "recap_top_player",
+          "category": "player",
+          "subjects": [
+            "RPA"
+          ],
+          "template": "Dak Prescott (QB) led the game with 27 points for {team:RPA}.",
+          "notability": 0.35,
+          "tags": [
+            "Dak Prescott"
+          ]
+        },
+        {
+          "id": "recap_bench_points",
+          "category": "team",
+          "subjects": [
+            "RPA"
+          ],
+          "template": "{team:RPA} left 28 points on the bench (best possible lineup: 102).",
+          "notability": 0.3,
+          "tags": []
+        },
+        {
+          "id": "recap_bench_points",
+          "category": "team",
+          "subjects": [
+            "CWR"
+          ],
+          "template": "{team:CWR} left 23 points on the bench (best possible lineup: 61).",
+          "notability": 0.3,
+          "tags": []
+        },
+        {
+          "id": "recap_scorigami",
+          "category": "team",
+          "subjects": [
+            "RPA",
+            "CWR"
+          ],
+          "template": "Scorigami: the first 74-38 final in QPFL history.",
+          "notability": 0.3,
+          "tags": []
+        }
+      ]
+    },
+    {
+      "team1": "SLS",
+      "team2": "WJK",
+      "notes": [
+        {
+          "id": "lineup_cost",
+          "category": "team",
+          "subjects": [
+            "WJK"
+          ],
+          "template": "{team:WJK} lost to {team:SLS} by 1 but would have won by starting the best lineup on the roster (108), the 6th time this season.",
+          "notability": 0.8,
+          "tags": [
+            "regular"
+          ]
+        },
+        {
+          "id": "recap_upset",
+          "category": "team",
+          "subjects": [
+            "SLS",
+            "WJK"
+          ],
+          "template": "An upset: {team:SLS} won despite a projected 11.3-point deficit.",
+          "notability": 0.613,
+          "tags": []
+        },
+        {
+          "id": "same_week_record",
+          "category": "team",
+          "subjects": [
+            "WJK"
+          ],
+          "template": "{team:WJK} {has:WJK} never won a Week 15 game (0-5).",
+          "notability": 0.6,
+          "tags": [
+            "regular"
+          ]
+        },
+        {
+          "id": "recap_league_close",
+          "category": "team",
+          "subjects": [
+            "SLS",
+            "WJK"
+          ],
+          "template": "Decided by 1 point, tied for the closest finish in league history.",
+          "notability": 0.55,
+          "tags": []
+        },
+        {
+          "id": "player_swing",
+          "category": "player",
+          "subjects": [
+            "SLS",
+            "WJK"
+          ],
+          "template": "{team:SLS} beat {team:WJK} by 1; without Joe Burrow's 20 points it would have been a loss.",
+          "notability": 0.508,
+          "tags": [
+            "regular"
+          ]
+        },
+        {
+          "id": "playoff_clinched",
+          "category": "team",
+          "subjects": [
+            "SLS"
+          ],
+          "template": "{team:SLS} clinched a playoff spot.",
+          "notability": 0.5,
+          "tags": [
+            "regular"
+          ]
+        },
+        {
+          "id": "recap_series_close",
+          "category": "team",
+          "subjects": [
+            "SLS",
+            "WJK"
+          ],
+          "template": "At 1 point, it was the closest of their 12 meetings.",
+          "notability": 0.5,
+          "tags": []
+        },
+        {
+          "id": "recap_series_record",
+          "category": "team",
+          "subjects": [
+            "SLS",
+            "WJK"
+          ],
+          "template": "{team:SLS} leads the series 9-3 after 12 meetings.",
+          "notability": 0.4,
+          "tags": []
+        },
+        {
+          "id": "recap_top_player",
+          "category": "player",
+          "subjects": [
+            "WJK"
+          ],
+          "template": "Brock Purdy (QB) led the game with 28 points for {team:WJK}.",
+          "notability": 0.35,
+          "tags": [
+            "Brock Purdy"
+          ]
+        },
+        {
+          "id": "recap_bench_points",
+          "category": "team",
+          "subjects": [
+            "SLS"
+          ],
+          "template": "{team:SLS} left 17 points on the bench (best possible lineup: 115).",
+          "notability": 0.3,
+          "tags": []
+        },
+        {
+          "id": "recap_scorigami",
+          "category": "team",
+          "subjects": [
+            "SLS",
+            "WJK"
+          ],
+          "template": "Scorigami: the first 98-97 final in QPFL history.",
+          "notability": 0.3,
+          "tags": []
+        }
+      ]
+    },
+    {
+      "team1": "S/T",
+      "team2": "AYP",
+      "notes": [
+        {
+          "id": "lineup_cost",
+          "category": "team",
+          "subjects": [
+            "AYP"
+          ],
+          "template": "{team:AYP} lost to {team:S/T} by 6 but would have won by starting the best lineup on the roster (83), the 3rd time this season.",
+          "notability": 0.7,
+          "tags": [
+            "regular"
+          ]
+        },
+        {
+          "id": "h2h_lead",
+          "category": "team",
+          "subjects": [
+            "S/T",
+            "AYP"
+          ],
+          "template": "{team:S/T} beat {team:AYP} to break a tie in the all-time series and take a 7-6 lead.",
+          "notability": 0.45,
+          "tags": [
+            "regular"
+          ]
+        },
+        {
+          "id": "recap_series_close",
+          "category": "team",
+          "subjects": [
+            "S/T",
+            "AYP"
+          ],
+          "template": "At 6 points, it was the 3rd-closest of their 13 meetings.",
+          "notability": 0.4,
+          "tags": []
+        },
+        {
+          "id": "recap_series_lowest_scoring",
+          "category": "team",
+          "subjects": [
+            "S/T",
+            "AYP"
+          ],
+          "template": "Their 130 combined points were the 2nd-lowest-scoring meeting of 13.",
+          "notability": 0.4,
+          "tags": []
+        },
+        {
+          "id": "pace_high",
+          "category": "team",
+          "subjects": [
+            "S/T"
+          ],
+          "template": "{team:S/T} {has:S/T} scored 1,500 points through 15 games, the 3rd-most through 15 games in league history.",
+          "notability": 0.388,
+          "tags": [
+            "regular"
+          ]
+        },
+        {
+          "id": "recap_top_player",
+          "category": "player",
+          "subjects": [
+            "S/T"
+          ],
+          "template": "Jahmyr Gibbs (RB) led the game with 26 points for {team:S/T}.",
+          "notability": 0.35,
+          "tags": [
+            "Jahmyr Gibbs"
+          ]
+        },
+        {
+          "id": "player_swing",
+          "category": "player",
+          "subjects": [
+            "S/T",
+            "AYP"
+          ],
+          "template": "{team:S/T} beat {team:AYP} by 6; without Jahmyr Gibbs's 26 points it would have been a loss.",
+          "notability": 0.3,
+          "tags": [
+            "regular"
+          ]
+        },
+        {
+          "id": "recap_bench_points",
+          "category": "team",
+          "subjects": [
+            "S/T"
+          ],
+          "template": "{team:S/T} left 18 points on the bench (best possible lineup: 86).",
+          "notability": 0.3,
+          "tags": []
+        },
+        {
+          "id": "recap_scorigami",
+          "category": "team",
+          "subjects": [
+            "S/T",
+            "AYP"
+          ],
+          "template": "Scorigami: the first 68-62 final in QPFL history.",
+          "notability": 0.3,
+          "tags": []
+        }
+      ]
+    },
+    {
+      "team1": "J/J",
+      "team2": "AST",
+      "notes": [
+        {
+          "id": "lineup_cost",
+          "category": "team",
+          "subjects": [
+            "AST"
+          ],
+          "template": "{team:AST} lost to {team:J/J} by 4 but would have won by starting the best lineup on the roster (123), the 4th time this season.",
+          "notability": 0.64,
+          "tags": [
+            "regular"
+          ]
+        },
+        {
+          "id": "points_against_high",
+          "category": "team",
+          "subjects": [
+            "J/J"
+          ],
+          "template": "Opponents have scored 1,535 points against {team:J/J} through 15 games, the most through 15 games in league history.",
+          "notability": 0.6,
+          "tags": [
+            "regular"
+          ]
+        },
+        {
+          "id": "owner_passed_points",
+          "category": "team",
+          "subjects": [
+            "J/J"
+          ],
+          "template": "Joe W. passed Arnav for 4th place on the all-time career points list.",
+          "notability": 0.588,
+          "tags": [
+            "regular"
+          ]
+        },
+        {
+          "id": "schedule_luck_tough",
+          "category": "team",
+          "subjects": [
+            "J/J"
+          ],
+          "template": "Opponents have scored a combined 207.3 points above their season averages against {team:J/J} through 15 games, the most in league history.",
+          "notability": 0.55,
+          "tags": [
+            "regular"
+          ]
+        },
+        {
+          "id": "recap_series_close",
+          "category": "team",
+          "subjects": [
+            "J/J",
+            "AST"
+          ],
+          "template": "At 4 points, it was the closest of their 6 meetings.",
+          "notability": 0.5,
+          "tags": []
+        },
+        {
+          "id": "recap_owner_best_score",
+          "category": "team",
+          "subjects": [
+            "J/J"
+          ],
+          "template": "119 was the 5th-best score of {team:J/J}'s 144 career games.",
+          "notability": 0.47,
+          "tags": []
+        },
+        {
+          "id": "h2h_even",
+          "category": "team",
+          "subjects": [
+            "J/J",
+            "AST"
+          ],
+          "template": "{team:J/J} beat {team:AST} to even the all-time series at 3-3.",
+          "notability": 0.4,
+          "tags": [
+            "regular"
+          ]
+        },
+        {
+          "id": "recap_series_highest_scoring",
+          "category": "team",
+          "subjects": [
+            "J/J",
+            "AST"
+          ],
+          "template": "Their 234 combined points were the highest-scoring meeting of 6.",
+          "notability": 0.4,
+          "tags": []
+        },
+        {
+          "id": "recap_projection_beat",
+          "category": "team",
+          "subjects": [
+            "J/J"
+          ],
+          "template": "{team:J/J} beat an 81.5-point projection by 37.5.",
+          "notability": 0.4,
+          "tags": []
+        },
+        {
+          "id": "recap_projection_beat",
+          "category": "team",
+          "subjects": [
+            "AST"
+          ],
+          "template": "{team:AST} beat an 81-point projection by 34.",
+          "notability": 0.4,
+          "tags": []
+        },
+        {
+          "id": "player_swing",
+          "category": "player",
+          "subjects": [
+            "J/J",
+            "AST"
+          ],
+          "template": "{team:J/J} beat {team:AST} by 4; without Jordan Love's 30 points it would have been a loss.",
+          "notability": 0.383,
+          "tags": [
+            "regular"
+          ]
+        },
+        {
+          "id": "recap_top_player",
+          "category": "player",
+          "subjects": [
+            "AST"
+          ],
+          "template": "Bryce Young (QB) led the game with 37 points for {team:AST}.",
+          "notability": 0.35,
+          "tags": [
+            "Bryce Young"
+          ]
+        },
+        {
+          "id": "team_score_high",
+          "category": "team",
+          "subjects": [
+            "AST"
+          ],
+          "template": "{team:AST}'s 115 was tied for the 4th-most points in franchise history and the most since Week 8, 2024.",
+          "notability": 0.348,
+          "tags": [
+            "regular"
+          ]
+        },
+        {
+          "id": "recap_scorigami",
+          "category": "team",
+          "subjects": [
+            "J/J",
+            "AST"
+          ],
+          "template": "Scorigami: the first 119-115 final in QPFL history.",
+          "notability": 0.3,
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "names": {
+    "GSA": "Griff",
+    "CGK": "Kaminska",
+    "RPA": "Ryan",
+    "S/T": "Spencer/Tim",
+    "CWR": "Redacted/Jack",
+    "J/J": "Joe/Joe",
+    "SLS": "Stephen",
+    "AYP": "Arnav",
+    "AST": "Anagh",
+    "WJK": "Bill"
+  },
+  "generated_at": "2026-12-22T07:19:45.882889+00:00"
+}
