@@ -507,22 +507,6 @@
           "tags": []
         },
         {
-          "id": "pre_projection_widest",
-          "category": "team",
-          "subjects": [
-            "S/T",
-            "SLS"
-          ],
-          "template": "The week's biggest projected favorite: {team:S/T} by 7.4.",
-          "notability": 0.45,
-          "tags": [],
-          "check": {
-            "type": "win",
-            "team": "S/T",
-            "expect": true
-          }
-        },
-        {
           "id": "pre_player_leader",
           "category": "player",
           "subjects": [
@@ -1530,6 +1514,22 @@
       "team2": "AYP",
       "storylines": [
         {
+          "id": "pre_projection_widest",
+          "category": "team",
+          "subjects": [
+            "AST",
+            "AYP"
+          ],
+          "template": "The week's biggest projected favorite: {team:AST} by 7.9.",
+          "notability": 0.45,
+          "tags": [],
+          "check": {
+            "type": "win",
+            "team": "AST",
+            "expect": true
+          }
+        },
+        {
           "id": "pre_scoring_ranks",
           "category": "team",
           "subjects": [
@@ -1598,7 +1598,29 @@
           }
         }
       ],
-      "records": [],
+      "records": [
+        {
+          "id": "pre_record_career",
+          "category": "player",
+          "subjects": [
+            "AYP"
+          ],
+          "template": "Baltimore Ravens is 5 points behind New Orleans Saints for 4th in career D/ST points, with 6.7 projected this week.",
+          "notability": 0.613,
+          "tags": [
+            "career",
+            "player-career-most-points-dst"
+          ],
+          "check": {
+            "type": "player_points",
+            "team": "AYP",
+            "player": "Baltimore Ravens",
+            "position": "D/ST",
+            "min": 5.0,
+            "over": true
+          }
+        }
+      ],
       "milestones": [
         {
           "id": "pre_milestone_owner_games",
@@ -1609,6 +1631,22 @@
           "template": "Anagh plays career game 50 this week.",
           "notability": 0.35,
           "tags": []
+        },
+        {
+          "id": "pre_milestone_starts",
+          "category": "player",
+          "subjects": [
+            "AYP"
+          ],
+          "template": "DeVonta Smith is set for career start 50.",
+          "notability": 0.35,
+          "tags": [],
+          "check": {
+            "type": "player_start",
+            "team": "AYP",
+            "player": "DeVonta Smith",
+            "position": "WR"
+          }
         }
       ],
       "series": {
@@ -2363,5 +2401,5 @@
     "AST": "Anagh",
     "WJK": "Bill"
   },
-  "generated_at": "2026-12-24T18:01:30.754484+00:00"
+  "generated_at": "2026-12-24T19:08:56.108922+00:00"
 }
