@@ -40,22 +40,6 @@
           "tags": []
         },
         {
-          "id": "pre_projection_closest",
-          "category": "team",
-          "subjects": [
-            "CGK",
-            "CWR"
-          ],
-          "template": "The closest projected game of the week: {team:CWR} by 0.5.",
-          "notability": 0.45,
-          "tags": [],
-          "check": {
-            "type": "win",
-            "team": "CWR",
-            "expect": true
-          }
-        },
-        {
           "id": "pre_player_leader",
           "category": "player",
           "subjects": [
@@ -1083,6 +1067,32 @@
           }
         },
         {
+          "id": "pre_projection_closest",
+          "category": "team",
+          "subjects": [
+            "WJK",
+            "RPA"
+          ],
+          "template": "The closest projected game of the week: {team:WJK} by 0.1.",
+          "notability": 0.45,
+          "tags": [],
+          "check": {
+            "type": "win",
+            "team": "WJK",
+            "expect": true
+          }
+        },
+        {
+          "id": "pre_player_leader",
+          "category": "player",
+          "subjects": [
+            "RPA"
+          ],
+          "template": "Jaxon Smith-Njigba leads all QPFL WR starters this season with 248 points.",
+          "notability": 0.45,
+          "tags": []
+        },
+        {
           "id": "pre_form_top_half",
           "category": "team",
           "subjects": [
@@ -1142,9 +1152,47 @@
             "min": 7.0,
             "over": true
           }
+        },
+        {
+          "id": "pre_record_thirties",
+          "category": "player",
+          "subjects": [
+            "RPA"
+          ],
+          "template": "A 30-point game would move Dak Prescott past Jalen Hurts for 4th in career 30-point games.",
+          "notability": 0.45,
+          "tags": [
+            "career",
+            "player-career-thirty-point-games"
+          ],
+          "check": {
+            "type": "player_points",
+            "team": "RPA",
+            "player": "Dak Prescott",
+            "position": "QB",
+            "min": 30
+          }
         }
       ],
-      "milestones": [],
+      "milestones": [
+        {
+          "id": "pre_milestone_points",
+          "category": "player",
+          "subjects": [
+            "RPA"
+          ],
+          "template": "Derrick Henry needs 12 points for 1,500 career points as a QPFL starter.",
+          "notability": 0.525,
+          "tags": [],
+          "check": {
+            "type": "player_points",
+            "team": "RPA",
+            "player": "Derrick Henry",
+            "position": "RB",
+            "min": 12.0
+          }
+        }
+      ],
       "series": {
         "games": 11,
         "wins": 6,
@@ -2315,5 +2363,5 @@
     "AST": "Anagh",
     "WJK": "Bill"
   },
-  "generated_at": "2026-12-24T16:40:29.896997+00:00"
+  "generated_at": "2026-12-24T18:01:30.754484+00:00"
 }
