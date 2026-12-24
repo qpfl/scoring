@@ -1,6 +1,6 @@
 {
   "week": 16,
-  "scored_at": "2026-12-23T21:04:05.390260+00:00",
+  "scored_at": "2026-12-24T02:12:01.430112+00:00",
   "teams": [
     {
       "name": "2 Billion Dollar Pitts",
@@ -1127,13 +1127,12 @@
           "position": "RB",
           "score": 0.0,
           "found": false,
-          "projected_points": 0.0,
+          "projected_points": 9.4,
           "nfl_opponent": "MIA",
           "nfl_is_home": false,
           "kickoff": "2026-12-27T18:00:00+00:00",
           "game_final": false,
-          "on_bye": false,
-          "unavailable_reason": "doubtful"
+          "on_bye": false
         },
         {
           "name": "Travis Hunter",
@@ -3192,12 +3191,13 @@
           "score": 0.0,
           "found": false,
           "starter": false,
-          "projected_points": 6.7,
+          "projected_points": 0.0,
           "nfl_opponent": "HOU",
           "nfl_is_home": true,
           "kickoff": "2026-12-25T01:15:00+00:00",
           "game_final": false,
-          "on_bye": false
+          "on_bye": false,
+          "unavailable_reason": "ir"
         },
         {
           "name": "Jaylen Warren",
@@ -4658,13 +4658,12 @@
             "position": "RB",
             "score": 0.0,
             "found": false,
-            "projected_points": 0.0,
+            "projected_points": 9.4,
             "nfl_opponent": "MIA",
             "nfl_is_home": false,
             "kickoff": "2026-12-27T18:00:00+00:00",
             "game_final": false,
-            "on_bye": false,
-            "unavailable_reason": "doubtful"
+            "on_bye": false
           },
           {
             "name": "Travis Hunter",
@@ -7128,12 +7127,13 @@
             "score": 0.0,
             "found": false,
             "starter": false,
-            "projected_points": 6.7,
+            "projected_points": 0.0,
             "nfl_opponent": "HOU",
             "nfl_is_home": true,
             "kickoff": "2026-12-25T01:15:00+00:00",
             "game_final": false,
-            "on_bye": false
+            "on_bye": false,
+            "unavailable_reason": "ir"
           },
           {
             "name": "Jaylen Warren",
