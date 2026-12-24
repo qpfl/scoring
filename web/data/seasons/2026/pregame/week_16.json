@@ -507,6 +507,22 @@
           "tags": []
         },
         {
+          "id": "pre_projection_widest",
+          "category": "team",
+          "subjects": [
+            "S/T",
+            "SLS"
+          ],
+          "template": "The week's biggest projected favorite: {team:S/T} by 8.2.",
+          "notability": 0.45,
+          "tags": [],
+          "check": {
+            "type": "win",
+            "team": "S/T",
+            "expect": true
+          }
+        },
+        {
           "id": "pre_player_leader",
           "category": "player",
           "subjects": [
@@ -1514,22 +1530,6 @@
       "team2": "AYP",
       "storylines": [
         {
-          "id": "pre_projection_widest",
-          "category": "team",
-          "subjects": [
-            "AST",
-            "AYP"
-          ],
-          "template": "The week's biggest projected favorite: {team:AST} by 7.9.",
-          "notability": 0.45,
-          "tags": [],
-          "check": {
-            "type": "win",
-            "team": "AST",
-            "expect": true
-          }
-        },
-        {
           "id": "pre_scoring_ranks",
           "category": "team",
           "subjects": [
@@ -2485,5 +2485,5 @@
     "AST": "Anagh",
     "WJK": "Bill"
   },
-  "generated_at": "2026-12-24T22:21:56.076040+00:00"
+  "generated_at": "2026-12-24T22:25:10.283027+00:00"
 }
