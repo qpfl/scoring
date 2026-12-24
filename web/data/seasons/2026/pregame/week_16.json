@@ -1983,6 +1983,23 @@
       "team2": "J/J",
       "storylines": [
         {
+          "id": "pre_player_hot",
+          "category": "player",
+          "subjects": [
+            "GSA"
+          ],
+          "template": "Caleb Williams has scored 20+ in 5 straight starts.",
+          "notability": 0.65,
+          "tags": [],
+          "check": {
+            "type": "player_points",
+            "team": "GSA",
+            "player": "Caleb Williams",
+            "position": "QB",
+            "min": 20
+          }
+        },
+        {
           "id": "pre_form_bottom_half",
           "category": "team",
           "subjects": [
@@ -1996,6 +2013,16 @@
             "team": "GSA",
             "expect": false
           }
+        },
+        {
+          "id": "pre_player_leader",
+          "category": "player",
+          "subjects": [
+            "GSA"
+          ],
+          "template": "George Kittle leads all QPFL TE starters this season with 134 points.",
+          "notability": 0.45,
+          "tags": []
         },
         {
           "id": "pre_series_closest",
@@ -2039,15 +2066,72 @@
             "GSA",
             "J/J"
           ],
-          "template": "Mike Gesicki faces former team {team:J/J} (15 starts, 80 points there, 2020-2022).",
+          "template": "Mike Gesicki faces former team {team:J/J} (15 starts, 80 points there, 2020-2022). On the bench for now.",
           "notability": 0.525,
           "tags": [
             "bench"
           ]
         }
       ],
-      "records": [],
-      "milestones": [],
+      "records": [
+        {
+          "id": "pre_record_season",
+          "category": "player",
+          "subjects": [
+            "GSA"
+          ],
+          "template": "San Francisco 49ers is 2 points behind Pittsburgh Steelers (2020) for 2nd in single-season D/ST points, with 6.7 projected this week.",
+          "notability": 0.675,
+          "tags": [
+            "season",
+            "player-season-most-points-dst"
+          ],
+          "check": {
+            "type": "player_points",
+            "team": "GSA",
+            "player": "San Francisco 49ers",
+            "position": "D/ST",
+            "min": 2.0,
+            "over": true
+          }
+        }
+      ],
+      "milestones": [
+        {
+          "id": "pre_milestone_points",
+          "category": "player",
+          "subjects": [
+            "GSA"
+          ],
+          "template": "George Kittle needs 3 points for 750 career points as a QPFL starter.",
+          "notability": 0.45,
+          "tags": [],
+          "check": {
+            "type": "player_points",
+            "team": "GSA",
+            "player": "George Kittle",
+            "position": "TE",
+            "min": 3.0
+          }
+        },
+        {
+          "id": "pre_milestone_points",
+          "category": "player",
+          "subjects": [
+            "GSA"
+          ],
+          "template": "San Francisco 49ers needs 6 points for 500 career points as a QPFL starter.",
+          "notability": 0.425,
+          "tags": [],
+          "check": {
+            "type": "player_points",
+            "team": "GSA",
+            "player": "San Francisco 49ers",
+            "position": "D/ST",
+            "min": 6.0
+          }
+        }
+      ],
       "series": {
         "games": 17,
         "wins": 11,
@@ -2401,5 +2485,5 @@
     "AST": "Anagh",
     "WJK": "Bill"
   },
-  "generated_at": "2026-12-24T21:01:05.346359+00:00"
+  "generated_at": "2026-12-24T22:21:56.076040+00:00"
 }
