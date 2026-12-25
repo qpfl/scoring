@@ -1,6 +1,6 @@
 {
   "week": 16,
-  "scored_at": "2026-12-25T16:43:05.048069+00:00",
+  "scored_at": "2026-12-25T21:06:33.542952+00:00",
   "teams": [
     {
       "name": "2 Billion Dollar Pitts",
@@ -365,12 +365,13 @@
           "position": "WR",
           "score": 0.0,
           "found": false,
-          "projected_points": 5.8,
+          "projected_points": 0.0,
           "nfl_opponent": "DEN",
           "nfl_is_home": false,
           "kickoff": "2026-12-25T21:30:00+00:00",
           "game_final": false,
-          "on_bye": false
+          "on_bye": false,
+          "unavailable_reason": "out"
         },
         {
           "name": "Dawson Knox",
@@ -390,7 +391,7 @@
       "avatar": "images/avatars/CGK/2026-w1.png",
       "projection_ready": true,
       "projected_total": 85.5,
-      "win_probability": 0.4455,
+      "win_probability": 0.8146,
       "starters_remaining": 10,
       "pregame_total": 85.5,
       "score_rank": 4
@@ -536,12 +537,13 @@
           "score": 0.0,
           "found": false,
           "starter": false,
-          "projected_points": 7.1,
+          "projected_points": 0.0,
           "nfl_opponent": "LV",
           "nfl_is_home": false,
           "kickoff": "2026-12-27T21:05:00+00:00",
           "game_final": false,
-          "on_bye": false
+          "on_bye": false,
+          "unavailable_reason": "out"
         },
         {
           "name": "Denzel Boston",
@@ -833,12 +835,13 @@
           "score": 0.0,
           "found": false,
           "starter": true,
-          "projected_points": 11.4,
+          "projected_points": 0.0,
           "nfl_opponent": "TB",
           "nfl_is_home": true,
           "kickoff": "2026-12-27T18:00:00+00:00",
           "game_final": false,
-          "on_bye": false
+          "on_bye": false,
+          "unavailable_reason": "out"
         },
         {
           "name": "Jonathan Taylor",
@@ -889,12 +892,13 @@
           "score": 0.0,
           "found": false,
           "starter": true,
-          "projected_points": 7.6,
+          "projected_points": 0.0,
           "nfl_opponent": "TB",
           "nfl_is_home": true,
           "kickoff": "2026-12-27T18:00:00+00:00",
           "game_final": false,
-          "on_bye": false
+          "on_bye": false,
+          "unavailable_reason": "out"
         },
         {
           "name": "Rome Odunze",
@@ -1178,9 +1182,9 @@
       "total_score": 9.0,
       "avatar": "images/avatars/CWR/2026-w1.png",
       "projection_ready": true,
-      "projected_total": 88.3,
-      "win_probability": 0.5545,
-      "starters_remaining": 8,
+      "projected_total": 68.2,
+      "win_probability": 0.1854,
+      "starters_remaining": 6,
       "pregame_total": 86.0,
       "score_rank": 1
     },
@@ -1246,7 +1250,7 @@
           "kickoff": "2026-12-27T18:00:00+00:00",
           "game_final": false,
           "on_bye": false,
-          "unavailable_reason": "doubtful"
+          "unavailable_reason": "out"
         },
         {
           "name": "Blake Corum",
@@ -1718,7 +1722,7 @@
           "score": 0.0,
           "found": false,
           "starter": false,
-          "projected_points": 0.0,
+          "projected_points": 5.4,
           "nfl_opponent": "CHI",
           "nfl_is_home": false,
           "kickoff": "2026-12-25T18:00:00+00:00",
@@ -2268,7 +2272,7 @@
           "score": 0.0,
           "found": false,
           "starter": true,
-          "projected_points": 2.2,
+          "projected_points": 2.3,
           "nfl_opponent": "IND",
           "nfl_is_home": false,
           "kickoff": "2026-12-26T21:30:00+00:00",
@@ -2347,10 +2351,10 @@
       ],
       "total_score": 0.0,
       "projection_ready": true,
-      "projected_total": 81.7,
-      "win_probability": 0.4979,
+      "projected_total": 81.9,
+      "win_probability": 0.5021,
       "starters_remaining": 9,
-      "pregame_total": 81.7,
+      "pregame_total": 81.9,
       "score_rank": 8
     },
     {
@@ -2540,7 +2544,7 @@
           "score": 0.0,
           "found": false,
           "starter": false,
-          "projected_points": 0.0,
+          "projected_points": 5.0,
           "nfl_opponent": "CHI",
           "nfl_is_home": false,
           "kickoff": "2026-12-25T18:00:00+00:00",
@@ -3150,7 +3154,7 @@
       "total_score": 0.0,
       "projection_ready": true,
       "projected_total": 81.8,
-      "win_probability": 0.5021,
+      "win_probability": 0.4979,
       "starters_remaining": 9,
       "pregame_total": 81.8,
       "score_rank": 9
@@ -3253,13 +3257,12 @@
           "score": 0.0,
           "found": false,
           "starter": false,
-          "projected_points": 0.0,
+          "projected_points": 8.3,
           "nfl_opponent": "NO",
           "nfl_is_home": false,
           "kickoff": "2026-12-27T18:00:00+00:00",
           "game_final": false,
-          "on_bye": false,
-          "unavailable_reason": "ir"
+          "on_bye": false
         },
         {
           "name": "Ja'Marr Chase",
@@ -4332,12 +4335,13 @@
             "position": "WR",
             "score": 0.0,
             "found": false,
-            "projected_points": 5.8,
+            "projected_points": 0.0,
             "nfl_opponent": "DEN",
             "nfl_is_home": false,
             "kickoff": "2026-12-25T21:30:00+00:00",
             "game_final": false,
-            "on_bye": false
+            "on_bye": false,
+            "unavailable_reason": "out"
           },
           {
             "name": "Dawson Knox",
@@ -4357,7 +4361,7 @@
         "avatar": "images/avatars/CGK/2026-w1.png",
         "projection_ready": true,
         "projected_total": 85.5,
-        "win_probability": 0.4455,
+        "win_probability": 0.8146,
         "starters_remaining": 10,
         "pregame_total": 85.5,
         "score_rank": 4
@@ -4417,12 +4421,13 @@
             "score": 0.0,
             "found": false,
             "starter": true,
-            "projected_points": 11.4,
+            "projected_points": 0.0,
             "nfl_opponent": "TB",
             "nfl_is_home": true,
             "kickoff": "2026-12-27T18:00:00+00:00",
             "game_final": false,
-            "on_bye": false
+            "on_bye": false,
+            "unavailable_reason": "out"
           },
           {
             "name": "Jonathan Taylor",
@@ -4473,12 +4478,13 @@
             "score": 0.0,
             "found": false,
             "starter": true,
-            "projected_points": 7.6,
+            "projected_points": 0.0,
             "nfl_opponent": "TB",
             "nfl_is_home": true,
             "kickoff": "2026-12-27T18:00:00+00:00",
             "game_final": false,
-            "on_bye": false
+            "on_bye": false,
+            "unavailable_reason": "out"
           },
           {
             "name": "Rome Odunze",
@@ -4762,9 +4768,9 @@
         "total_score": 9.0,
         "avatar": "images/avatars/CWR/2026-w1.png",
         "projection_ready": true,
-        "projected_total": 88.3,
-        "win_probability": 0.5545,
-        "starters_remaining": 8,
+        "projected_total": 68.2,
+        "win_probability": 0.1854,
+        "starters_remaining": 6,
         "pregame_total": 86.0,
         "score_rank": 1
       },
@@ -4915,12 +4921,13 @@
             "score": 0.0,
             "found": false,
             "starter": false,
-            "projected_points": 7.1,
+            "projected_points": 0.0,
             "nfl_opponent": "LV",
             "nfl_is_home": false,
             "kickoff": "2026-12-27T21:05:00+00:00",
             "game_final": false,
-            "on_bye": false
+            "on_bye": false,
+            "unavailable_reason": "out"
           },
           {
             "name": "Denzel Boston",
@@ -5219,7 +5226,7 @@
             "kickoff": "2026-12-27T18:00:00+00:00",
             "game_final": false,
             "on_bye": false,
-            "unavailable_reason": "doubtful"
+            "unavailable_reason": "out"
           },
           {
             "name": "Blake Corum",
@@ -5948,7 +5955,7 @@
         "total_score": 0.0,
         "projection_ready": true,
         "projected_total": 81.8,
-        "win_probability": 0.5021,
+        "win_probability": 0.4979,
         "starters_remaining": 9,
         "pregame_total": 81.8,
         "score_rank": 9
@@ -6246,7 +6253,7 @@
             "score": 0.0,
             "found": false,
             "starter": true,
-            "projected_points": 2.2,
+            "projected_points": 2.3,
             "nfl_opponent": "IND",
             "nfl_is_home": false,
             "kickoff": "2026-12-26T21:30:00+00:00",
@@ -6325,10 +6332,10 @@
         ],
         "total_score": 0.0,
         "projection_ready": true,
-        "projected_total": 81.7,
-        "win_probability": 0.4979,
+        "projected_total": 81.9,
+        "win_probability": 0.5021,
         "starters_remaining": 9,
-        "pregame_total": 81.7,
+        "pregame_total": 81.9,
         "score_rank": 8
       },
       "bracket": "mid_bowl",
@@ -6477,7 +6484,7 @@
             "score": 0.0,
             "found": false,
             "starter": false,
-            "projected_points": 0.0,
+            "projected_points": 5.4,
             "nfl_opponent": "CHI",
             "nfl_is_home": false,
             "kickoff": "2026-12-25T18:00:00+00:00",
@@ -7248,13 +7255,12 @@
             "score": 0.0,
             "found": false,
             "starter": false,
-            "projected_points": 0.0,
+            "projected_points": 8.3,
             "nfl_opponent": "NO",
             "nfl_is_home": false,
             "kickoff": "2026-12-27T18:00:00+00:00",
             "game_final": false,
-            "on_bye": false,
-            "unavailable_reason": "ir"
+            "on_bye": false
           },
           {
             "name": "Ja'Marr Chase",
@@ -7736,7 +7742,7 @@
             "score": 0.0,
             "found": false,
             "starter": false,
-            "projected_points": 0.0,
+            "projected_points": 5.0,
             "nfl_opponent": "CHI",
             "nfl_is_home": false,
             "kickoff": "2026-12-25T18:00:00+00:00",

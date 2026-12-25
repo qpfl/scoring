@@ -1073,12 +1073,12 @@
             "WJK",
             "RPA"
           ],
-          "template": "The closest projected game of the week: {team:WJK} by 0.1.",
+          "template": "The closest projected game of the week: {team:RPA} by 0.1.",
           "notability": 0.45,
           "tags": [],
           "check": {
             "type": "win",
-            "team": "WJK",
+            "team": "RPA",
             "expect": true
           }
         },
@@ -2485,5 +2485,5 @@
     "AST": "Anagh",
     "WJK": "Bill"
   },
-  "generated_at": "2026-12-25T16:43:13.955549+00:00"
+  "generated_at": "2026-12-25T21:06:43.969867+00:00"
 }
