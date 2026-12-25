@@ -1,6 +1,6 @@
 {
   "week": 16,
-  "scored_at": "2026-12-25T02:07:29.564155+00:00",
+  "scored_at": "2026-12-25T12:33:28.131837+00:00",
   "teams": [
     {
       "name": "2 Billion Dollar Pitts",
@@ -390,10 +390,10 @@
       "avatar": "images/avatars/CGK/2026-w1.png",
       "projection_ready": true,
       "projected_total": 85.5,
-      "win_probability": 0.4903,
+      "win_probability": 0.4455,
       "starters_remaining": 10,
       "pregame_total": 85.5,
-      "score_rank": 1
+      "score_rank": 4
     },
     {
       "name": "Drunk Darts Don't Count",
@@ -752,7 +752,7 @@
           "nfl_opponent": "PHI",
           "nfl_is_home": false,
           "kickoff": "2026-12-25T01:15:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false,
           "unavailable_reason": "ir"
         },
@@ -776,7 +776,7 @@
       "win_probability": 0.6626,
       "starters_remaining": 10,
       "pregame_total": 88.1,
-      "score_rank": 2
+      "score_rank": 5
     },
     {
       "name": "Ladds with Little Johnsons",
@@ -998,15 +998,20 @@
           "name": "Ka'imi Fairbairn",
           "nfl_team": "HOU",
           "position": "K",
-          "score": 0.0,
-          "found": false,
+          "score": 3.0,
+          "found": true,
           "starter": false,
           "projected_points": 8.0,
           "nfl_opponent": "PHI",
           "nfl_is_home": false,
           "kickoff": "2026-12-25T01:15:00+00:00",
-          "game_final": false,
-          "on_bye": false
+          "game_final": true,
+          "on_bye": false,
+          "breakdown": {
+            "pat_made": 2,
+            "fg_40_49": 3,
+            "fg_missed": -2
+          }
         },
         {
           "name": "Cam Little",
@@ -1026,29 +1031,37 @@
           "name": "Houston Texans",
           "nfl_team": "HOU",
           "position": "D/ST",
-          "score": 0.0,
-          "found": false,
+          "score": 9.0,
+          "found": true,
           "starter": true,
           "projected_points": 6.7,
           "nfl_opponent": "PHI",
           "nfl_is_home": false,
           "kickoff": "2026-12-25T01:15:00+00:00",
-          "game_final": false,
-          "on_bye": false
+          "game_final": true,
+          "on_bye": false,
+          "breakdown": {
+            "points_allowed": 4,
+            "fumble_recoveries": 2,
+            "sacks": 3
+          }
         },
         {
           "name": "Philadelphia Eagles",
           "nfl_team": "PHI",
           "position": "D/ST",
-          "score": 0.0,
-          "found": false,
+          "score": 2.0,
+          "found": true,
           "starter": false,
           "projected_points": 6.7,
           "nfl_opponent": "HOU",
           "nfl_is_home": true,
           "kickoff": "2026-12-25T01:15:00+00:00",
-          "game_final": false,
-          "on_bye": false
+          "game_final": true,
+          "on_bye": false,
+          "breakdown": {
+            "points_allowed": 2
+          }
         },
         {
           "name": "Kyle Shanahan",
@@ -1071,7 +1084,7 @@
           "score": 0.0,
           "found": false,
           "starter": false,
-          "projected_points": 1.8,
+          "projected_points": 1.9,
           "nfl_opponent": "GB",
           "nfl_is_home": true,
           "kickoff": "2026-12-25T18:00:00+00:00",
@@ -1162,14 +1175,14 @@
           "on_bye": false
         }
       ],
-      "total_score": 0.0,
+      "total_score": 9.0,
       "avatar": "images/avatars/CWR/2026-w1.png",
       "projection_ready": true,
-      "projected_total": 86.0,
-      "win_probability": 0.5097,
-      "starters_remaining": 9,
+      "projected_total": 88.3,
+      "win_probability": 0.5545,
+      "starters_remaining": 8,
       "pregame_total": 86.0,
-      "score_rank": 3
+      "score_rank": 1
     },
     {
       "name": "Burrow my Dicker in my Strange Nabers til it Hurts",
@@ -1216,7 +1229,7 @@
           "nfl_opponent": "HOU",
           "nfl_is_home": true,
           "kickoff": "2026-12-25T01:15:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false,
           "unavailable_reason": "ir"
         },
@@ -1296,13 +1309,13 @@
           "nfl_team": "HOU",
           "position": "WR",
           "score": 0.0,
-          "found": false,
+          "found": true,
           "starter": false,
           "projected_points": 7.1,
           "nfl_opponent": "PHI",
           "nfl_is_home": false,
           "kickoff": "2026-12-25T01:15:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false
         },
         {
@@ -1535,12 +1548,12 @@
           "nfl_team": "HOU",
           "position": "TE",
           "score": 0.0,
-          "found": false,
+          "found": true,
           "projected_points": 5.6,
           "nfl_opponent": "PHI",
           "nfl_is_home": false,
           "kickoff": "2026-12-25T01:15:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false
         },
         {
@@ -1564,7 +1577,7 @@
       "win_probability": 0.3374,
       "starters_remaining": 10,
       "pregame_total": 79.9,
-      "score_rank": 4
+      "score_rank": 6
     },
     {
       "name": "If You Ain't First You're Last",
@@ -1745,15 +1758,18 @@
           "name": "Dallas Goedert",
           "nfl_team": "PHI",
           "position": "TE",
-          "score": 0.0,
-          "found": false,
+          "score": 3.0,
+          "found": true,
           "starter": false,
           "projected_points": 5.0,
           "nfl_opponent": "HOU",
           "nfl_is_home": true,
           "kickoff": "2026-12-25T01:15:00+00:00",
-          "game_final": false,
-          "on_bye": false
+          "game_final": true,
+          "on_bye": false,
+          "breakdown": {
+            "receiving_yards": 3
+          }
         },
         {
           "name": "Juwan Johnson",
@@ -1954,10 +1970,10 @@
       "avatar": "images/avatars/AST/2026-w0.png",
       "projection_ready": true,
       "projected_total": 80.2,
-      "win_probability": 0.6597,
+      "win_probability": 0.7415,
       "starters_remaining": 10,
       "pregame_total": 80.2,
-      "score_rank": 5
+      "score_rank": 7
     },
     {
       "name": "OmaRyan it's So Big",
@@ -2238,7 +2254,7 @@
           "score": 0.0,
           "found": false,
           "starter": false,
-          "projected_points": -0.8,
+          "projected_points": -0.9,
           "nfl_opponent": "CHI",
           "nfl_is_home": false,
           "kickoff": "2026-12-25T18:00:00+00:00",
@@ -2335,7 +2351,7 @@
       "win_probability": 0.4979,
       "starters_remaining": 9,
       "pregame_total": 81.7,
-      "score_rank": 6
+      "score_rank": 8
     },
     {
       "name": "Sydney Sweeney has Great Jean(ty)s",
@@ -2374,15 +2390,20 @@
           "name": "C.J. Stroud",
           "nfl_team": "HOU",
           "position": "QB",
-          "score": 0.0,
-          "found": false,
+          "score": 17.0,
+          "found": true,
           "starter": false,
           "projected_points": 18.1,
           "nfl_opponent": "PHI",
           "nfl_is_home": false,
           "kickoff": "2026-12-25T01:15:00+00:00",
-          "game_final": false,
-          "on_bye": false
+          "game_final": true,
+          "on_bye": false,
+          "breakdown": {
+            "passing_yards": 4,
+            "rushing_yards": 1,
+            "touchdowns": 12
+          }
         },
         {
           "name": "Ashton Jeanty",
@@ -2588,15 +2609,18 @@
           "name": "DeMeco Ryans",
           "nfl_team": "HOU",
           "position": "HC",
-          "score": 0.0,
-          "found": false,
+          "score": 2,
+          "found": true,
           "starter": true,
           "projected_points": 2.1,
           "nfl_opponent": "PHI",
           "nfl_is_home": false,
           "kickoff": "2026-12-25T01:15:00+00:00",
-          "game_final": false,
-          "on_bye": false
+          "game_final": true,
+          "on_bye": false,
+          "breakdown": {
+            "win_margin_<10": 2
+          }
         },
         {
           "name": "Mike McCarthy",
@@ -2687,14 +2711,18 @@
           "name": "Woody Marks",
           "nfl_team": "HOU",
           "position": "RB",
-          "score": 0.0,
-          "found": false,
+          "score": 7.0,
+          "found": true,
           "projected_points": 9.3,
           "nfl_opponent": "PHI",
           "nfl_is_home": false,
           "kickoff": "2026-12-25T01:15:00+00:00",
-          "game_final": false,
-          "on_bye": false
+          "game_final": true,
+          "on_bye": false,
+          "breakdown": {
+            "rushing_yards": 6,
+            "receiving_yards": 1
+          }
         },
         {
           "name": "Jaylin Noel",
@@ -2706,7 +2734,7 @@
           "nfl_opponent": "PHI",
           "nfl_is_home": false,
           "kickoff": "2026-12-25T01:15:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false,
           "unavailable_reason": "ir"
         },
@@ -2724,13 +2752,13 @@
           "on_bye": false
         }
       ],
-      "total_score": 0.0,
+      "total_score": 2.0,
       "projection_ready": true,
-      "projected_total": 84.6,
-      "win_probability": 0.4426,
-      "starters_remaining": 10,
+      "projected_total": 84.5,
+      "win_probability": 0.4403,
+      "starters_remaining": 9,
       "pregame_total": 84.6,
-      "score_rank": 7
+      "score_rank": 3
     },
     {
       "name": "Austin Bowers",
@@ -3049,15 +3077,19 @@
           "name": "Houston Texans",
           "nfl_team": "HOU",
           "position": "OL",
-          "score": 0.0,
-          "found": false,
+          "score": 3.0,
+          "found": true,
           "starter": false,
           "projected_points": 1.6,
           "nfl_opponent": "PHI",
           "nfl_is_home": false,
           "kickoff": "2026-12-25T01:15:00+00:00",
-          "game_final": false,
-          "on_bye": false
+          "game_final": true,
+          "on_bye": false,
+          "breakdown": {
+            "passing_yards": 1,
+            "rushing_yards": 2
+          }
         }
       ],
       "taxi_squad": [
@@ -3121,7 +3153,7 @@
       "win_probability": 0.5021,
       "starters_remaining": 9,
       "pregame_total": 81.8,
-      "score_rank": 8
+      "score_rank": 9
     },
     {
       "name": "There is no Warren Ba Sing Se",
@@ -3196,7 +3228,7 @@
           "nfl_opponent": "HOU",
           "nfl_is_home": true,
           "kickoff": "2026-12-25T01:15:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false,
           "unavailable_reason": "ir"
         },
@@ -3290,15 +3322,19 @@
           "name": "Marvin Harrison Jr.",
           "nfl_team": "HOU",
           "position": "WR",
-          "score": 0.0,
-          "found": false,
+          "score": 12.0,
+          "found": true,
           "starter": false,
           "projected_points": 5.0,
           "nfl_opponent": "PHI",
           "nfl_is_home": false,
           "kickoff": "2026-12-25T01:15:00+00:00",
-          "game_final": false,
-          "on_bye": false
+          "game_final": true,
+          "on_bye": false,
+          "breakdown": {
+            "receiving_yards": 6,
+            "touchdowns": 6
+          }
         },
         {
           "name": "George Kittle",
@@ -3513,10 +3549,10 @@
       "avatar": "images/avatars/GSA/2026-w10.png",
       "projection_ready": true,
       "projected_total": 87.3,
-      "win_probability": 0.5574,
+      "win_probability": 0.5597,
       "starters_remaining": 10,
       "pregame_total": 87.3,
-      "score_rank": 9
+      "score_rank": 10
     },
     {
       "name": "Tuten my a**hole",
@@ -3642,15 +3678,18 @@
           "name": "DeVonta Smith",
           "nfl_team": "PHI",
           "position": "WR",
-          "score": 0.0,
-          "found": false,
+          "score": 4.0,
+          "found": true,
           "starter": true,
           "projected_points": 8.3,
           "nfl_opponent": "HOU",
           "nfl_is_home": true,
           "kickoff": "2026-12-25T01:15:00+00:00",
-          "game_final": false,
-          "on_bye": false
+          "game_final": true,
+          "on_bye": false,
+          "breakdown": {
+            "receiving_yards": 4
+          }
         },
         {
           "name": "Emeka Egbuka",
@@ -3670,15 +3709,18 @@
           "name": "Makai Lemon",
           "nfl_team": "PHI",
           "position": "WR",
-          "score": 0.0,
-          "found": false,
+          "score": 3.0,
+          "found": true,
           "starter": false,
           "projected_points": 4.8,
           "nfl_opponent": "HOU",
           "nfl_is_home": true,
           "kickoff": "2026-12-25T01:15:00+00:00",
-          "game_final": false,
-          "on_bye": false
+          "game_final": true,
+          "on_bye": false,
+          "breakdown": {
+            "receiving_yards": 3
+          }
         },
         {
           "name": "Germie Bernard",
@@ -3727,13 +3769,13 @@
           "nfl_team": "PHI",
           "position": "TE",
           "score": 0.0,
-          "found": false,
+          "found": true,
           "starter": false,
           "projected_points": 3.7,
           "nfl_opponent": "HOU",
           "nfl_is_home": true,
           "kickoff": "2026-12-25T01:15:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false
         },
         {
@@ -3796,15 +3838,18 @@
           "name": "Nick Sirianni",
           "nfl_team": "PHI",
           "position": "HC",
-          "score": 0.0,
-          "found": false,
+          "score": -1,
+          "found": true,
           "starter": false,
           "projected_points": -1.1,
           "nfl_opponent": "HOU",
           "nfl_is_home": true,
           "kickoff": "2026-12-25T01:15:00+00:00",
-          "game_final": false,
-          "on_bye": false
+          "game_final": true,
+          "on_bye": false,
+          "breakdown": {
+            "loss_margin_<10": -1
+          }
         },
         {
           "name": "Liam Coen",
@@ -3825,14 +3870,19 @@
           "nfl_team": "PHI",
           "position": "OL",
           "score": 0.0,
-          "found": false,
+          "found": true,
           "starter": false,
           "projected_points": 1.6,
           "nfl_opponent": "HOU",
           "nfl_is_home": true,
           "kickoff": "2026-12-25T01:15:00+00:00",
-          "game_final": false,
-          "on_bye": false
+          "game_final": true,
+          "on_bye": false,
+          "breakdown": {
+            "passing_yards": 1,
+            "rushing_yards": 2,
+            "sacks_allowed": -3
+          }
         },
         {
           "name": "Denver Broncos",
@@ -3854,14 +3904,17 @@
           "name": "Tanner McKee",
           "nfl_team": "PHI",
           "position": "QB",
-          "score": 0.0,
-          "found": false,
+          "score": 4.0,
+          "found": true,
           "projected_points": 17.8,
           "nfl_opponent": "HOU",
           "nfl_is_home": true,
           "kickoff": "2026-12-25T01:15:00+00:00",
-          "game_final": false,
-          "on_bye": false
+          "game_final": true,
+          "on_bye": false,
+          "breakdown": {
+            "passing_yards": 4
+          }
         },
         {
           "name": "Emanuel Wilson",
@@ -3903,16 +3956,16 @@
           "on_bye": false
         }
       ],
-      "total_score": 0.0,
+      "total_score": 4.0,
       "projection_ready": true,
-      "projected_total": 72.3,
-      "win_probability": 0.3403,
-      "starters_remaining": 10,
+      "projected_total": 67.9,
+      "win_probability": 0.2585,
+      "starters_remaining": 9,
       "pregame_total": 72.3,
-      "score_rank": 10
+      "score_rank": 2
     }
   ],
-  "has_scores": false,
+  "has_scores": true,
   "games_final": false,
   "matchups": [
     {
@@ -4304,10 +4357,10 @@
         "avatar": "images/avatars/CGK/2026-w1.png",
         "projection_ready": true,
         "projected_total": 85.5,
-        "win_probability": 0.4903,
+        "win_probability": 0.4455,
         "starters_remaining": 10,
         "pregame_total": 85.5,
-        "score_rank": 1
+        "score_rank": 4
       },
       "team2": {
         "name": "Ladds with Little Johnsons",
@@ -4529,15 +4582,20 @@
             "name": "Ka'imi Fairbairn",
             "nfl_team": "HOU",
             "position": "K",
-            "score": 0.0,
-            "found": false,
+            "score": 3.0,
+            "found": true,
             "starter": false,
             "projected_points": 8.0,
             "nfl_opponent": "PHI",
             "nfl_is_home": false,
             "kickoff": "2026-12-25T01:15:00+00:00",
-            "game_final": false,
-            "on_bye": false
+            "game_final": true,
+            "on_bye": false,
+            "breakdown": {
+              "pat_made": 2,
+              "fg_40_49": 3,
+              "fg_missed": -2
+            }
           },
           {
             "name": "Cam Little",
@@ -4557,29 +4615,37 @@
             "name": "Houston Texans",
             "nfl_team": "HOU",
             "position": "D/ST",
-            "score": 0.0,
-            "found": false,
+            "score": 9.0,
+            "found": true,
             "starter": true,
             "projected_points": 6.7,
             "nfl_opponent": "PHI",
             "nfl_is_home": false,
             "kickoff": "2026-12-25T01:15:00+00:00",
-            "game_final": false,
-            "on_bye": false
+            "game_final": true,
+            "on_bye": false,
+            "breakdown": {
+              "points_allowed": 4,
+              "fumble_recoveries": 2,
+              "sacks": 3
+            }
           },
           {
             "name": "Philadelphia Eagles",
             "nfl_team": "PHI",
             "position": "D/ST",
-            "score": 0.0,
-            "found": false,
+            "score": 2.0,
+            "found": true,
             "starter": false,
             "projected_points": 6.7,
             "nfl_opponent": "HOU",
             "nfl_is_home": true,
             "kickoff": "2026-12-25T01:15:00+00:00",
-            "game_final": false,
-            "on_bye": false
+            "game_final": true,
+            "on_bye": false,
+            "breakdown": {
+              "points_allowed": 2
+            }
           },
           {
             "name": "Kyle Shanahan",
@@ -4602,7 +4668,7 @@
             "score": 0.0,
             "found": false,
             "starter": false,
-            "projected_points": 1.8,
+            "projected_points": 1.9,
             "nfl_opponent": "GB",
             "nfl_is_home": true,
             "kickoff": "2026-12-25T18:00:00+00:00",
@@ -4693,14 +4759,14 @@
             "on_bye": false
           }
         ],
-        "total_score": 0.0,
+        "total_score": 9.0,
         "avatar": "images/avatars/CWR/2026-w1.png",
         "projection_ready": true,
-        "projected_total": 86.0,
-        "win_probability": 0.5097,
-        "starters_remaining": 9,
+        "projected_total": 88.3,
+        "win_probability": 0.5545,
+        "starters_remaining": 8,
         "pregame_total": 86.0,
-        "score_rank": 3
+        "score_rank": 1
       },
       "bracket": "playoffs",
       "game": "semi_1",
@@ -5065,7 +5131,7 @@
             "nfl_opponent": "PHI",
             "nfl_is_home": false,
             "kickoff": "2026-12-25T01:15:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false,
             "unavailable_reason": "ir"
           },
@@ -5089,7 +5155,7 @@
         "win_probability": 0.6626,
         "starters_remaining": 10,
         "pregame_total": 88.1,
-        "score_rank": 2
+        "score_rank": 5
       },
       "team2": {
         "name": "Burrow my Dicker in my Strange Nabers til it Hurts",
@@ -5136,7 +5202,7 @@
             "nfl_opponent": "HOU",
             "nfl_is_home": true,
             "kickoff": "2026-12-25T01:15:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false,
             "unavailable_reason": "ir"
           },
@@ -5216,13 +5282,13 @@
             "nfl_team": "HOU",
             "position": "WR",
             "score": 0.0,
-            "found": false,
+            "found": true,
             "starter": false,
             "projected_points": 7.1,
             "nfl_opponent": "PHI",
             "nfl_is_home": false,
             "kickoff": "2026-12-25T01:15:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false
           },
           {
@@ -5455,12 +5521,12 @@
             "nfl_team": "HOU",
             "position": "TE",
             "score": 0.0,
-            "found": false,
+            "found": true,
             "projected_points": 5.6,
             "nfl_opponent": "PHI",
             "nfl_is_home": false,
             "kickoff": "2026-12-25T01:15:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false
           },
           {
@@ -5484,7 +5550,7 @@
         "win_probability": 0.3374,
         "starters_remaining": 10,
         "pregame_total": 79.9,
-        "score_rank": 4
+        "score_rank": 6
       },
       "bracket": "playoffs",
       "game": "semi_2",
@@ -5809,15 +5875,19 @@
             "name": "Houston Texans",
             "nfl_team": "HOU",
             "position": "OL",
-            "score": 0.0,
-            "found": false,
+            "score": 3.0,
+            "found": true,
             "starter": false,
             "projected_points": 1.6,
             "nfl_opponent": "PHI",
             "nfl_is_home": false,
             "kickoff": "2026-12-25T01:15:00+00:00",
-            "game_final": false,
-            "on_bye": false
+            "game_final": true,
+            "on_bye": false,
+            "breakdown": {
+              "passing_yards": 1,
+              "rushing_yards": 2
+            }
           }
         ],
         "taxi_squad": [
@@ -5881,7 +5951,7 @@
         "win_probability": 0.5021,
         "starters_remaining": 9,
         "pregame_total": 81.8,
-        "score_rank": 8
+        "score_rank": 9
       },
       "team2": {
         "name": "OmaRyan it's So Big",
@@ -6162,7 +6232,7 @@
             "score": 0.0,
             "found": false,
             "starter": false,
-            "projected_points": -0.8,
+            "projected_points": -0.9,
             "nfl_opponent": "CHI",
             "nfl_is_home": false,
             "kickoff": "2026-12-25T18:00:00+00:00",
@@ -6259,7 +6329,7 @@
         "win_probability": 0.4979,
         "starters_remaining": 9,
         "pregame_total": 81.7,
-        "score_rank": 6
+        "score_rank": 8
       },
       "bracket": "mid_bowl",
       "game": "mid_bowl_1",
@@ -6447,15 +6517,18 @@
             "name": "Dallas Goedert",
             "nfl_team": "PHI",
             "position": "TE",
-            "score": 0.0,
-            "found": false,
+            "score": 3.0,
+            "found": true,
             "starter": false,
             "projected_points": 5.0,
             "nfl_opponent": "HOU",
             "nfl_is_home": true,
             "kickoff": "2026-12-25T01:15:00+00:00",
-            "game_final": false,
-            "on_bye": false
+            "game_final": true,
+            "on_bye": false,
+            "breakdown": {
+              "receiving_yards": 3
+            }
           },
           {
             "name": "Juwan Johnson",
@@ -6656,10 +6729,10 @@
         "avatar": "images/avatars/AST/2026-w0.png",
         "projection_ready": true,
         "projected_total": 80.2,
-        "win_probability": 0.6597,
+        "win_probability": 0.7415,
         "starters_remaining": 10,
         "pregame_total": 80.2,
-        "score_rank": 5
+        "score_rank": 7
       },
       "team2": {
         "name": "Tuten my a**hole",
@@ -6785,15 +6858,18 @@
             "name": "DeVonta Smith",
             "nfl_team": "PHI",
             "position": "WR",
-            "score": 0.0,
-            "found": false,
+            "score": 4.0,
+            "found": true,
             "starter": true,
             "projected_points": 8.3,
             "nfl_opponent": "HOU",
             "nfl_is_home": true,
             "kickoff": "2026-12-25T01:15:00+00:00",
-            "game_final": false,
-            "on_bye": false
+            "game_final": true,
+            "on_bye": false,
+            "breakdown": {
+              "receiving_yards": 4
+            }
           },
           {
             "name": "Emeka Egbuka",
@@ -6813,15 +6889,18 @@
             "name": "Makai Lemon",
             "nfl_team": "PHI",
             "position": "WR",
-            "score": 0.0,
-            "found": false,
+            "score": 3.0,
+            "found": true,
             "starter": false,
             "projected_points": 4.8,
             "nfl_opponent": "HOU",
             "nfl_is_home": true,
             "kickoff": "2026-12-25T01:15:00+00:00",
-            "game_final": false,
-            "on_bye": false
+            "game_final": true,
+            "on_bye": false,
+            "breakdown": {
+              "receiving_yards": 3
+            }
           },
           {
             "name": "Germie Bernard",
@@ -6870,13 +6949,13 @@
             "nfl_team": "PHI",
             "position": "TE",
             "score": 0.0,
-            "found": false,
+            "found": true,
             "starter": false,
             "projected_points": 3.7,
             "nfl_opponent": "HOU",
             "nfl_is_home": true,
             "kickoff": "2026-12-25T01:15:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false
           },
           {
@@ -6939,15 +7018,18 @@
             "name": "Nick Sirianni",
             "nfl_team": "PHI",
             "position": "HC",
-            "score": 0.0,
-            "found": false,
+            "score": -1,
+            "found": true,
             "starter": false,
             "projected_points": -1.1,
             "nfl_opponent": "HOU",
             "nfl_is_home": true,
             "kickoff": "2026-12-25T01:15:00+00:00",
-            "game_final": false,
-            "on_bye": false
+            "game_final": true,
+            "on_bye": false,
+            "breakdown": {
+              "loss_margin_<10": -1
+            }
           },
           {
             "name": "Liam Coen",
@@ -6968,14 +7050,19 @@
             "nfl_team": "PHI",
             "position": "OL",
             "score": 0.0,
-            "found": false,
+            "found": true,
             "starter": false,
             "projected_points": 1.6,
             "nfl_opponent": "HOU",
             "nfl_is_home": true,
             "kickoff": "2026-12-25T01:15:00+00:00",
-            "game_final": false,
-            "on_bye": false
+            "game_final": true,
+            "on_bye": false,
+            "breakdown": {
+              "passing_yards": 1,
+              "rushing_yards": 2,
+              "sacks_allowed": -3
+            }
           },
           {
             "name": "Denver Broncos",
@@ -6997,14 +7084,17 @@
             "name": "Tanner McKee",
             "nfl_team": "PHI",
             "position": "QB",
-            "score": 0.0,
-            "found": false,
+            "score": 4.0,
+            "found": true,
             "projected_points": 17.8,
             "nfl_opponent": "HOU",
             "nfl_is_home": true,
             "kickoff": "2026-12-25T01:15:00+00:00",
-            "game_final": false,
-            "on_bye": false
+            "game_final": true,
+            "on_bye": false,
+            "breakdown": {
+              "passing_yards": 4
+            }
           },
           {
             "name": "Emanuel Wilson",
@@ -7046,13 +7136,13 @@
             "on_bye": false
           }
         ],
-        "total_score": 0.0,
+        "total_score": 4.0,
         "projection_ready": true,
-        "projected_total": 72.3,
-        "win_probability": 0.3403,
-        "starters_remaining": 10,
+        "projected_total": 67.9,
+        "win_probability": 0.2585,
+        "starters_remaining": 9,
         "pregame_total": 72.3,
-        "score_rank": 10
+        "score_rank": 2
       },
       "bracket": "toilet_bowl",
       "game": "toilet_1",
@@ -7133,7 +7223,7 @@
             "nfl_opponent": "HOU",
             "nfl_is_home": true,
             "kickoff": "2026-12-25T01:15:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false,
             "unavailable_reason": "ir"
           },
@@ -7227,15 +7317,19 @@
             "name": "Marvin Harrison Jr.",
             "nfl_team": "HOU",
             "position": "WR",
-            "score": 0.0,
-            "found": false,
+            "score": 12.0,
+            "found": true,
             "starter": false,
             "projected_points": 5.0,
             "nfl_opponent": "PHI",
             "nfl_is_home": false,
             "kickoff": "2026-12-25T01:15:00+00:00",
-            "game_final": false,
-            "on_bye": false
+            "game_final": true,
+            "on_bye": false,
+            "breakdown": {
+              "receiving_yards": 6,
+              "touchdowns": 6
+            }
           },
           {
             "name": "George Kittle",
@@ -7450,10 +7544,10 @@
         "avatar": "images/avatars/GSA/2026-w10.png",
         "projection_ready": true,
         "projected_total": 87.3,
-        "win_probability": 0.5574,
+        "win_probability": 0.5597,
         "starters_remaining": 10,
         "pregame_total": 87.3,
-        "score_rank": 9
+        "score_rank": 10
       },
       "team2": {
         "name": "Sydney Sweeney has Great Jean(ty)s",
@@ -7492,15 +7586,20 @@
             "name": "C.J. Stroud",
             "nfl_team": "HOU",
             "position": "QB",
-            "score": 0.0,
-            "found": false,
+            "score": 17.0,
+            "found": true,
             "starter": false,
             "projected_points": 18.1,
             "nfl_opponent": "PHI",
             "nfl_is_home": false,
             "kickoff": "2026-12-25T01:15:00+00:00",
-            "game_final": false,
-            "on_bye": false
+            "game_final": true,
+            "on_bye": false,
+            "breakdown": {
+              "passing_yards": 4,
+              "rushing_yards": 1,
+              "touchdowns": 12
+            }
           },
           {
             "name": "Ashton Jeanty",
@@ -7706,15 +7805,18 @@
             "name": "DeMeco Ryans",
             "nfl_team": "HOU",
             "position": "HC",
-            "score": 0.0,
-            "found": false,
+            "score": 2,
+            "found": true,
             "starter": true,
             "projected_points": 2.1,
             "nfl_opponent": "PHI",
             "nfl_is_home": false,
             "kickoff": "2026-12-25T01:15:00+00:00",
-            "game_final": false,
-            "on_bye": false
+            "game_final": true,
+            "on_bye": false,
+            "breakdown": {
+              "win_margin_<10": 2
+            }
           },
           {
             "name": "Mike McCarthy",
@@ -7805,14 +7907,18 @@
             "name": "Woody Marks",
             "nfl_team": "HOU",
             "position": "RB",
-            "score": 0.0,
-            "found": false,
+            "score": 7.0,
+            "found": true,
             "projected_points": 9.3,
             "nfl_opponent": "PHI",
             "nfl_is_home": false,
             "kickoff": "2026-12-25T01:15:00+00:00",
-            "game_final": false,
-            "on_bye": false
+            "game_final": true,
+            "on_bye": false,
+            "breakdown": {
+              "rushing_yards": 6,
+              "receiving_yards": 1
+            }
           },
           {
             "name": "Jaylin Noel",
@@ -7824,7 +7930,7 @@
             "nfl_opponent": "PHI",
             "nfl_is_home": false,
             "kickoff": "2026-12-25T01:15:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false,
             "unavailable_reason": "ir"
           },
@@ -7842,13 +7948,13 @@
             "on_bye": false
           }
         ],
-        "total_score": 0.0,
+        "total_score": 2.0,
         "projection_ready": true,
-        "projected_total": 84.6,
-        "win_probability": 0.4426,
-        "starters_remaining": 10,
+        "projected_total": 84.5,
+        "win_probability": 0.4403,
+        "starters_remaining": 9,
         "pregame_total": 84.6,
-        "score_rank": 7
+        "score_rank": 3
       },
       "bracket": "toilet_bowl",
       "game": "toilet_2",
