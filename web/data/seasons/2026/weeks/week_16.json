@@ -1,6 +1,6 @@
 {
   "week": 16,
-  "scored_at": "2026-12-27T20:20:57.866776+00:00",
+  "scored_at": "2026-12-27T21:01:20.073304+00:00",
   "teams": [
     {
       "name": "2 Billion Dollar Pitts",
@@ -431,7 +431,7 @@
       "avatar": "images/avatars/CGK/2026-w1.png",
       "projection_ready": true,
       "projected_total": 89.1,
-      "win_probability": 0.6619,
+      "win_probability": 0.618,
       "starters_remaining": 3,
       "pregame_total": 85.5,
       "score_rank": 1
@@ -1149,7 +1149,7 @@
           "position": "HC",
           "score": 0.0,
           "found": false,
-          "starter": false,
+          "starter": true,
           "projected_points": 1.6,
           "nfl_opponent": "KC",
           "nfl_is_home": false,
@@ -1266,10 +1266,10 @@
       "total_score": 28.0,
       "avatar": "images/avatars/CWR/2026-w1.png",
       "projection_ready": true,
-      "projected_total": 83.4,
-      "win_probability": 0.3381,
-      "starters_remaining": 6,
-      "pregame_total": 82.4,
+      "projected_total": 85.0,
+      "win_probability": 0.382,
+      "starters_remaining": 7,
+      "pregame_total": 84.0,
       "score_rank": 7
     },
     {
@@ -4710,7 +4710,7 @@
         "avatar": "images/avatars/CGK/2026-w1.png",
         "projection_ready": true,
         "projected_total": 89.1,
-        "win_probability": 0.6619,
+        "win_probability": 0.618,
         "starters_remaining": 3,
         "pregame_total": 85.5,
         "score_rank": 1
@@ -5023,7 +5023,7 @@
             "position": "HC",
             "score": 0.0,
             "found": false,
-            "starter": false,
+            "starter": true,
             "projected_points": 1.6,
             "nfl_opponent": "KC",
             "nfl_is_home": false,
@@ -5140,10 +5140,10 @@
         "total_score": 28.0,
         "avatar": "images/avatars/CWR/2026-w1.png",
         "projection_ready": true,
-        "projected_total": 83.4,
-        "win_probability": 0.3381,
-        "starters_remaining": 6,
-        "pregame_total": 82.4,
+        "projected_total": 85.0,
+        "win_probability": 0.382,
+        "starters_remaining": 7,
+        "pregame_total": 84.0,
         "score_rank": 7
       },
       "bracket": "playoffs",
