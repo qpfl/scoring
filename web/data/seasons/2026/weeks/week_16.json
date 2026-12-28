@@ -1,6 +1,6 @@
 {
   "week": 16,
-  "scored_at": "2026-12-28T06:08:28.411505+00:00",
+  "scored_at": "2026-12-28T07:13:12.327210+00:00",
   "teams": [
     {
       "name": "2 Billion Dollar Pitts",
@@ -1369,7 +1369,8 @@
           "nfl_is_home": false,
           "kickoff": "2026-12-28T01:20:00+00:00",
           "game_final": true,
-          "on_bye": false
+          "on_bye": false,
+          "unavailable_reason": "game_day_inactive"
         },
         {
           "name": "Greg Dulcich",
@@ -5638,7 +5639,8 @@
             "nfl_is_home": false,
             "kickoff": "2026-12-28T01:20:00+00:00",
             "game_final": true,
-            "on_bye": false
+            "on_bye": false,
+            "unavailable_reason": "game_day_inactive"
           },
           {
             "name": "Greg Dulcich",
