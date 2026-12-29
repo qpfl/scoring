@@ -1606,7 +1606,22 @@
             "opponent_score": 70.0
           },
           {
-            "rank": 4,
+            "rank": 1,
+            "value": 1.0,
+            "season": 2026,
+            "week": 16,
+            "week_label": "Semi-Finals",
+            "team": "CGK",
+            "team_name": "2 Billion Dollar Pitts",
+            "owner_code": "CGK",
+            "owner": "Connor Kaminska",
+            "opponent": "CWR",
+            "opponent_name": "Ladds with Little Johnsons",
+            "score": 84.0,
+            "opponent_score": 83.0
+          },
+          {
+            "rank": 5,
             "value": 3.0,
             "season": 2020,
             "week": 16,
@@ -1619,21 +1634,6 @@
             "opponent_name": "The Mixon Administration",
             "score": 78.0,
             "opponent_score": 75.0
-          },
-          {
-            "rank": 5,
-            "value": 5.0,
-            "season": 2024,
-            "week": 16,
-            "week_label": "Semi-Finals",
-            "team": "CGK",
-            "team_name": "Josh Allen's Deleted Tweets",
-            "owner_code": "CGK",
-            "owner": "Connor Kaminska",
-            "opponent": "SLS",
-            "opponent_name": "Jalen Why Is My Entire Team Hurts?",
-            "score": 68.0,
-            "opponent_score": 63.0
           }
         ]
       },
@@ -2058,6 +2058,20 @@
           },
           {
             "rank": 2,
+            "value": -4.0,
+            "player": "Derrick Henry",
+            "profile_key": "derrick henry",
+            "position": "RB",
+            "season": 2026,
+            "week": 16,
+            "week_label": "Semi-Finals",
+            "team": "RPA",
+            "team_name": "OmaRyan it's So Big",
+            "owner_code": "RPA",
+            "owner": "Ryan A."
+          },
+          {
+            "rank": 3,
             "value": -2.0,
             "player": "Spencer Rattler",
             "profile_key": "spencer rattler",
@@ -2071,7 +2085,7 @@
             "owner": "Redacted Reardon"
           },
           {
-            "rank": 2,
+            "rank": 3,
             "value": -2.0,
             "player": "Zay Flowers",
             "profile_key": "zay flowers",
@@ -2085,7 +2099,7 @@
             "owner": "Connor Kaminska"
           },
           {
-            "rank": 2,
+            "rank": 3,
             "value": -2.0,
             "player": "Colston Loveland",
             "profile_key": "colston loveland",
@@ -2097,23 +2111,8 @@
             "team_name": "Burrow my Dicker in my Strange Nabers til it Hurts",
             "owner_code": "SLS",
             "owner": "Stephen"
-          },
-          {
-            "rank": 5,
-            "value": -1.0,
-            "player": "T.J. Hockenson",
-            "profile_key": "t j hockenson",
-            "position": "TE",
-            "season": 2020,
-            "week": 15,
-            "week_label": "Semi-Finals",
-            "team": "AYP",
-            "team_name": "The Midlife Existential Crisis",
-            "owner_code": "AYP",
-            "owner": "Arnav"
           }
-        ],
-        "more_tied": 4
+        ]
       },
       {
         "id": "player-game-fewest-points-k",
@@ -3226,7 +3225,7 @@
         "entries": [
           {
             "rank": 1,
-            "value": 314.0,
+            "value": 334.0,
             "player": "Jahmyr Gibbs",
             "profile_key": "jahmyr gibbs",
             "position": "RB",
@@ -3235,7 +3234,7 @@
             "team_name": "Drunk Darts Don't Count",
             "owner_code": "S/T",
             "owner": "Spencer Yoder & Tim Grazier",
-            "starts": 13,
+            "starts": 14,
             "teams": [
               "S/T"
             ]
@@ -3316,7 +3315,7 @@
         "entries": [
           {
             "rank": 1,
-            "value": 248.0,
+            "value": 266.0,
             "player": "Jaxon Smith-Njigba",
             "profile_key": "jaxon smith njigba",
             "position": "WR",
@@ -3325,7 +3324,7 @@
             "team_name": "OmaRyan it's So Big",
             "owner_code": "RPA",
             "owner": "Ryan A.",
-            "starts": 14,
+            "starts": 15,
             "teams": [
               "RPA"
             ]
@@ -3470,7 +3469,7 @@
           },
           {
             "rank": 5,
-            "value": 134.0,
+            "value": 136.0,
             "player": "George Kittle",
             "profile_key": "george kittle",
             "position": "TE",
@@ -3479,7 +3478,7 @@
             "team_name": "There is no Warren Ba Sing Se",
             "owner_code": "GSA",
             "owner": "Griff",
-            "starts": 14,
+            "starts": 15,
             "teams": [
               "GSA"
             ]
@@ -3574,7 +3573,8 @@
               "CGK"
             ]
           }
-        ]
+        ],
+        "more_tied": 1
       },
       {
         "id": "player-season-most-points-dst",
@@ -3602,6 +3602,38 @@
           },
           {
             "rank": 2,
+            "value": 114.0,
+            "player": "Minnesota Vikings",
+            "profile_key": "minnesota vikings::d/st",
+            "position": "D/ST",
+            "season": 2026,
+            "team": "S/T",
+            "team_name": "Drunk Darts Don't Count",
+            "owner_code": "S/T",
+            "owner": "Spencer Yoder & Tim Grazier",
+            "starts": 12,
+            "teams": [
+              "S/T"
+            ]
+          },
+          {
+            "rank": 3,
+            "value": 112.0,
+            "player": "San Francisco 49ers",
+            "profile_key": "san francisco 49ers::d/st",
+            "position": "D/ST",
+            "season": 2026,
+            "team": "GSA",
+            "team_name": "There is no Warren Ba Sing Se",
+            "owner_code": "GSA",
+            "owner": "Griff",
+            "starts": 15,
+            "teams": [
+              "GSA"
+            ]
+          },
+          {
+            "rank": 4,
             "value": 111.0,
             "player": "Pittsburgh Steelers",
             "profile_key": "pittsburgh steelers::d/st",
@@ -3617,55 +3649,22 @@
             ]
           },
           {
-            "rank": 3,
-            "value": 109.0,
-            "player": "San Francisco 49ers",
-            "profile_key": "san francisco 49ers::d/st",
+            "rank": 5,
+            "value": 108.0,
+            "player": "Jacksonville Jaguars",
+            "profile_key": "jacksonville jaguars::d/st",
             "position": "D/ST",
             "season": 2026,
-            "team": "GSA",
-            "team_name": "There is no Warren Ba Sing Se",
-            "owner_code": "GSA",
-            "owner": "Griff",
+            "team": "WJK",
+            "team_name": "Austin Bowers",
+            "owner_code": "WJK",
+            "owner": "Bill",
             "starts": 14,
             "teams": [
-              "GSA"
-            ]
-          },
-          {
-            "rank": 4,
-            "value": 106.0,
-            "player": "Minnesota Vikings",
-            "profile_key": "minnesota vikings::d/st",
-            "position": "D/ST",
-            "season": 2026,
-            "team": "S/T",
-            "team_name": "Drunk Darts Don't Count",
-            "owner_code": "S/T",
-            "owner": "Spencer Yoder & Tim Grazier",
-            "starts": 11,
-            "teams": [
-              "S/T"
-            ]
-          },
-          {
-            "rank": 5,
-            "value": 102.0,
-            "player": "Seattle Seahawks",
-            "profile_key": "seattle seahawks::d/st",
-            "position": "D/ST",
-            "season": 2025,
-            "team": "SLS",
-            "team_name": "The Red Tide",
-            "owner_code": "SLS",
-            "owner": "Stephen",
-            "starts": 11,
-            "teams": [
-              "SLS"
+              "WJK"
             ]
           }
-        ],
-        "more_tied": 2
+        ]
       },
       {
         "id": "player-season-most-points-hc",
@@ -3816,7 +3815,7 @@
           },
           {
             "rank": 4,
-            "value": 34.0,
+            "value": 33.0,
             "player": "Buffalo Bills",
             "profile_key": "buffalo bills::ol",
             "position": "OL",
@@ -3825,7 +3824,7 @@
             "team_name": "2 Billion Dollar Pitts",
             "owner_code": "CGK",
             "owner": "Connor Kaminska",
-            "starts": 14,
+            "starts": 15,
             "teams": [
               "CGK"
             ]
@@ -3847,7 +3846,7 @@
             ]
           }
         ],
-        "more_tied": 1
+        "more_tied": 2
       },
       {
         "id": "player-career-most-points",
@@ -3858,7 +3857,7 @@
         "entries": [
           {
             "rank": 1,
-            "value": 2867.0,
+            "value": 2898.0,
             "player": "Josh Allen",
             "profile_key": "josh allen",
             "position": "QB",
@@ -3867,7 +3866,7 @@
             "team_name": "2 Billion Dollar Pitts",
             "owner_code": "CGK",
             "owner": "Connor Kaminska",
-            "starts": 107
+            "starts": 108
           },
           {
             "rank": 2,
@@ -3897,7 +3896,7 @@
           },
           {
             "rank": 4,
-            "value": 1488.0,
+            "value": 1484.0,
             "player": "Derrick Henry",
             "profile_key": "derrick henry",
             "position": "RB",
@@ -3906,7 +3905,7 @@
             "team_name": "OmaRyan it's So Big",
             "owner_code": "RPA",
             "owner": "Ryan A.",
-            "starts": 95
+            "starts": 96
           },
           {
             "rank": 5,
@@ -3933,7 +3932,7 @@
         "entries": [
           {
             "rank": 1,
-            "value": 2867.0,
+            "value": 2898.0,
             "player": "Josh Allen",
             "profile_key": "josh allen",
             "position": "QB",
@@ -3942,7 +3941,7 @@
             "team_name": "2 Billion Dollar Pitts",
             "owner_code": "CGK",
             "owner": "Connor Kaminska",
-            "starts": 107
+            "starts": 108
           },
           {
             "rank": 2,
@@ -3985,7 +3984,7 @@
           },
           {
             "rank": 5,
-            "value": 1379.0,
+            "value": 1404.0,
             "player": "Dak Prescott",
             "profile_key": "dak prescott",
             "position": "QB",
@@ -3994,7 +3993,7 @@
             "team_name": "OmaRyan it's So Big",
             "owner_code": "RPA",
             "owner": "Ryan A.",
-            "starts": 63
+            "starts": 64
           }
         ]
       },
@@ -4008,7 +4007,7 @@
         "entries": [
           {
             "rank": 1,
-            "value": 1488.0,
+            "value": 1484.0,
             "player": "Derrick Henry",
             "profile_key": "derrick henry",
             "position": "RB",
@@ -4017,11 +4016,11 @@
             "team_name": "OmaRyan it's So Big",
             "owner_code": "RPA",
             "owner": "Ryan A.",
-            "starts": 95
+            "starts": 96
           },
           {
             "rank": 2,
-            "value": 1232.0,
+            "value": 1236.0,
             "player": "Christian McCaffrey",
             "profile_key": "christian mccaffrey",
             "position": "RB",
@@ -4030,11 +4029,11 @@
             "team_name": "2 Billion Dollar Pitts",
             "owner_code": "CGK",
             "owner": "Connor Kaminska",
-            "starts": 76
+            "starts": 77
           },
           {
             "rank": 3,
-            "value": 1136.0,
+            "value": 1148.0,
             "player": "Jonathan Taylor",
             "profile_key": "jonathan taylor",
             "position": "RB",
@@ -4043,11 +4042,11 @@
             "team_name": "Ladds with Little Johnsons",
             "owner_code": "CWR",
             "owner": "Redacted Reardon & Jack Reardon",
-            "starts": 77
+            "starts": 78
           },
           {
             "rank": 4,
-            "value": 1018.0,
+            "value": 1020.0,
             "player": "Josh Jacobs",
             "profile_key": "josh jacobs",
             "position": "RB",
@@ -4056,11 +4055,11 @@
             "team_name": "Burrow my Dicker in my Strange Nabers til it Hurts",
             "owner_code": "SLS",
             "owner": "Stephen",
-            "starts": 82
+            "starts": 83
           },
           {
             "rank": 5,
-            "value": 994.0,
+            "value": 1014.0,
             "player": "Jahmyr Gibbs",
             "profile_key": "jahmyr gibbs",
             "position": "RB",
@@ -4069,7 +4068,7 @@
             "team_name": "Drunk Darts Don't Count",
             "owner_code": "S/T",
             "owner": "Spencer Yoder & Tim Grazier",
-            "starts": 58
+            "starts": 59
           }
         ]
       },
@@ -4083,7 +4082,7 @@
         "entries": [
           {
             "rank": 1,
-            "value": 1011.0,
+            "value": 1020.0,
             "player": "Ja'Marr Chase",
             "profile_key": "ja marr chase",
             "position": "WR",
@@ -4092,11 +4091,11 @@
             "team_name": "There is no Warren Ba Sing Se",
             "owner_code": "GSA",
             "owner": "Griff",
-            "starts": 83
+            "starts": 84
           },
           {
             "rank": 2,
-            "value": 988.0,
+            "value": 993.0,
             "player": "Justin Jefferson",
             "profile_key": "justin jefferson",
             "position": "WR",
@@ -4105,7 +4104,7 @@
             "team_name": "OmaRyan it's So Big",
             "owner_code": "RPA",
             "owner": "Ryan A.",
-            "starts": 88
+            "starts": 89
           },
           {
             "rank": 3,
@@ -4135,7 +4134,7 @@
           },
           {
             "rank": 5,
-            "value": 827.0,
+            "value": 834.0,
             "player": "CeeDee Lamb",
             "profile_key": "ceedee lamb",
             "position": "WR",
@@ -4144,7 +4143,7 @@
             "team_name": "If You Ain't First You're Last",
             "owner_code": "AST",
             "owner": "Anagh",
-            "starts": 76
+            "starts": 77
           }
         ]
       },
@@ -4158,7 +4157,7 @@
         "entries": [
           {
             "rank": 1,
-            "value": 901.0,
+            "value": 907.0,
             "player": "Travis Kelce",
             "profile_key": "travis kelce",
             "position": "TE",
@@ -4167,11 +4166,11 @@
             "team_name": "2 Billion Dollar Pitts",
             "owner_code": "CGK",
             "owner": "Connor Kaminska",
-            "starts": 93
+            "starts": 94
           },
           {
             "rank": 2,
-            "value": 747.0,
+            "value": 749.0,
             "player": "George Kittle",
             "profile_key": "george kittle",
             "position": "TE",
@@ -4180,7 +4179,7 @@
             "team_name": "There is no Warren Ba Sing Se",
             "owner_code": "GSA",
             "owner": "Griff",
-            "starts": 84
+            "starts": 85
           },
           {
             "rank": 3,
@@ -4197,7 +4196,7 @@
           },
           {
             "rank": 4,
-            "value": 432.0,
+            "value": 434.0,
             "player": "Trey McBride",
             "profile_key": "trey mcbride",
             "position": "TE",
@@ -4206,11 +4205,11 @@
             "team_name": "Drunk Darts Don't Count",
             "owner_code": "S/T",
             "owner": "Spencer Yoder & Tim Grazier",
-            "starts": 49
+            "starts": 50
           },
           {
             "rank": 5,
-            "value": 384.0,
+            "value": 387.0,
             "player": "T.J. Hockenson",
             "profile_key": "t j hockenson",
             "position": "TE",
@@ -4219,7 +4218,7 @@
             "team_name": "If You Ain't First You're Last",
             "owner_code": "AST",
             "owner": "Anagh",
-            "starts": 60
+            "starts": 61
           }
         ]
       },
@@ -4321,7 +4320,7 @@
           },
           {
             "rank": 2,
-            "value": 494.0,
+            "value": 497.0,
             "player": "San Francisco 49ers",
             "profile_key": "san francisco 49ers::d/st",
             "position": "D/ST",
@@ -4330,7 +4329,7 @@
             "team_name": "There is no Warren Ba Sing Se",
             "owner_code": "GSA",
             "owner": "Griff",
-            "starts": 74
+            "starts": 75
           },
           {
             "rank": 3,
@@ -4347,7 +4346,7 @@
           },
           {
             "rank": 4,
-            "value": 366.0,
+            "value": 378.0,
             "player": "New Orleans Saints",
             "profile_key": "new orleans saints::d/st",
             "position": "D/ST",
@@ -4356,11 +4355,11 @@
             "team_name": "2 Billion Dollar Pitts",
             "owner_code": "CGK",
             "owner": "Connor Kaminska",
-            "starts": 61
+            "starts": 62
           },
           {
             "rank": 5,
-            "value": 361.0,
+            "value": 368.0,
             "player": "Baltimore Ravens",
             "profile_key": "baltimore ravens::d/st",
             "position": "D/ST",
@@ -4369,7 +4368,7 @@
             "team_name": "Tuten my a**hole",
             "owner_code": "AYP",
             "owner": "Arnav",
-            "starts": 63
+            "starts": 64
           }
         ]
       },
@@ -4435,7 +4434,7 @@
           },
           {
             "rank": 5,
-            "value": 87.0,
+            "value": 85.0,
             "player": "Kyle Shanahan",
             "profile_key": "kyle shanahan",
             "position": "HC",
@@ -4444,7 +4443,7 @@
             "team_name": "Ladds with Little Johnsons",
             "owner_code": "CWR",
             "owner": "Redacted Reardon & Jack Reardon",
-            "starts": 54
+            "starts": 55
           }
         ]
       },
@@ -4458,7 +4457,7 @@
         "entries": [
           {
             "rank": 1,
-            "value": 106.0,
+            "value": 107.0,
             "player": "Detroit Lions",
             "profile_key": "detroit lions::ol",
             "position": "OL",
@@ -4467,11 +4466,11 @@
             "team_name": "Burrow my Dicker in my Strange Nabers til it Hurts",
             "owner_code": "SLS",
             "owner": "Stephen",
-            "starts": 43
+            "starts": 44
           },
           {
             "rank": 2,
-            "value": 99.0,
+            "value": 98.0,
             "player": "Buffalo Bills",
             "profile_key": "buffalo bills::ol",
             "position": "OL",
@@ -4480,11 +4479,11 @@
             "team_name": "2 Billion Dollar Pitts",
             "owner_code": "CGK",
             "owner": "Connor Kaminska",
-            "starts": 44
+            "starts": 45
           },
           {
             "rank": 3,
-            "value": 80.0,
+            "value": 78.0,
             "player": "San Francisco 49ers",
             "profile_key": "san francisco 49ers::ol",
             "position": "OL",
@@ -4493,7 +4492,7 @@
             "team_name": "Drunk Darts Don't Count",
             "owner_code": "S/T",
             "owner": "Spencer Yoder & Tim Grazier",
-            "starts": 37
+            "starts": 38
           },
           {
             "rank": 4,
@@ -4531,7 +4530,7 @@
         "entries": [
           {
             "rank": 1,
-            "value": 107,
+            "value": 108,
             "player": "Josh Allen",
             "profile_key": "josh allen",
             "position": "QB",
@@ -4540,7 +4539,7 @@
             "team_name": "2 Billion Dollar Pitts",
             "owner_code": "CGK",
             "owner": "Connor Kaminska",
-            "starts": 107
+            "starts": 108
           },
           {
             "rank": 2,
@@ -4557,7 +4556,7 @@
           },
           {
             "rank": 3,
-            "value": 95,
+            "value": 96,
             "player": "Derrick Henry",
             "profile_key": "derrick henry",
             "position": "RB",
@@ -4566,11 +4565,11 @@
             "team_name": "OmaRyan it's So Big",
             "owner_code": "RPA",
             "owner": "Ryan A.",
-            "starts": 95
+            "starts": 96
           },
           {
             "rank": 4,
-            "value": 93,
+            "value": 94,
             "player": "Travis Kelce",
             "profile_key": "travis kelce",
             "position": "TE",
@@ -4579,11 +4578,11 @@
             "team_name": "2 Billion Dollar Pitts",
             "owner_code": "CGK",
             "owner": "Connor Kaminska",
-            "starts": 93
+            "starts": 94
           },
           {
             "rank": 5,
-            "value": 88,
+            "value": 89,
             "player": "Justin Jefferson",
             "profile_key": "justin jefferson",
             "position": "WR",
@@ -4592,7 +4591,7 @@
             "team_name": "OmaRyan it's So Big",
             "owner_code": "RPA",
             "owner": "Ryan A.",
-            "starts": 88
+            "starts": 89
           }
         ]
       },
@@ -4604,7 +4603,7 @@
         "entries": [
           {
             "rank": 1,
-            "value": 38,
+            "value": 39,
             "player": "Josh Allen",
             "profile_key": "josh allen",
             "position": "QB",
@@ -4613,7 +4612,7 @@
             "team_name": "2 Billion Dollar Pitts",
             "owner_code": "CGK",
             "owner": "Connor Kaminska",
-            "starts": 107
+            "starts": 108
           },
           {
             "rank": 2,
@@ -4652,7 +4651,7 @@
             "team_name": "OmaRyan it's So Big",
             "owner_code": "RPA",
             "owner": "Ryan A.",
-            "starts": 63
+            "starts": 64
           },
           {
             "rank": 4,
@@ -4677,7 +4676,7 @@
         "entries": [
           {
             "rank": 1,
-            "value": 107,
+            "value": 108,
             "player": "Josh Allen",
             "profile_key": "josh allen",
             "position": "QB",
@@ -4686,7 +4685,7 @@
             "team_name": "2 Billion Dollar Pitts",
             "owner_code": "CGK",
             "owner": "Connor Kaminska",
-            "starts": 107,
+            "starts": 108,
             "franchise": "CGK"
           },
           {
@@ -4705,7 +4704,7 @@
           },
           {
             "rank": 3,
-            "value": 93,
+            "value": 94,
             "player": "Travis Kelce",
             "profile_key": "travis kelce",
             "position": "TE",
@@ -4714,12 +4713,12 @@
             "team_name": "2 Billion Dollar Pitts",
             "owner_code": "CGK",
             "owner": "Connor Kaminska",
-            "starts": 93,
+            "starts": 94,
             "franchise": "CGK"
           },
           {
             "rank": 4,
-            "value": 87,
+            "value": 88,
             "player": "Justin Jefferson",
             "profile_key": "justin jefferson",
             "position": "WR",
@@ -4728,7 +4727,7 @@
             "team_name": "OmaRyan it's So Big",
             "owner_code": "RPA",
             "owner": "Ryan A.",
-            "starts": 88,
+            "starts": 89,
             "franchise": "RPA"
           },
           {
@@ -5034,7 +5033,7 @@
             "opponent_score": 110.0
           }
         ],
-        "more_tied": 13
+        "more_tied": 14
       },
       {
         "id": "league-highest-combined",
@@ -5307,8 +5306,8 @@
       }
     ],
     "scorigami": {
-      "games": 531,
-      "unique": 493,
+      "games": 535,
+      "unique": 497,
       "max_score": 205,
       "cells": [
         {
@@ -10490,6 +10489,20 @@
         },
         {
           "w": 84,
+          "l": 83,
+          "count": 1,
+          "first": {
+            "season": 2026,
+            "week": 16,
+            "week_label": "Semi-Finals",
+            "winner": "CGK",
+            "loser": "CWR",
+            "winner_name": "2 Billion Dollar Pitts",
+            "loser_name": "Ladds with Little Johnsons"
+          }
+        },
+        {
+          "w": 84,
           "l": 82,
           "count": 1,
           "first": {
@@ -10654,6 +10667,20 @@
             "loser": "S/T",
             "winner_name": "Canseco's Pharmacist",
             "loser_name": "50 Shades of 'Dre"
+          }
+        },
+        {
+          "w": 83,
+          "l": 70,
+          "count": 1,
+          "first": {
+            "season": 2026,
+            "week": 16,
+            "week_label": "Semi-Finals",
+            "winner": "J/J",
+            "loser": "GSA",
+            "winner_name": "Sydney Sweeney has Great Jean(ty)s",
+            "loser_name": "There is no Warren Ba Sing Se"
           }
         },
         {
@@ -12199,6 +12226,20 @@
         },
         {
           "w": 67,
+          "l": 55,
+          "count": 1,
+          "first": {
+            "season": 2026,
+            "week": 16,
+            "week_label": "Semi-Finals",
+            "winner": "AST",
+            "loser": "AYP",
+            "winner_name": "If You Ain't First You're Last",
+            "loser_name": "Tuten my a**hole"
+          }
+        },
+        {
+          "w": 67,
           "l": 54,
           "count": 1,
           "first": {
@@ -12237,6 +12278,20 @@
             "loser": "SLS",
             "winner_name": "Sydney Sweeney has Great Jean(ty)s",
             "loser_name": "The Red Tide"
+          }
+        },
+        {
+          "w": 66,
+          "l": 61,
+          "count": 1,
+          "first": {
+            "season": 2026,
+            "week": 16,
+            "week_label": "Semi-Finals",
+            "winner": "SLS",
+            "loser": "S/T",
+            "winner_name": "Burrow my Dicker in my Strange Nabers til it Hurts",
+            "loser_name": "Drunk Darts Don't Count"
           }
         },
         {
@@ -12578,6 +12633,54 @@
       ],
       "recent": [
         {
+          "w": 66,
+          "l": 61,
+          "nth": 497,
+          "season": 2026,
+          "week": 16,
+          "week_label": "Semi-Finals",
+          "winner": "SLS",
+          "loser": "S/T",
+          "winner_name": "Burrow my Dicker in my Strange Nabers til it Hurts",
+          "loser_name": "Drunk Darts Don't Count"
+        },
+        {
+          "w": 83,
+          "l": 70,
+          "nth": 496,
+          "season": 2026,
+          "week": 16,
+          "week_label": "Semi-Finals",
+          "winner": "J/J",
+          "loser": "GSA",
+          "winner_name": "Sydney Sweeney has Great Jean(ty)s",
+          "loser_name": "There is no Warren Ba Sing Se"
+        },
+        {
+          "w": 84,
+          "l": 83,
+          "nth": 495,
+          "season": 2026,
+          "week": 16,
+          "week_label": "Semi-Finals",
+          "winner": "CGK",
+          "loser": "CWR",
+          "winner_name": "2 Billion Dollar Pitts",
+          "loser_name": "Ladds with Little Johnsons"
+        },
+        {
+          "w": 67,
+          "l": 55,
+          "nth": 494,
+          "season": 2026,
+          "week": 16,
+          "week_label": "Semi-Finals",
+          "winner": "AST",
+          "loser": "AYP",
+          "winner_name": "If You Ain't First You're Last",
+          "loser_name": "Tuten my a**hole"
+        },
+        {
           "w": 98,
           "l": 97,
           "nth": 493,
@@ -12648,54 +12751,6 @@
           "loser": "SLS",
           "winner_name": "OmaRyan it's So Big",
           "loser_name": "Burrow my Dicker in my Strange Nabers til it Hurts"
-        },
-        {
-          "w": 146,
-          "l": 72,
-          "nth": 487,
-          "season": 2026,
-          "week": 14,
-          "week_label": "Week 14",
-          "winner": "WJK",
-          "loser": "GSA",
-          "winner_name": "Austin Bowers",
-          "loser_name": "There is no Warren Ba Sing Se"
-        },
-        {
-          "w": 134,
-          "l": 103,
-          "nth": 486,
-          "season": 2026,
-          "week": 14,
-          "week_label": "Week 14",
-          "winner": "CGK",
-          "loser": "S/T",
-          "winner_name": "2 Billion Dollar Pitts",
-          "loser_name": "Drunk Darts Don't Count"
-        },
-        {
-          "w": 76,
-          "l": 61,
-          "nth": 485,
-          "season": 2026,
-          "week": 14,
-          "week_label": "Week 14",
-          "winner": "AYP",
-          "loser": "J/J",
-          "winner_name": "Tuten my a**hole",
-          "loser_name": "Sydney Sweeney has Great Jean(ty)s"
-        },
-        {
-          "w": 112,
-          "l": 87,
-          "nth": 484,
-          "season": 2026,
-          "week": 14,
-          "week_label": "Week 14",
-          "winner": "CWR",
-          "loser": "AST",
-          "winner_name": "Ladds with Little Johnsons",
-          "loser_name": "If You Ain't First You're Last"
         }
       ],
       "ties": [
@@ -12753,12 +12808,12 @@
         "points_for": 9688.0,
         "ppg": 94.1,
         "playoff_berths": 6,
-        "playoff_record": "6-4",
+        "playoff_record": "7-4",
         "rings": 1,
         "second": 3,
         "third": 1,
         "last_place": 0,
-        "prestige": "2.76"
+        "prestige": "2.84"
       },
       "teams": [
         {
@@ -12997,6 +13052,27 @@
           "record": "12-3"
         },
         {
+          "opponent": "CWR",
+          "name": "Redacted Reardon",
+          "wins": 6,
+          "losses": 8,
+          "ties": 0,
+          "points_for": 1195.0,
+          "points_against": 1309.0,
+          "playoff_wins": 1,
+          "playoff_losses": 1,
+          "last": {
+            "season": 2026,
+            "week": 16,
+            "week_label": "Semi-Finals",
+            "team": "CGK",
+            "score": 84.0,
+            "opponent_score": 83.0,
+            "result": "W"
+          },
+          "record": "6-8"
+        },
+        {
           "opponent": "AYP",
           "name": "Arnav",
           "wins": 8,
@@ -13037,27 +13113,6 @@
             "result": "L"
           },
           "record": "9-4"
-        },
-        {
-          "opponent": "CWR",
-          "name": "Redacted Reardon",
-          "wins": 5,
-          "losses": 8,
-          "ties": 0,
-          "points_for": 1111.0,
-          "points_against": 1226.0,
-          "playoff_wins": 0,
-          "playoff_losses": 1,
-          "last": {
-            "season": 2026,
-            "week": 5,
-            "week_label": "Week 5",
-            "team": "CGK",
-            "score": 106.0,
-            "opponent_score": 90.0,
-            "result": "W"
-          },
-          "record": "5-8"
         },
         {
           "opponent": "SLS",
@@ -13207,6 +13262,27 @@
           "record": "2-2"
         },
         {
+          "opponent": "JTR",
+          "name": "Jack Reardon",
+          "wins": 2,
+          "losses": 0,
+          "ties": 0,
+          "points_for": 190.0,
+          "points_against": 173.0,
+          "playoff_wins": 1,
+          "playoff_losses": 0,
+          "last": {
+            "season": 2026,
+            "week": 16,
+            "week_label": "Semi-Finals",
+            "team": "CGK",
+            "score": 84.0,
+            "opponent_score": 83.0,
+            "result": "W"
+          },
+          "record": "2-0"
+        },
+        {
           "opponent": "MPA",
           "name": "Miles",
           "wins": 2,
@@ -13226,27 +13302,6 @@
             "result": "W"
           },
           "record": "2-0"
-        },
-        {
-          "opponent": "JTR",
-          "name": "Jack Reardon",
-          "wins": 1,
-          "losses": 0,
-          "ties": 0,
-          "points_for": 106.0,
-          "points_against": 90.0,
-          "playoff_wins": 0,
-          "playoff_losses": 0,
-          "last": {
-            "season": 2026,
-            "week": 5,
-            "week_label": "Week 5",
-            "team": "CGK",
-            "score": 106.0,
-            "opponent_score": 90.0,
-            "result": "W"
-          },
-          "record": "1-0"
         }
       ],
       "top_players": [
@@ -13254,8 +13309,8 @@
           "player": "Josh Allen",
           "profile_key": "josh allen",
           "position": "QB",
-          "points": 2766.0,
-          "starts": 104,
+          "points": 2797.0,
+          "starts": 105,
           "seasons": [
             2020,
             2021,
@@ -13270,8 +13325,8 @@
           "player": "Christian McCaffrey",
           "profile_key": "christian mccaffrey",
           "position": "RB",
-          "points": 1232.0,
-          "starts": 76,
+          "points": 1236.0,
+          "starts": 77,
           "seasons": [
             2020,
             2021,
@@ -13286,8 +13341,8 @@
           "player": "Travis Kelce",
           "profile_key": "travis kelce",
           "position": "TE",
-          "points": 855.0,
-          "starts": 91,
+          "points": 861.0,
+          "starts": 92,
           "seasons": [
             2020,
             2021,
@@ -13331,8 +13386,8 @@
           "player": "James Cook III",
           "profile_key": "james cook",
           "position": "RB",
-          "points": 482.0,
-          "starts": 30,
+          "points": 491.0,
+          "starts": 31,
           "seasons": [
             2025,
             2026
@@ -13353,6 +13408,21 @@
           ]
         },
         {
+          "player": "New Orleans Saints",
+          "profile_key": "new orleans saints::d/st",
+          "position": "D/ST",
+          "points": 351.0,
+          "starts": 55,
+          "seasons": [
+            2021,
+            2022,
+            2023,
+            2024,
+            2025,
+            2026
+          ]
+        },
+        {
           "player": "Deebo Samuel Sr.",
           "profile_key": "deebo samuel",
           "position": "WR",
@@ -13366,29 +13436,13 @@
           ]
         },
         {
-          "player": "New Orleans Saints",
-          "profile_key": "new orleans saints::d/st",
-          "position": "D/ST",
-          "points": 339.0,
-          "starts": 54,
+          "player": "Jason Myers",
+          "profile_key": "jason myers",
+          "position": "K",
+          "points": 245.0,
+          "starts": 32,
           "seasons": [
-            2021,
-            2022,
-            2023,
-            2024,
-            2025,
-            2026
-          ]
-        },
-        {
-          "player": "Zay Flowers",
-          "profile_key": "zay flowers",
-          "position": "WR",
-          "points": 244.0,
-          "starts": 27,
-          "seasons": [
-            2023,
-            2024,
+            2020,
             2025,
             2026
           ]
@@ -13488,6 +13542,20 @@
           "position": "QB"
         },
         {
+          "group": "playoffs-closest-game",
+          "title": "Closest Playoff Game",
+          "category": "playoffs",
+          "unit": "pts",
+          "shame": false,
+          "rank": 1,
+          "value": 1.0,
+          "season": 2026,
+          "week": 16,
+          "week_label": "Semi-Finals",
+          "team": "CGK",
+          "team_name": "2 Billion Dollar Pitts"
+        },
+        {
           "group": "team-game-most-points",
           "title": "Most Points in a Game",
           "category": "team-game",
@@ -13541,22 +13609,6 @@
           "week_label": "Week 7",
           "team": "CGK",
           "team_name": "2 Billion Dollar Pitts"
-        },
-        {
-          "group": "player-game-fewest-points",
-          "title": "Fewest Points (Offensive Starter)",
-          "category": "player-game",
-          "unit": "pts",
-          "shame": true,
-          "rank": 2,
-          "value": -2.0,
-          "season": 2025,
-          "week": 13,
-          "week_label": "Week 13",
-          "team": "CGK",
-          "team_name": "Josh Allen's Deleted Tweets",
-          "player": "Zay Flowers",
-          "position": "WR"
         },
         {
           "group": "player-game-most-points-non-qb",
@@ -13627,6 +13679,22 @@
           "team_name": "2 Billion Dollar Pitts"
         },
         {
+          "group": "player-game-fewest-points",
+          "title": "Fewest Points (Offensive Starter)",
+          "category": "player-game",
+          "unit": "pts",
+          "shame": true,
+          "rank": 3,
+          "value": -2.0,
+          "season": 2025,
+          "week": 13,
+          "week_label": "Week 13",
+          "team": "CGK",
+          "team_name": "Josh Allen's Deleted Tweets",
+          "player": "Zay Flowers",
+          "position": "WR"
+        },
+        {
           "group": "player-game-most-points",
           "title": "Most Points in a Game",
           "category": "player-game",
@@ -13660,7 +13728,7 @@
         "code": "CGK",
         "owner": "Connor Kaminska",
         "count": 2,
-        "games": 115,
+        "games": 116,
         "latest": {
           "season": 2022,
           "week": 6,
@@ -13669,7 +13737,7 @@
           "score": 100.0
         }
       },
-      "playoff_games": 9
+      "playoff_games": 10
     },
     "GSA": {
       "code": "GSA",
@@ -13686,7 +13754,7 @@
         "second": 1,
         "third": 0,
         "last_place": 0,
-        "prestige": "3.63"
+        "prestige": "3.65"
       },
       "teams": [
         {
@@ -13945,22 +14013,22 @@
           "opponent": "JRW",
           "name": "Joe W.",
           "wins": 7,
-          "losses": 6,
+          "losses": 7,
           "ties": 0,
-          "points_for": 1157.0,
-          "points_against": 1022.0,
+          "points_for": 1227.0,
+          "points_against": 1105.0,
           "playoff_wins": 0,
           "playoff_losses": 0,
           "last": {
             "season": 2026,
-            "week": 13,
-            "week_label": "Week 13",
+            "week": 16,
+            "week_label": "Semi-Finals",
             "team": "GSA",
-            "score": 78.0,
-            "opponent_score": 69.0,
-            "result": "W"
+            "score": 70.0,
+            "opponent_score": 83.0,
+            "result": "L"
           },
-          "record": "7-6"
+          "record": "7-7"
         },
         {
           "opponent": "SLS",
@@ -14005,6 +14073,27 @@
           "record": "8-3"
         },
         {
+          "opponent": "JDK",
+          "name": "Joe K.",
+          "wins": 8,
+          "losses": 2,
+          "ties": 0,
+          "points_for": 872.0,
+          "points_against": 779.0,
+          "playoff_wins": 1,
+          "playoff_losses": 0,
+          "last": {
+            "season": 2026,
+            "week": 16,
+            "week_label": "Semi-Finals",
+            "team": "GSA",
+            "score": 70.0,
+            "opponent_score": 83.0,
+            "result": "L"
+          },
+          "record": "8-2"
+        },
+        {
           "opponent": "SRY",
           "name": "Spencer",
           "wins": 4,
@@ -14024,27 +14113,6 @@
             "result": "L"
           },
           "record": "4-6"
-        },
-        {
-          "opponent": "JDK",
-          "name": "Joe K.",
-          "wins": 8,
-          "losses": 1,
-          "ties": 0,
-          "points_for": 802.0,
-          "points_against": 696.0,
-          "playoff_wins": 1,
-          "playoff_losses": 0,
-          "last": {
-            "season": 2026,
-            "week": 13,
-            "week_label": "Week 13",
-            "team": "GSA",
-            "score": 78.0,
-            "opponent_score": 69.0,
-            "result": "W"
-          },
-          "record": "8-1"
         },
         {
           "opponent": "TJG",
@@ -14638,7 +14706,7 @@
         "code": "GSA",
         "owner": "Griff",
         "count": 0,
-        "games": 115,
+        "games": 116,
         "latest": null
       },
       "playoff_games": 9
@@ -14653,7 +14721,7 @@
         "points_for": 1224.0,
         "ppg": 81.6,
         "playoff_berths": 1,
-        "playoff_record": "0-0",
+        "playoff_record": "0-1",
         "rings": 0,
         "second": 0,
         "third": 0,
@@ -14753,6 +14821,27 @@
             "result": "W"
           },
           "record": "2-0"
+        },
+        {
+          "opponent": "CGK",
+          "name": "Connor Kaminska",
+          "wins": 0,
+          "losses": 2,
+          "ties": 0,
+          "points_for": 173.0,
+          "points_against": 190.0,
+          "playoff_wins": 0,
+          "playoff_losses": 1,
+          "last": {
+            "season": 2026,
+            "week": 16,
+            "week_label": "Semi-Finals",
+            "team": "CWR",
+            "score": 83.0,
+            "opponent_score": 84.0,
+            "result": "L"
+          },
+          "record": "0-2"
         },
         {
           "opponent": "GSA",
@@ -14881,27 +14970,6 @@
           "record": "1-0"
         },
         {
-          "opponent": "CGK",
-          "name": "Connor Kaminska",
-          "wins": 0,
-          "losses": 1,
-          "ties": 0,
-          "points_for": 90.0,
-          "points_against": 106.0,
-          "playoff_wins": 0,
-          "playoff_losses": 0,
-          "last": {
-            "season": 2026,
-            "week": 5,
-            "week_label": "Week 5",
-            "team": "CWR",
-            "score": 90.0,
-            "opponent_score": 106.0,
-            "result": "L"
-          },
-          "record": "0-1"
-        },
-        {
           "opponent": "JDK",
           "name": "Joe K.",
           "wins": 1,
@@ -14959,8 +15027,8 @@
           "player": "Jonathan Taylor",
           "profile_key": "jonathan taylor",
           "position": "RB",
-          "points": 153.0,
-          "starts": 13,
+          "points": 165.0,
+          "starts": 14,
           "seasons": [
             2026
           ]
@@ -14969,8 +15037,8 @@
           "player": "Trevor Lawrence",
           "profile_key": "trevor lawrence",
           "position": "QB",
-          "points": 137.0,
-          "starts": 6,
+          "points": 154.0,
+          "starts": 7,
           "seasons": [
             2026
           ]
@@ -14989,8 +15057,28 @@
           "player": "Isaiah Likely",
           "profile_key": "isaiah likely",
           "position": "TE",
+          "points": 96.0,
+          "starts": 11,
+          "seasons": [
+            2026
+          ]
+        },
+        {
+          "player": "Houston Texans",
+          "profile_key": "houston texans::d/st",
+          "position": "D/ST",
+          "points": 82.0,
+          "starts": 12,
+          "seasons": [
+            2026
+          ]
+        },
+        {
+          "player": "Cam Little",
+          "profile_key": "cam little",
+          "position": "K",
           "points": 81.0,
-          "starts": 10,
+          "starts": 8,
           "seasons": [
             2026
           ]
@@ -15001,26 +15089,6 @@
           "position": "QB",
           "points": 78.0,
           "starts": 5,
-          "seasons": [
-            2026
-          ]
-        },
-        {
-          "player": "Houston Texans",
-          "profile_key": "houston texans::d/st",
-          "position": "D/ST",
-          "points": 73.0,
-          "starts": 11,
-          "seasons": [
-            2026
-          ]
-        },
-        {
-          "player": "Cam Little",
-          "profile_key": "cam little",
-          "position": "K",
-          "points": 66.0,
-          "starts": 7,
           "seasons": [
             2026
           ]
@@ -15066,7 +15134,7 @@
         "code": "JTR",
         "owner": "Jack Reardon",
         "count": 1,
-        "games": 15,
+        "games": 16,
         "latest": {
           "season": 2026,
           "week": 10,
@@ -15075,7 +15143,7 @@
           "score": 112.0
         }
       },
-      "playoff_games": 0
+      "playoff_games": 1
     },
     "SLS": {
       "code": "SLS",
@@ -15087,12 +15155,12 @@
         "points_for": 7778.0,
         "ppg": 87.4,
         "playoff_berths": 5,
-        "playoff_record": "2-6",
+        "playoff_record": "3-6",
         "rings": 0,
         "second": 0,
         "third": 2,
         "last_place": 0,
-        "prestige": "1.88"
+        "prestige": "1.95"
       },
       "teams": [
         {
@@ -15325,6 +15393,27 @@
           "record": "3-9"
         },
         {
+          "opponent": "SRY",
+          "name": "Spencer",
+          "wins": 9,
+          "losses": 3,
+          "ties": 0,
+          "points_for": 1063.0,
+          "points_against": 903.0,
+          "playoff_wins": 1,
+          "playoff_losses": 0,
+          "last": {
+            "season": 2026,
+            "week": 16,
+            "week_label": "Semi-Finals",
+            "team": "SLS",
+            "score": 66.0,
+            "opponent_score": 61.0,
+            "result": "W"
+          },
+          "record": "9-3"
+        },
+        {
           "opponent": "CWR",
           "name": "Redacted Reardon",
           "wins": 6,
@@ -15365,27 +15454,6 @@
             "result": "L"
           },
           "record": "7-4"
-        },
-        {
-          "opponent": "SRY",
-          "name": "Spencer",
-          "wins": 8,
-          "losses": 3,
-          "ties": 0,
-          "points_for": 997.0,
-          "points_against": 842.0,
-          "playoff_wins": 0,
-          "playoff_losses": 0,
-          "last": {
-            "season": 2026,
-            "week": 5,
-            "week_label": "Week 5",
-            "team": "SLS",
-            "score": 116.0,
-            "opponent_score": 103.0,
-            "result": "W"
-          },
-          "record": "8-3"
         },
         {
           "opponent": "AYP",
@@ -15430,6 +15498,27 @@
           "record": "7-3"
         },
         {
+          "opponent": "TJG",
+          "name": "Tim",
+          "wins": 7,
+          "losses": 3,
+          "ties": 0,
+          "points_for": 864.0,
+          "points_against": 732.0,
+          "playoff_wins": 1,
+          "playoff_losses": 0,
+          "last": {
+            "season": 2026,
+            "week": 16,
+            "week_label": "Semi-Finals",
+            "team": "SLS",
+            "score": 66.0,
+            "opponent_score": 61.0,
+            "result": "W"
+          },
+          "record": "7-3"
+        },
+        {
           "opponent": "JDK",
           "name": "Joe K.",
           "wins": 4,
@@ -15449,27 +15538,6 @@
             "result": "W"
           },
           "record": "4-5"
-        },
-        {
-          "opponent": "TJG",
-          "name": "Tim",
-          "wins": 6,
-          "losses": 3,
-          "ties": 0,
-          "points_for": 798.0,
-          "points_against": 671.0,
-          "playoff_wins": 0,
-          "playoff_losses": 0,
-          "last": {
-            "season": 2026,
-            "week": 5,
-            "week_label": "Week 5",
-            "team": "SLS",
-            "score": 116.0,
-            "opponent_score": 103.0,
-            "result": "W"
-          },
-          "record": "6-3"
         },
         {
           "opponent": "AST",
@@ -15554,8 +15622,8 @@
           "player": "Josh Jacobs",
           "profile_key": "josh jacobs",
           "position": "RB",
-          "points": 781.0,
-          "starts": 58,
+          "points": 783.0,
+          "starts": 59,
           "seasons": [
             2022,
             2023,
@@ -15568,8 +15636,8 @@
           "player": "Joe Burrow",
           "profile_key": "joe burrow",
           "position": "QB",
-          "points": 532.0,
-          "starts": 21,
+          "points": 560.0,
+          "starts": 22,
           "seasons": [
             2022,
             2023,
@@ -15582,8 +15650,8 @@
           "player": "Tee Higgins",
           "profile_key": "tee higgins",
           "position": "WR",
-          "points": 410.0,
-          "starts": 42,
+          "points": 416.0,
+          "starts": 43,
           "seasons": [
             2022,
             2023,
@@ -15691,7 +15759,7 @@
           "category": "player-game",
           "unit": "pts",
           "shame": true,
-          "rank": 2,
+          "rank": 3,
           "value": -2.0,
           "season": 2026,
           "week": 12,
@@ -15722,7 +15790,7 @@
         "code": "SLS",
         "owner": "Stephen",
         "count": 1,
-        "games": 99,
+        "games": 100,
         "latest": {
           "season": 2023,
           "week": 16,
@@ -15731,7 +15799,7 @@
           "score": 121.0
         }
       },
-      "playoff_games": 4
+      "playoff_games": 5
     },
     "CWR": {
       "code": "CWR",
@@ -15743,12 +15811,12 @@
         "points_for": 8585.0,
         "ppg": 83.3,
         "playoff_berths": 4,
-        "playoff_record": "4-2",
+        "playoff_record": "4-3",
         "rings": 1,
         "second": 0,
         "third": 2,
         "last_place": 0,
-        "prestige": "2.21"
+        "prestige": "2.22"
       },
       "teams": [
         {
@@ -15997,6 +16065,27 @@
           "record": "9-5"
         },
         {
+          "opponent": "CGK",
+          "name": "Connor Kaminska",
+          "wins": 8,
+          "losses": 6,
+          "ties": 0,
+          "points_for": 1309.0,
+          "points_against": 1195.0,
+          "playoff_wins": 1,
+          "playoff_losses": 1,
+          "last": {
+            "season": 2026,
+            "week": 16,
+            "week_label": "Semi-Finals",
+            "team": "CWR",
+            "score": 83.0,
+            "opponent_score": 84.0,
+            "result": "L"
+          },
+          "record": "8-6"
+        },
+        {
           "opponent": "SRY",
           "name": "Spencer",
           "wins": 6,
@@ -16016,27 +16105,6 @@
             "result": "L"
           },
           "record": "6-8"
-        },
-        {
-          "opponent": "CGK",
-          "name": "Connor Kaminska",
-          "wins": 8,
-          "losses": 5,
-          "ties": 0,
-          "points_for": 1226.0,
-          "points_against": 1111.0,
-          "playoff_wins": 1,
-          "playoff_losses": 0,
-          "last": {
-            "season": 2026,
-            "week": 5,
-            "week_label": "Week 5",
-            "team": "CWR",
-            "score": 90.0,
-            "opponent_score": 106.0,
-            "result": "L"
-          },
-          "record": "8-5"
         },
         {
           "opponent": "JRW",
@@ -16233,8 +16301,8 @@
           "player": "Jonathan Taylor",
           "profile_key": "jonathan taylor",
           "position": "RB",
-          "points": 1038.0,
-          "starts": 72,
+          "points": 1050.0,
+          "starts": 73,
           "seasons": [
             2020,
             2021,
@@ -16313,8 +16381,8 @@
           "player": "Trevor Lawrence",
           "profile_key": "trevor lawrence",
           "position": "QB",
-          "points": 265.0,
-          "starts": 14,
+          "points": 282.0,
+          "starts": 15,
           "seasons": [
             2023,
             2024,
@@ -16427,7 +16495,7 @@
           "category": "player-game",
           "unit": "pts",
           "shame": true,
-          "rank": 2,
+          "rank": 3,
           "value": -2.0,
           "season": 2025,
           "week": 8,
@@ -16502,7 +16570,7 @@
         "code": "CWR",
         "owner": "Redacted Reardon",
         "count": 5,
-        "games": 113,
+        "games": 114,
         "latest": {
           "season": 2026,
           "week": 10,
@@ -16511,7 +16579,7 @@
           "score": 112.0
         }
       },
-      "playoff_games": 4
+      "playoff_games": 5
     },
     "TJG": {
       "code": "TJG",
@@ -16523,12 +16591,12 @@
         "points_for": 6532.0,
         "ppg": 87.1,
         "playoff_berths": 4,
-        "playoff_record": "3-3",
+        "playoff_record": "3-4",
         "rings": 1,
         "second": 1,
         "third": 0,
         "last_place": 1,
-        "prestige": "2.22"
+        "prestige": "2.23"
       },
       "teams": [
         {
@@ -16721,6 +16789,27 @@
           "record": "1-9"
         },
         {
+          "opponent": "SLS",
+          "name": "Stephen",
+          "wins": 3,
+          "losses": 7,
+          "ties": 0,
+          "points_for": 732.0,
+          "points_against": 864.0,
+          "playoff_wins": 0,
+          "playoff_losses": 1,
+          "last": {
+            "season": 2026,
+            "week": 16,
+            "week_label": "Semi-Finals",
+            "team": "S/T",
+            "score": 61.0,
+            "opponent_score": 66.0,
+            "result": "L"
+          },
+          "record": "3-7"
+        },
+        {
           "opponent": "AYP",
           "name": "Arnav",
           "wins": 4,
@@ -16782,27 +16871,6 @@
             "result": "W"
           },
           "record": "7-2"
-        },
-        {
-          "opponent": "SLS",
-          "name": "Stephen",
-          "wins": 3,
-          "losses": 6,
-          "ties": 0,
-          "points_for": 671.0,
-          "points_against": 798.0,
-          "playoff_wins": 0,
-          "playoff_losses": 0,
-          "last": {
-            "season": 2026,
-            "week": 5,
-            "week_label": "Week 5",
-            "team": "S/T",
-            "score": 103.0,
-            "opponent_score": 116.0,
-            "result": "L"
-          },
-          "record": "3-6"
         },
         {
           "opponent": "GSA",
@@ -16915,8 +16983,8 @@
           "player": "Jahmyr Gibbs",
           "profile_key": "jahmyr gibbs",
           "position": "RB",
-          "points": 973.0,
-          "starts": 57,
+          "points": 993.0,
+          "starts": 58,
           "seasons": [
             2023,
             2024,
@@ -16928,8 +16996,8 @@
           "player": "Amon-Ra St. Brown",
           "profile_key": "amon ra st brown",
           "position": "WR",
-          "points": 762.0,
-          "starts": 67,
+          "points": 772.0,
+          "starts": 68,
           "seasons": [
             2022,
             2023,
@@ -16942,8 +17010,8 @@
           "player": "Kyren Williams",
           "profile_key": "kyren williams",
           "position": "RB",
-          "points": 645.0,
-          "starts": 47,
+          "points": 649.0,
+          "starts": 48,
           "seasons": [
             2023,
             2024,
@@ -16980,8 +17048,8 @@
           "player": "Trey McBride",
           "profile_key": "trey mcbride",
           "position": "TE",
-          "points": 414.0,
-          "starts": 48,
+          "points": 416.0,
+          "starts": 49,
           "seasons": [
             2022,
             2023,
@@ -17018,8 +17086,8 @@
           "player": "Minnesota Vikings",
           "profile_key": "minnesota vikings::d/st",
           "position": "D/ST",
-          "points": 236.0,
-          "starts": 29,
+          "points": 244.0,
+          "starts": 30,
           "seasons": [
             2024,
             2025,
@@ -17226,7 +17294,7 @@
         "code": "TJG",
         "owner": "Tim",
         "count": 3,
-        "games": 82,
+        "games": 83,
         "latest": {
           "season": 2026,
           "week": 14,
@@ -17235,7 +17303,7 @@
           "score": 103.0
         }
       },
-      "playoff_games": 5
+      "playoff_games": 6
     },
     "SRY": {
       "code": "SRY",
@@ -17247,12 +17315,12 @@
         "points_for": 7768.0,
         "ppg": 87.3,
         "playoff_berths": 4,
-        "playoff_record": "3-3",
+        "playoff_record": "3-4",
         "rings": 1,
         "second": 1,
         "third": 0,
         "last_place": 1,
-        "prestige": "2.09"
+        "prestige": "2.10"
       },
       "teams": [
         {
@@ -17480,6 +17548,27 @@
           "record": "7-6"
         },
         {
+          "opponent": "SLS",
+          "name": "Stephen",
+          "wins": 3,
+          "losses": 9,
+          "ties": 0,
+          "points_for": 903.0,
+          "points_against": 1063.0,
+          "playoff_wins": 0,
+          "playoff_losses": 1,
+          "last": {
+            "season": 2026,
+            "week": 16,
+            "week_label": "Semi-Finals",
+            "team": "S/T",
+            "score": 61.0,
+            "opponent_score": 66.0,
+            "result": "L"
+          },
+          "record": "3-9"
+        },
+        {
           "opponent": "JRW",
           "name": "Joe W.",
           "wins": 6,
@@ -17520,27 +17609,6 @@
             "result": "W"
           },
           "record": "7-3-1"
-        },
-        {
-          "opponent": "SLS",
-          "name": "Stephen",
-          "wins": 3,
-          "losses": 8,
-          "ties": 0,
-          "points_for": 842.0,
-          "points_against": 997.0,
-          "playoff_wins": 0,
-          "playoff_losses": 0,
-          "last": {
-            "season": 2026,
-            "week": 5,
-            "week_label": "Week 5",
-            "team": "S/T",
-            "score": 103.0,
-            "opponent_score": 116.0,
-            "result": "L"
-          },
-          "record": "3-8"
         },
         {
           "opponent": "CGK",
@@ -17695,8 +17763,8 @@
           "player": "Jahmyr Gibbs",
           "profile_key": "jahmyr gibbs",
           "position": "RB",
-          "points": 973.0,
-          "starts": 57,
+          "points": 993.0,
+          "starts": 58,
           "seasons": [
             2023,
             2024,
@@ -17708,8 +17776,8 @@
           "player": "Amon-Ra St. Brown",
           "profile_key": "amon ra st brown",
           "position": "WR",
-          "points": 762.0,
-          "starts": 67,
+          "points": 772.0,
+          "starts": 68,
           "seasons": [
             2022,
             2023,
@@ -17722,8 +17790,8 @@
           "player": "Kyren Williams",
           "profile_key": "kyren williams",
           "position": "RB",
-          "points": 645.0,
-          "starts": 47,
+          "points": 649.0,
+          "starts": 48,
           "seasons": [
             2023,
             2024,
@@ -17760,8 +17828,8 @@
           "player": "Trey McBride",
           "profile_key": "trey mcbride",
           "position": "TE",
-          "points": 414.0,
-          "starts": 48,
+          "points": 416.0,
+          "starts": 49,
           "seasons": [
             2022,
             2023,
@@ -17808,8 +17876,8 @@
           "player": "Minnesota Vikings",
           "profile_key": "minnesota vikings::d/st",
           "position": "D/ST",
-          "points": 236.0,
-          "starts": 29,
+          "points": 244.0,
+          "starts": 30,
           "seasons": [
             2024,
             2025,
@@ -18005,7 +18073,7 @@
         "code": "SRY",
         "owner": "Spencer",
         "count": 3,
-        "games": 98,
+        "games": 99,
         "latest": {
           "season": 2026,
           "week": 14,
@@ -18014,7 +18082,7 @@
           "score": 103.0
         }
       },
-      "playoff_games": 5
+      "playoff_games": 6
     },
     "JDK": {
       "code": "JDK",
@@ -18221,6 +18289,27 @@
           "record": "3-7"
         },
         {
+          "opponent": "GSA",
+          "name": "Griff",
+          "wins": 2,
+          "losses": 8,
+          "ties": 0,
+          "points_for": 779.0,
+          "points_against": 872.0,
+          "playoff_wins": 0,
+          "playoff_losses": 1,
+          "last": {
+            "season": 2026,
+            "week": 16,
+            "week_label": "Semi-Finals",
+            "team": "J/J",
+            "score": 83.0,
+            "opponent_score": 70.0,
+            "result": "W"
+          },
+          "record": "2-8"
+        },
+        {
           "opponent": "CWR",
           "name": "Redacted Reardon",
           "wins": 3,
@@ -18261,27 +18350,6 @@
             "result": "L"
           },
           "record": "4-5"
-        },
-        {
-          "opponent": "GSA",
-          "name": "Griff",
-          "wins": 1,
-          "losses": 8,
-          "ties": 0,
-          "points_for": 696.0,
-          "points_against": 802.0,
-          "playoff_wins": 0,
-          "playoff_losses": 1,
-          "last": {
-            "season": 2026,
-            "week": 13,
-            "week_label": "Week 13",
-            "team": "J/J",
-            "score": 69.0,
-            "opponent_score": 78.0,
-            "result": "L"
-          },
-          "record": "1-8"
         },
         {
           "opponent": "SLS",
@@ -18618,7 +18686,7 @@
         "code": "JDK",
         "owner": "Joe K.",
         "count": 3,
-        "games": 80,
+        "games": 81,
         "latest": {
           "season": 2026,
           "week": 11,
@@ -19042,22 +19110,22 @@
           "opponent": "AST",
           "name": "Anagh",
           "wins": 3,
-          "losses": 2,
+          "losses": 3,
           "ties": 0,
-          "points_for": 352.0,
-          "points_against": 359.0,
+          "points_for": 407.0,
+          "points_against": 426.0,
           "playoff_wins": 0,
           "playoff_losses": 0,
           "last": {
             "season": 2026,
-            "week": 5,
-            "week_label": "Week 5",
+            "week": 16,
+            "week_label": "Semi-Finals",
             "team": "AYP",
-            "score": 97.0,
-            "opponent_score": 60.0,
-            "result": "W"
+            "score": 55.0,
+            "opponent_score": 67.0,
+            "result": "L"
           },
-          "record": "3-2"
+          "record": "3-3"
         },
         {
           "opponent": "RCP",
@@ -19325,7 +19393,7 @@
         "code": "AYP",
         "owner": "Arnav",
         "count": 4,
-        "games": 113,
+        "games": 114,
         "latest": {
           "season": 2026,
           "week": 9,
@@ -19583,6 +19651,27 @@
           "record": "3-12"
         },
         {
+          "opponent": "GSA",
+          "name": "Griff",
+          "wins": 7,
+          "losses": 7,
+          "ties": 0,
+          "points_for": 1105.0,
+          "points_against": 1227.0,
+          "playoff_wins": 0,
+          "playoff_losses": 0,
+          "last": {
+            "season": 2026,
+            "week": 16,
+            "week_label": "Semi-Finals",
+            "team": "J/J",
+            "score": 83.0,
+            "opponent_score": 70.0,
+            "result": "W"
+          },
+          "record": "7-7"
+        },
+        {
           "opponent": "AYP",
           "name": "Arnav",
           "wins": 5,
@@ -19602,27 +19691,6 @@
             "result": "L"
           },
           "record": "5-8"
-        },
-        {
-          "opponent": "GSA",
-          "name": "Griff",
-          "wins": 6,
-          "losses": 7,
-          "ties": 0,
-          "points_for": 1022.0,
-          "points_against": 1157.0,
-          "playoff_wins": 0,
-          "playoff_losses": 0,
-          "last": {
-            "season": 2026,
-            "week": 13,
-            "week_label": "Week 13",
-            "team": "J/J",
-            "score": 69.0,
-            "opponent_score": 78.0,
-            "result": "L"
-          },
-          "record": "6-7"
         },
         {
           "opponent": "CWR",
@@ -20071,7 +20139,7 @@
         "code": "JRW",
         "owner": "Joe W.",
         "count": 4,
-        "games": 112,
+        "games": 113,
         "latest": {
           "season": 2026,
           "week": 11,
@@ -20733,6 +20801,22 @@
           "team_name": "OmaRyan it's So Big"
         },
         {
+          "group": "player-game-fewest-points",
+          "title": "Fewest Points (Offensive Starter)",
+          "category": "player-game",
+          "unit": "pts",
+          "shame": true,
+          "rank": 2,
+          "value": -4.0,
+          "season": 2026,
+          "week": 16,
+          "week_label": "Semi-Finals",
+          "team": "RPA",
+          "team_name": "OmaRyan it's So Big",
+          "player": "Derrick Henry",
+          "position": "RB"
+        },
+        {
           "group": "player-game-playoff-points",
           "title": "Most Points in a Playoff Game",
           "category": "player-game",
@@ -20767,7 +20851,7 @@
         "code": "RPA",
         "owner": "Ryan A.",
         "count": 3,
-        "games": 96,
+        "games": 97,
         "latest": {
           "season": 2026,
           "week": 8,
@@ -22031,7 +22115,7 @@
         "code": "WJK",
         "owner": "Bill",
         "count": 1,
-        "games": 110,
+        "games": 111,
         "latest": {
           "season": 2022,
           "week": 13,
@@ -22179,6 +22263,27 @@
           "record": "3-5"
         },
         {
+          "opponent": "AYP",
+          "name": "Arnav",
+          "wins": 3,
+          "losses": 3,
+          "ties": 0,
+          "points_for": 426.0,
+          "points_against": 407.0,
+          "playoff_wins": 0,
+          "playoff_losses": 0,
+          "last": {
+            "season": 2026,
+            "week": 16,
+            "week_label": "Semi-Finals",
+            "team": "AST",
+            "score": 67.0,
+            "opponent_score": 55.0,
+            "result": "W"
+          },
+          "record": "3-3"
+        },
+        {
           "opponent": "WJK",
           "name": "Bill",
           "wins": 4,
@@ -22282,27 +22387,6 @@
             "result": "L"
           },
           "record": "2-4"
-        },
-        {
-          "opponent": "AYP",
-          "name": "Arnav",
-          "wins": 2,
-          "losses": 3,
-          "ties": 0,
-          "points_for": 359.0,
-          "points_against": 352.0,
-          "playoff_wins": 0,
-          "playoff_losses": 0,
-          "last": {
-            "season": 2026,
-            "week": 5,
-            "week_label": "Week 5",
-            "team": "AST",
-            "score": 60.0,
-            "opponent_score": 97.0,
-            "result": "L"
-          },
-          "record": "2-3"
         },
         {
           "opponent": "CGK",
@@ -22576,7 +22660,7 @@
         "code": "AST",
         "owner": "Anagh",
         "count": 0,
-        "games": 49,
+        "games": 50,
         "latest": null
       },
       "playoff_games": 0
@@ -22940,8 +23024,8 @@
         "GSA"
       ],
       "first_season": 2020,
-      "record": "74-40-1",
-      "points_for": 10818.0,
+      "record": "74-41-1",
+      "points_for": 10888.0,
       "rings": 3,
       "playoff_berths": 5,
       "best_finish": {
@@ -23709,8 +23793,8 @@
         "CGK"
       ],
       "first_season": 2020,
-      "record": "76-36-3",
-      "points_for": 10807.0,
+      "record": "77-36-3",
+      "points_for": 10891.0,
       "rings": 1,
       "playoff_berths": 6,
       "best_finish": {
@@ -24039,6 +24123,20 @@
           "position": "QB"
         },
         {
+          "group": "playoffs-closest-game",
+          "title": "Closest Playoff Game",
+          "category": "playoffs",
+          "unit": "pts",
+          "shame": false,
+          "rank": 1,
+          "value": 1.0,
+          "season": 2026,
+          "week": 16,
+          "week_label": "Semi-Finals",
+          "team": "CGK",
+          "team_name": "2 Billion Dollar Pitts"
+        },
+        {
           "group": "team-game-most-points",
           "title": "Most Points in a Game",
           "category": "team-game",
@@ -24092,22 +24190,6 @@
           "week_label": "Week 7",
           "team": "CGK",
           "team_name": "2 Billion Dollar Pitts"
-        },
-        {
-          "group": "player-game-fewest-points",
-          "title": "Fewest Points (Offensive Starter)",
-          "category": "player-game",
-          "unit": "pts",
-          "shame": true,
-          "rank": 2,
-          "value": -2.0,
-          "season": 2025,
-          "week": 13,
-          "week_label": "Week 13",
-          "team": "CGK",
-          "team_name": "Josh Allen's Deleted Tweets",
-          "player": "Zay Flowers",
-          "position": "WR"
         },
         {
           "group": "player-game-most-points-non-qb",
@@ -24176,6 +24258,22 @@
           "season": 2026,
           "team": "CGK",
           "team_name": "2 Billion Dollar Pitts"
+        },
+        {
+          "group": "player-game-fewest-points",
+          "title": "Fewest Points (Offensive Starter)",
+          "category": "player-game",
+          "unit": "pts",
+          "shame": true,
+          "rank": 3,
+          "value": -2.0,
+          "season": 2025,
+          "week": 13,
+          "week_label": "Week 13",
+          "team": "CGK",
+          "team_name": "Josh Allen's Deleted Tweets",
+          "player": "Zay Flowers",
+          "position": "WR"
         },
         {
           "group": "player-game-most-points",
@@ -24349,8 +24447,8 @@
         "RPA"
       ],
       "first_season": 2020,
-      "record": "45-65-2",
-      "points_for": 8777.0,
+      "record": "46-65-2",
+      "points_for": 8861.0,
       "rings": 0,
       "playoff_berths": 1,
       "best_finish": {
@@ -24632,6 +24730,22 @@
           "team_name": "OmaRyan it's So Big"
         },
         {
+          "group": "player-game-fewest-points",
+          "title": "Fewest Points (Offensive Starter)",
+          "category": "player-game",
+          "unit": "pts",
+          "shame": true,
+          "rank": 2,
+          "value": -4.0,
+          "season": 2026,
+          "week": 16,
+          "week_label": "Semi-Finals",
+          "team": "RPA",
+          "team_name": "OmaRyan it's So Big",
+          "player": "Derrick Henry",
+          "position": "RB"
+        },
+        {
           "group": "player-game-playoff-points",
           "title": "Most Points in a Playoff Game",
           "category": "player-game",
@@ -24819,8 +24933,8 @@
         "S/T"
       ],
       "first_season": 2022,
-      "record": "43-39",
-      "points_for": 7155.0,
+      "record": "43-40",
+      "points_for": 7216.0,
       "rings": 1,
       "playoff_berths": 4,
       "best_finish": {
@@ -25315,8 +25429,8 @@
         "CWR"
       ],
       "first_season": 2020,
-      "record": "64-50",
-      "points_for": 9516.0,
+      "record": "64-51",
+      "points_for": 9599.0,
       "rings": 1,
       "playoff_berths": 4,
       "best_finish": {
@@ -25669,7 +25783,7 @@
           "category": "player-game",
           "unit": "pts",
           "shame": true,
-          "rank": 2,
+          "rank": 3,
           "value": -2.0,
           "season": 2025,
           "week": 8,
@@ -25885,8 +25999,8 @@
         "RCP"
       ],
       "first_season": 2020,
-      "record": "48-64",
-      "points_for": 9327.0,
+      "record": "49-64",
+      "points_for": 9410.0,
       "rings": 0,
       "playoff_berths": 2,
       "best_finish": {
@@ -26387,8 +26501,8 @@
         "SLS"
       ],
       "first_season": 2021,
-      "record": "56-43",
-      "points_for": 8606.0,
+      "record": "57-43",
+      "points_for": 8672.0,
       "rings": 0,
       "playoff_berths": 5,
       "best_finish": {
@@ -26653,7 +26767,7 @@
           "category": "player-game",
           "unit": "pts",
           "shame": true,
-          "rank": 2,
+          "rank": 3,
           "value": -2.0,
           "season": 2026,
           "week": 12,
@@ -26821,8 +26935,8 @@
         "AYP"
       ],
       "first_season": 2020,
-      "record": "47-64-2",
-      "points_for": 8937.0,
+      "record": "47-65-2",
+      "points_for": 8992.0,
       "rings": 0,
       "playoff_berths": 1,
       "best_finish": {
@@ -27266,8 +27380,8 @@
         "JRW"
       ],
       "first_season": 2020,
-      "record": "45-68",
-      "points_for": 8831.0,
+      "record": "46-68",
+      "points_for": 8898.0,
       "rings": 0,
       "playoff_berths": 1,
       "best_finish": {
@@ -27772,8 +27886,8 @@
         "WJK"
       ],
       "first_season": 2020,
-      "record": "44-69",
-      "points_for": 8147.0,
+      "record": "44-70",
+      "points_for": 8199.0,
       "rings": 0,
       "playoff_berths": 0,
       "best_finish": {
@@ -31208,8 +31322,8 @@
             "player": "Josh Allen",
             "profile_key": "josh allen",
             "position": "QB",
-            "points": 2867.0,
-            "starts": 107,
+            "points": 2898.0,
+            "starts": 108,
             "ppg": 26.8,
             "team": "CGK"
           },
@@ -31238,9 +31352,9 @@
             "player": "Derrick Henry",
             "profile_key": "derrick henry",
             "position": "RB",
-            "points": 1488.0,
-            "starts": 95,
-            "ppg": 15.7,
+            "points": 1484.0,
+            "starts": 96,
+            "ppg": 15.5,
             "team": "JDK"
           },
           {
@@ -31258,8 +31372,8 @@
             "player": "Dak Prescott",
             "profile_key": "dak prescott",
             "position": "QB",
-            "points": 1379.0,
-            "starts": 63,
+            "points": 1404.0,
+            "starts": 64,
             "ppg": 21.9,
             "team": "RPA"
           },
@@ -31268,9 +31382,9 @@
             "player": "Christian McCaffrey",
             "profile_key": "christian mccaffrey",
             "position": "RB",
-            "points": 1232.0,
-            "starts": 76,
-            "ppg": 16.2,
+            "points": 1236.0,
+            "starts": 77,
+            "ppg": 16.1,
             "team": "CGK"
           },
           {
@@ -31278,9 +31392,9 @@
             "player": "Jonathan Taylor",
             "profile_key": "jonathan taylor",
             "position": "RB",
-            "points": 1136.0,
-            "starts": 77,
-            "ppg": 14.8,
+            "points": 1148.0,
+            "starts": 78,
+            "ppg": 14.7,
             "team": "CWR"
           },
           {
@@ -31305,32 +31419,32 @@
           },
           {
             "rank": 11,
-            "player": "Josh Jacobs",
-            "profile_key": "josh jacobs",
-            "position": "RB",
-            "points": 1018.0,
-            "starts": 82,
-            "ppg": 12.4,
-            "team": "SLS"
-          },
-          {
-            "rank": 12,
             "player": "Ja'Marr Chase",
             "profile_key": "ja marr chase",
             "position": "WR",
-            "points": 1011.0,
-            "starts": 83,
-            "ppg": 12.2,
+            "points": 1020.0,
+            "starts": 84,
+            "ppg": 12.1,
             "team": "GSA"
+          },
+          {
+            "rank": 12,
+            "player": "Josh Jacobs",
+            "profile_key": "josh jacobs",
+            "position": "RB",
+            "points": 1020.0,
+            "starts": 83,
+            "ppg": 12.3,
+            "team": "SLS"
           },
           {
             "rank": 13,
             "player": "Jahmyr Gibbs",
             "profile_key": "jahmyr gibbs",
             "position": "RB",
-            "points": 994.0,
-            "starts": 58,
-            "ppg": 17.1,
+            "points": 1014.0,
+            "starts": 59,
+            "ppg": 17.2,
             "team": "S/T"
           },
           {
@@ -31338,8 +31452,8 @@
             "player": "Justin Jefferson",
             "profile_key": "justin jefferson",
             "position": "WR",
-            "points": 988.0,
-            "starts": 88,
+            "points": 993.0,
+            "starts": 89,
             "ppg": 11.2,
             "team": "RPA"
           },
@@ -31388,9 +31502,9 @@
             "player": "Travis Kelce",
             "profile_key": "travis kelce",
             "position": "TE",
-            "points": 901.0,
-            "starts": 93,
-            "ppg": 9.7,
+            "points": 907.0,
+            "starts": 94,
+            "ppg": 9.6,
             "team": "CGK"
           },
           {
@@ -31418,9 +31532,9 @@
             "player": "CeeDee Lamb",
             "profile_key": "ceedee lamb",
             "position": "WR",
-            "points": 827.0,
-            "starts": 76,
-            "ppg": 10.9,
+            "points": 834.0,
+            "starts": 77,
+            "ppg": 10.8,
             "team": "AST"
           },
           {
@@ -31428,8 +31542,8 @@
             "player": "Amon-Ra St. Brown",
             "profile_key": "amon ra st brown",
             "position": "WR",
-            "points": 781.0,
-            "starts": 69,
+            "points": 791.0,
+            "starts": 70,
             "ppg": 11.3,
             "team": "S/T"
           },
@@ -31460,8 +31574,8 @@
             "player": "Josh Allen",
             "profile_key": "josh allen",
             "position": "QB",
-            "points": 2867.0,
-            "starts": 107,
+            "points": 2898.0,
+            "starts": 108,
             "ppg": 26.8,
             "team": "CGK"
           },
@@ -31500,8 +31614,8 @@
             "player": "Dak Prescott",
             "profile_key": "dak prescott",
             "position": "QB",
-            "points": 1379.0,
-            "starts": 63,
+            "points": 1404.0,
+            "starts": 64,
             "ppg": 21.9,
             "team": "RPA"
           },
@@ -31550,9 +31664,9 @@
             "player": "Brock Purdy",
             "profile_key": "brock purdy",
             "position": "QB",
-            "points": 712.0,
-            "starts": 33,
-            "ppg": 21.6,
+            "points": 714.0,
+            "starts": 34,
+            "ppg": 21.0,
             "team": "WJK"
           },
           {
@@ -31560,9 +31674,9 @@
             "player": "Jordan Love",
             "profile_key": "jordan love",
             "position": "QB",
-            "points": 689.0,
-            "starts": 34,
-            "ppg": 20.3,
+            "points": 707.0,
+            "starts": 35,
+            "ppg": 20.2,
             "team": "J/J"
           },
           {
@@ -31580,9 +31694,9 @@
             "player": "Joe Burrow",
             "profile_key": "joe burrow",
             "position": "QB",
-            "points": 624.0,
-            "starts": 25,
-            "ppg": 25.0,
+            "points": 652.0,
+            "starts": 26,
+            "ppg": 25.1,
             "team": "SLS"
           },
           {
@@ -31597,6 +31711,16 @@
           },
           {
             "rank": 15,
+            "player": "Trevor Lawrence",
+            "profile_key": "trevor lawrence",
+            "position": "QB",
+            "points": 478.0,
+            "starts": 24,
+            "ppg": 19.9,
+            "team": "CWR"
+          },
+          {
+            "rank": 16,
             "player": "Jayden Daniels",
             "profile_key": "jayden daniels",
             "position": "QB",
@@ -31606,7 +31730,7 @@
             "team": "J/J"
           },
           {
-            "rank": 16,
+            "rank": 17,
             "player": "C.J. Stroud",
             "profile_key": "c j stroud",
             "position": "QB",
@@ -31614,16 +31738,6 @@
             "starts": 28,
             "ppg": 17.0,
             "team": "S/T"
-          },
-          {
-            "rank": 17,
-            "player": "Trevor Lawrence",
-            "profile_key": "trevor lawrence",
-            "position": "QB",
-            "points": 461.0,
-            "starts": 23,
-            "ppg": 20.0,
-            "team": "CWR"
           },
           {
             "rank": 18,
@@ -31667,6 +31781,16 @@
           },
           {
             "rank": 22,
+            "player": "Sam Darnold",
+            "profile_key": "sam darnold",
+            "position": "QB",
+            "points": 340.0,
+            "starts": 17,
+            "ppg": 20.0,
+            "team": "AYP"
+          },
+          {
+            "rank": 23,
             "player": "Justin Fields",
             "profile_key": "justin fields",
             "position": "QB",
@@ -31674,16 +31798,6 @@
             "starts": 19,
             "ppg": 17.3,
             "team": "CWR"
-          },
-          {
-            "rank": 23,
-            "player": "Sam Darnold",
-            "profile_key": "sam darnold",
-            "position": "QB",
-            "points": 328.0,
-            "starts": 16,
-            "ppg": 20.5,
-            "team": "AYP"
           },
           {
             "rank": 24,
@@ -31712,9 +31826,9 @@
             "player": "Derrick Henry",
             "profile_key": "derrick henry",
             "position": "RB",
-            "points": 1488.0,
-            "starts": 95,
-            "ppg": 15.7,
+            "points": 1484.0,
+            "starts": 96,
+            "ppg": 15.5,
             "team": "JDK"
           },
           {
@@ -31722,9 +31836,9 @@
             "player": "Christian McCaffrey",
             "profile_key": "christian mccaffrey",
             "position": "RB",
-            "points": 1232.0,
-            "starts": 76,
-            "ppg": 16.2,
+            "points": 1236.0,
+            "starts": 77,
+            "ppg": 16.1,
             "team": "CGK"
           },
           {
@@ -31732,9 +31846,9 @@
             "player": "Jonathan Taylor",
             "profile_key": "jonathan taylor",
             "position": "RB",
-            "points": 1136.0,
-            "starts": 77,
-            "ppg": 14.8,
+            "points": 1148.0,
+            "starts": 78,
+            "ppg": 14.7,
             "team": "CWR"
           },
           {
@@ -31742,9 +31856,9 @@
             "player": "Josh Jacobs",
             "profile_key": "josh jacobs",
             "position": "RB",
-            "points": 1018.0,
-            "starts": 82,
-            "ppg": 12.4,
+            "points": 1020.0,
+            "starts": 83,
+            "ppg": 12.3,
             "team": "SLS"
           },
           {
@@ -31752,9 +31866,9 @@
             "player": "Jahmyr Gibbs",
             "profile_key": "jahmyr gibbs",
             "position": "RB",
-            "points": 994.0,
-            "starts": 58,
-            "ppg": 17.1,
+            "points": 1014.0,
+            "starts": 59,
+            "ppg": 17.2,
             "team": "S/T"
           },
           {
@@ -31792,9 +31906,9 @@
             "player": "James Cook III",
             "profile_key": "james cook",
             "position": "RB",
-            "points": 749.0,
-            "starts": 52,
-            "ppg": 14.4,
+            "points": 758.0,
+            "starts": 53,
+            "ppg": 14.3,
             "team": "CGK"
           },
           {
@@ -31812,9 +31926,9 @@
             "player": "Kyren Williams",
             "profile_key": "kyren williams",
             "position": "RB",
-            "points": 657.0,
-            "starts": 48,
-            "ppg": 13.7,
+            "points": 661.0,
+            "starts": 49,
+            "ppg": 13.5,
             "team": "S/T"
           },
           {
@@ -31842,8 +31956,8 @@
             "player": "Tony Pollard",
             "profile_key": "tony pollard",
             "position": "RB",
-            "points": 579.0,
-            "starts": 50,
+            "points": 594.0,
+            "starts": 51,
             "ppg": 11.6,
             "team": "AST"
           },
@@ -31872,13 +31986,23 @@
             "player": "Kenneth Walker III",
             "profile_key": "kenneth walker",
             "position": "RB",
-            "points": 507.0,
-            "starts": 40,
+            "points": 520.0,
+            "starts": 41,
             "ppg": 12.7,
             "team": "AYP"
           },
           {
             "rank": 18,
+            "player": "D'Andre Swift",
+            "profile_key": "d andre swift",
+            "position": "RB",
+            "points": 491.0,
+            "starts": 49,
+            "ppg": 10.0,
+            "team": "J/J"
+          },
+          {
+            "rank": 19,
             "player": "De'Von Achane",
             "profile_key": "de von achane",
             "position": "RB",
@@ -31888,7 +32012,7 @@
             "team": "AYP"
           },
           {
-            "rank": 19,
+            "rank": 20,
             "player": "Najee Harris",
             "profile_key": "najee harris",
             "position": "RB",
@@ -31898,7 +32022,7 @@
             "team": "RPA"
           },
           {
-            "rank": 20,
+            "rank": 21,
             "player": "David Montgomery",
             "profile_key": "david montgomery",
             "position": "RB",
@@ -31906,16 +32030,6 @@
             "starts": 50,
             "ppg": 9.6,
             "team": "AST"
-          },
-          {
-            "rank": 21,
-            "player": "D'Andre Swift",
-            "profile_key": "d andre swift",
-            "position": "RB",
-            "points": 472.0,
-            "starts": 48,
-            "ppg": 9.8,
-            "team": "S/T"
           },
           {
             "rank": 22,
@@ -31952,8 +32066,8 @@
             "player": "Chuba Hubbard",
             "profile_key": "chuba hubbard",
             "position": "RB",
-            "points": 391.0,
-            "starts": 27,
+            "points": 406.0,
+            "starts": 28,
             "ppg": 14.5,
             "team": "J/J"
           }
@@ -31964,9 +32078,9 @@
             "player": "Ja'Marr Chase",
             "profile_key": "ja marr chase",
             "position": "WR",
-            "points": 1011.0,
-            "starts": 83,
-            "ppg": 12.2,
+            "points": 1020.0,
+            "starts": 84,
+            "ppg": 12.1,
             "team": "GSA"
           },
           {
@@ -31974,8 +32088,8 @@
             "player": "Justin Jefferson",
             "profile_key": "justin jefferson",
             "position": "WR",
-            "points": 988.0,
-            "starts": 88,
+            "points": 993.0,
+            "starts": 89,
             "ppg": 11.2,
             "team": "RPA"
           },
@@ -32004,9 +32118,9 @@
             "player": "CeeDee Lamb",
             "profile_key": "ceedee lamb",
             "position": "WR",
-            "points": 827.0,
-            "starts": 76,
-            "ppg": 10.9,
+            "points": 834.0,
+            "starts": 77,
+            "ppg": 10.8,
             "team": "AST"
           },
           {
@@ -32014,8 +32128,8 @@
             "player": "Amon-Ra St. Brown",
             "profile_key": "amon ra st brown",
             "position": "WR",
-            "points": 781.0,
-            "starts": 69,
+            "points": 791.0,
+            "starts": 70,
             "ppg": 11.3,
             "team": "S/T"
           },
@@ -32064,9 +32178,9 @@
             "player": "DJ Moore",
             "profile_key": "dj moore",
             "position": "WR",
-            "points": 658.0,
-            "starts": 72,
-            "ppg": 9.1,
+            "points": 669.0,
+            "starts": 73,
+            "ppg": 9.2,
             "team": "WJK"
           },
           {
@@ -32074,9 +32188,9 @@
             "player": "Jaxon Smith-Njigba",
             "profile_key": "jaxon smith njigba",
             "position": "WR",
-            "points": 552.0,
-            "starts": 40,
-            "ppg": 13.8,
+            "points": 570.0,
+            "starts": 41,
+            "ppg": 13.9,
             "team": "RPA"
           },
           {
@@ -32094,9 +32208,9 @@
             "player": "Tee Higgins",
             "profile_key": "tee higgins",
             "position": "WR",
-            "points": 484.0,
-            "starts": 48,
-            "ppg": 10.1,
+            "points": 490.0,
+            "starts": 49,
+            "ppg": 10.0,
             "team": "SLS"
           },
           {
@@ -32121,6 +32235,16 @@
           },
           {
             "rank": 17,
+            "player": "Chris Olave",
+            "profile_key": "chris olave",
+            "position": "WR",
+            "points": 427.0,
+            "starts": 51,
+            "ppg": 8.4,
+            "team": "J/J"
+          },
+          {
+            "rank": 18,
             "player": "Keenan Allen",
             "profile_key": "keenan allen",
             "position": "WR",
@@ -32130,7 +32254,7 @@
             "team": "RCP"
           },
           {
-            "rank": 18,
+            "rank": 19,
             "player": "Nico Collins",
             "profile_key": "nico collins",
             "position": "WR",
@@ -32138,16 +32262,6 @@
             "starts": 43,
             "ppg": 9.7,
             "team": "SLS"
-          },
-          {
-            "rank": 19,
-            "player": "Chris Olave",
-            "profile_key": "chris olave",
-            "position": "WR",
-            "points": 414.0,
-            "starts": 50,
-            "ppg": 8.3,
-            "team": "J/J"
           },
           {
             "rank": 20,
@@ -32164,9 +32278,9 @@
             "player": "DeVonta Smith",
             "profile_key": "devonta smith",
             "position": "WR",
-            "points": 395.0,
-            "starts": 49,
-            "ppg": 8.1,
+            "points": 399.0,
+            "starts": 50,
+            "ppg": 8.0,
             "team": "AYP"
           },
           {
@@ -32216,9 +32330,9 @@
             "player": "Travis Kelce",
             "profile_key": "travis kelce",
             "position": "TE",
-            "points": 901.0,
-            "starts": 93,
-            "ppg": 9.7,
+            "points": 907.0,
+            "starts": 94,
+            "ppg": 9.6,
             "team": "CGK"
           },
           {
@@ -32226,9 +32340,9 @@
             "player": "George Kittle",
             "profile_key": "george kittle",
             "position": "TE",
-            "points": 747.0,
-            "starts": 84,
-            "ppg": 8.9,
+            "points": 749.0,
+            "starts": 85,
+            "ppg": 8.8,
             "team": "JRW"
           },
           {
@@ -32246,9 +32360,9 @@
             "player": "Trey McBride",
             "profile_key": "trey mcbride",
             "position": "TE",
-            "points": 432.0,
-            "starts": 49,
-            "ppg": 8.8,
+            "points": 434.0,
+            "starts": 50,
+            "ppg": 8.7,
             "team": "S/T"
           },
           {
@@ -32256,9 +32370,9 @@
             "player": "T.J. Hockenson",
             "profile_key": "t j hockenson",
             "position": "TE",
-            "points": 384.0,
-            "starts": 60,
-            "ppg": 6.4,
+            "points": 387.0,
+            "starts": 61,
+            "ppg": 6.3,
             "team": "AYP"
           },
           {
@@ -32266,8 +32380,8 @@
             "player": "Brock Bowers",
             "profile_key": "brock bowers",
             "position": "TE",
-            "points": 316.0,
-            "starts": 39,
+            "points": 325.0,
+            "starts": 40,
             "ppg": 8.1,
             "team": "WJK"
           },
@@ -32276,13 +32390,23 @@
             "player": "Sam LaPorta",
             "profile_key": "sam laporta",
             "position": "TE",
-            "points": 295.0,
-            "starts": 44,
-            "ppg": 6.7,
+            "points": 297.0,
+            "starts": 45,
+            "ppg": 6.6,
             "team": "AYP"
           },
           {
             "rank": 8,
+            "player": "Dalton Kincaid",
+            "profile_key": "dalton kincaid",
+            "position": "TE",
+            "points": 262.0,
+            "starts": 54,
+            "ppg": 4.9,
+            "team": "RPA"
+          },
+          {
+            "rank": 9,
             "player": "Darren Waller",
             "profile_key": "darren waller",
             "position": "TE",
@@ -32290,16 +32414,6 @@
             "starts": 43,
             "ppg": 5.9,
             "team": "WJK"
-          },
-          {
-            "rank": 9,
-            "player": "Dalton Kincaid",
-            "profile_key": "dalton kincaid",
-            "position": "TE",
-            "points": 251.0,
-            "starts": 53,
-            "ppg": 4.7,
-            "team": "RPA"
           },
           {
             "rank": 10,
@@ -32363,6 +32477,16 @@
           },
           {
             "rank": 16,
+            "player": "Harold Fannin Jr.",
+            "profile_key": "harold fannin",
+            "position": "TE",
+            "points": 124.0,
+            "starts": 18,
+            "ppg": 6.9,
+            "team": "SLS"
+          },
+          {
+            "rank": 17,
             "player": "Pat Freiermuth",
             "profile_key": "pat freiermuth",
             "position": "TE",
@@ -32372,23 +32496,13 @@
             "team": "SLS"
           },
           {
-            "rank": 17,
+            "rank": 18,
             "player": "Dalton Schultz",
             "profile_key": "dalton schultz",
             "position": "TE",
             "points": 121.0,
             "starts": 27,
             "ppg": 4.5,
-            "team": "SLS"
-          },
-          {
-            "rank": 18,
-            "player": "Harold Fannin Jr.",
-            "profile_key": "harold fannin",
-            "position": "TE",
-            "points": 119.0,
-            "starts": 17,
-            "ppg": 7.0,
             "team": "SLS"
           },
           {
@@ -32423,6 +32537,16 @@
           },
           {
             "rank": 22,
+            "player": "Isaiah Likely",
+            "profile_key": "isaiah likely",
+            "position": "TE",
+            "points": 99.0,
+            "starts": 13,
+            "ppg": 7.6,
+            "team": "CWR"
+          },
+          {
+            "rank": 23,
             "player": "Mike Gesicki",
             "profile_key": "mike gesicki",
             "position": "TE",
@@ -32432,7 +32556,7 @@
             "team": "RCP"
           },
           {
-            "rank": 23,
+            "rank": 24,
             "player": "Tyler Higbee",
             "profile_key": "tyler higbee",
             "position": "TE",
@@ -32440,16 +32564,6 @@
             "starts": 28,
             "ppg": 3.2,
             "team": "JRW"
-          },
-          {
-            "rank": 24,
-            "player": "Isaiah Likely",
-            "profile_key": "isaiah likely",
-            "position": "TE",
-            "points": 84.0,
-            "starts": 12,
-            "ppg": 7.0,
-            "team": "CWR"
           },
           {
             "rank": 25,
@@ -32518,13 +32632,23 @@
             "player": "Jason Myers",
             "profile_key": "jason myers",
             "position": "K",
-            "points": 310.0,
-            "starts": 42,
+            "points": 318.0,
+            "starts": 43,
             "ppg": 7.4,
             "team": "CGK"
           },
           {
             "rank": 7,
+            "player": "Evan McPherson",
+            "profile_key": "evan mcpherson",
+            "position": "K",
+            "points": 296.0,
+            "starts": 43,
+            "ppg": 6.9,
+            "team": "GSA"
+          },
+          {
+            "rank": 8,
             "player": "Brandon Aubrey",
             "profile_key": "brandon aubrey",
             "position": "K",
@@ -32534,17 +32658,17 @@
             "team": "S/T"
           },
           {
-            "rank": 8,
-            "player": "Evan McPherson",
-            "profile_key": "evan mcpherson",
+            "rank": 9,
+            "player": "Wil Lutz",
+            "profile_key": "wil lutz",
             "position": "K",
-            "points": 285.0,
-            "starts": 42,
-            "ppg": 6.8,
-            "team": "GSA"
+            "points": 268.0,
+            "starts": 43,
+            "ppg": 6.2,
+            "team": "RPA"
           },
           {
-            "rank": 9,
+            "rank": 10,
             "player": "Cameron Dicker",
             "profile_key": "cameron dicker",
             "position": "K",
@@ -32552,16 +32676,6 @@
             "starts": 37,
             "ppg": 7.1,
             "team": "SLS"
-          },
-          {
-            "rank": 10,
-            "player": "Wil Lutz",
-            "profile_key": "wil lutz",
-            "position": "K",
-            "points": 261.0,
-            "starts": 42,
-            "ppg": 6.2,
-            "team": "RPA"
           },
           {
             "rank": 11,
@@ -32585,23 +32699,23 @@
           },
           {
             "rank": 13,
-            "player": "Chris Boswell",
-            "profile_key": "chris boswell",
-            "position": "K",
-            "points": 205.0,
-            "starts": 29,
-            "ppg": 7.1,
-            "team": "WJK"
-          },
-          {
-            "rank": 14,
             "player": "Jake Bates",
             "profile_key": "jake bates",
             "position": "K",
-            "points": 205.0,
-            "starts": 28,
-            "ppg": 7.3,
+            "points": 208.0,
+            "starts": 29,
+            "ppg": 7.2,
             "team": "J/J"
+          },
+          {
+            "rank": 14,
+            "player": "Chris Boswell",
+            "profile_key": "chris boswell",
+            "position": "K",
+            "points": 204.0,
+            "starts": 30,
+            "ppg": 6.8,
+            "team": "WJK"
           },
           {
             "rank": 15,
@@ -32625,6 +32739,16 @@
           },
           {
             "rank": 17,
+            "player": "Will Reichard",
+            "profile_key": "will reichard",
+            "position": "K",
+            "points": 143.0,
+            "starts": 21,
+            "ppg": 6.8,
+            "team": "SLS"
+          },
+          {
+            "rank": 18,
             "player": "Greg Zuerlein",
             "profile_key": "greg zuerlein",
             "position": "K",
@@ -32634,7 +32758,7 @@
             "team": "MPA"
           },
           {
-            "rank": 18,
+            "rank": 19,
             "player": "Matt Prater",
             "profile_key": "matt prater",
             "position": "K",
@@ -32644,23 +32768,13 @@
             "team": "WJK"
           },
           {
-            "rank": 19,
-            "player": "Will Reichard",
-            "profile_key": "will reichard",
-            "position": "K",
-            "points": 138.0,
-            "starts": 20,
-            "ppg": 6.9,
-            "team": "SLS"
-          },
-          {
             "rank": 20,
             "player": "Cairo Santos",
             "profile_key": "cairo santos",
             "position": "K",
-            "points": 129.0,
-            "starts": 21,
-            "ppg": 6.1,
+            "points": 132.0,
+            "starts": 22,
+            "ppg": 6.0,
             "team": "WJK"
           },
           {
@@ -32675,6 +32789,16 @@
           },
           {
             "rank": 22,
+            "player": "Cam Little",
+            "profile_key": "cam little",
+            "position": "K",
+            "points": 113.0,
+            "starts": 14,
+            "ppg": 8.1,
+            "team": "CWR"
+          },
+          {
+            "rank": 23,
             "player": "Chase McLaughlin",
             "profile_key": "chase mclaughlin",
             "position": "K",
@@ -32684,7 +32808,7 @@
             "team": "J/J"
           },
           {
-            "rank": 23,
+            "rank": 24,
             "player": "Jake Moody",
             "profile_key": "jake moody",
             "position": "K",
@@ -32692,16 +32816,6 @@
             "starts": 15,
             "ppg": 6.7,
             "team": "JDK"
-          },
-          {
-            "rank": 24,
-            "player": "Cam Little",
-            "profile_key": "cam little",
-            "position": "K",
-            "points": 98.0,
-            "starts": 13,
-            "ppg": 7.5,
-            "team": "CWR"
           },
           {
             "rank": 25,
@@ -32730,9 +32844,9 @@
             "player": "San Francisco 49ers",
             "profile_key": "san francisco 49ers::d/st",
             "position": "D/ST",
-            "points": 494.0,
-            "starts": 74,
-            "ppg": 6.7,
+            "points": 497.0,
+            "starts": 75,
+            "ppg": 6.6,
             "team": "GSA"
           },
           {
@@ -32750,9 +32864,9 @@
             "player": "New Orleans Saints",
             "profile_key": "new orleans saints::d/st",
             "position": "D/ST",
-            "points": 366.0,
-            "starts": 61,
-            "ppg": 6.0,
+            "points": 378.0,
+            "starts": 62,
+            "ppg": 6.1,
             "team": "CGK"
           },
           {
@@ -32760,9 +32874,9 @@
             "player": "Baltimore Ravens",
             "profile_key": "baltimore ravens::d/st",
             "position": "D/ST",
-            "points": 361.0,
-            "starts": 63,
-            "ppg": 5.7,
+            "points": 368.0,
+            "starts": 64,
+            "ppg": 5.8,
             "team": "AYP"
           },
           {
@@ -32780,9 +32894,9 @@
             "player": "Denver Broncos",
             "profile_key": "denver broncos::d/st",
             "position": "D/ST",
-            "points": 299.0,
-            "starts": 55,
-            "ppg": 5.4,
+            "points": 307.0,
+            "starts": 56,
+            "ppg": 5.5,
             "team": "AST"
           },
           {
@@ -32830,8 +32944,8 @@
             "player": "Seattle Seahawks",
             "profile_key": "seattle seahawks::d/st",
             "position": "D/ST",
-            "points": 261.0,
-            "starts": 32,
+            "points": 269.0,
+            "starts": 33,
             "ppg": 8.2,
             "team": "SLS"
           },
@@ -32840,8 +32954,8 @@
             "player": "Minnesota Vikings",
             "profile_key": "minnesota vikings::d/st",
             "position": "D/ST",
-            "points": 259.0,
-            "starts": 35,
+            "points": 267.0,
+            "starts": 36,
             "ppg": 7.4,
             "team": "S/T"
           },
@@ -32870,8 +32984,8 @@
             "player": "Houston Texans",
             "profile_key": "houston texans::d/st",
             "position": "D/ST",
-            "points": 217.0,
-            "starts": 32,
+            "points": 226.0,
+            "starts": 33,
             "ppg": 6.8,
             "team": "CWR"
           },
@@ -32890,8 +33004,8 @@
             "player": "Green Bay Packers",
             "profile_key": "green bay packers::d/st",
             "position": "D/ST",
-            "points": 198.0,
-            "starts": 32,
+            "points": 203.0,
+            "starts": 33,
             "ppg": 6.2,
             "team": "J/J"
           },
@@ -32907,6 +33021,16 @@
           },
           {
             "rank": 20,
+            "player": "Jacksonville Jaguars",
+            "profile_key": "jacksonville jaguars::d/st",
+            "position": "D/ST",
+            "points": 169.0,
+            "starts": 26,
+            "ppg": 6.5,
+            "team": "WJK"
+          },
+          {
+            "rank": 21,
             "player": "Arizona Cardinals",
             "profile_key": "arizona cardinals::d/st",
             "position": "D/ST",
@@ -32916,7 +33040,7 @@
             "team": "RCP"
           },
           {
-            "rank": 21,
+            "rank": 22,
             "player": "Indianapolis Colts",
             "profile_key": "indianapolis colts::d/st",
             "position": "D/ST",
@@ -32924,16 +33048,6 @@
             "starts": 23,
             "ppg": 7.1,
             "team": "RPA"
-          },
-          {
-            "rank": 22,
-            "player": "Jacksonville Jaguars",
-            "profile_key": "jacksonville jaguars::d/st",
-            "position": "D/ST",
-            "points": 163.0,
-            "starts": 25,
-            "ppg": 6.5,
-            "team": "WJK"
           },
           {
             "rank": 23,
@@ -32960,9 +33074,9 @@
             "player": "Cincinnati Bengals",
             "profile_key": "cincinnati bengals::d/st",
             "position": "D/ST",
-            "points": 88.0,
-            "starts": 14,
-            "ppg": 6.3,
+            "points": 99.0,
+            "starts": 15,
+            "ppg": 6.6,
             "team": "CGK"
           }
         ],
@@ -33012,9 +33126,9 @@
             "player": "Kyle Shanahan",
             "profile_key": "kyle shanahan",
             "position": "HC",
-            "points": 87.0,
-            "starts": 54,
-            "ppg": 1.6,
+            "points": 85.0,
+            "starts": 55,
+            "ppg": 1.5,
             "team": "CWR"
           },
           {
@@ -33049,6 +33163,16 @@
           },
           {
             "rank": 9,
+            "player": "Zac Taylor",
+            "profile_key": "zac taylor",
+            "position": "HC",
+            "points": 54.0,
+            "starts": 30,
+            "ppg": 1.8,
+            "team": "RPA"
+          },
+          {
+            "rank": 10,
             "player": "Mike McCarthy",
             "profile_key": "mike mccarthy",
             "position": "HC",
@@ -33058,7 +33182,7 @@
             "team": "JDK"
           },
           {
-            "rank": 10,
+            "rank": 11,
             "player": "Mike McDaniel",
             "profile_key": "mike mcdaniel",
             "position": "HC",
@@ -33068,22 +33192,12 @@
             "team": "SLS"
           },
           {
-            "rank": 11,
-            "player": "Zac Taylor",
-            "profile_key": "zac taylor",
-            "position": "HC",
-            "points": 51.0,
-            "starts": 29,
-            "ppg": 1.8,
-            "team": "RPA"
-          },
-          {
             "rank": 12,
             "player": "Dan Campbell",
             "profile_key": "dan campbell",
             "position": "HC",
-            "points": 49.0,
-            "starts": 25,
+            "points": 51.0,
+            "starts": 26,
             "ppg": 2.0,
             "team": "GSA"
           },
@@ -33092,23 +33206,13 @@
             "player": "Kevin O\u2019Connell",
             "profile_key": "kevin o connell",
             "position": "HC",
-            "points": 46.0,
-            "starts": 33,
-            "ppg": 1.4,
+            "points": 45.0,
+            "starts": 34,
+            "ppg": 1.3,
             "team": "S/T"
           },
           {
             "rank": 14,
-            "player": "Mike Vrabel",
-            "profile_key": "mike vrabel",
-            "position": "HC",
-            "points": 45.0,
-            "starts": 39,
-            "ppg": 1.2,
-            "team": "S/T"
-          },
-          {
-            "rank": 15,
             "player": "Bruce Arians",
             "profile_key": "bruce arians",
             "position": "HC",
@@ -33116,6 +33220,16 @@
             "starts": 18,
             "ppg": 2.3,
             "team": "RPA"
+          },
+          {
+            "rank": 15,
+            "player": "Mike Vrabel",
+            "profile_key": "mike vrabel",
+            "position": "HC",
+            "points": 42.0,
+            "starts": 40,
+            "ppg": 1.1,
+            "team": "S/T"
           },
           {
             "rank": 16,
@@ -33129,6 +33243,16 @@
           },
           {
             "rank": 17,
+            "player": "DeMeco Ryans",
+            "profile_key": "demeco ryans",
+            "position": "HC",
+            "points": 24.0,
+            "starts": 24,
+            "ppg": 1.0,
+            "team": "J/J"
+          },
+          {
+            "rank": 18,
             "player": "Jim Harbaugh",
             "profile_key": "jim harbaugh",
             "position": "HC",
@@ -33138,7 +33262,7 @@
             "team": "SLS"
           },
           {
-            "rank": 18,
+            "rank": 19,
             "player": "Bill Belichick",
             "profile_key": "bill belichick",
             "position": "HC",
@@ -33148,17 +33272,17 @@
             "team": "RCP"
           },
           {
-            "rank": 19,
-            "player": "DeMeco Ryans",
-            "profile_key": "demeco ryans",
+            "rank": 20,
+            "player": "Liam Coen",
+            "profile_key": "liam coen",
             "position": "HC",
-            "points": 22.0,
-            "starts": 23,
-            "ppg": 1.0,
-            "team": "J/J"
+            "points": 21.0,
+            "starts": 10,
+            "ppg": 2.1,
+            "team": "AYP"
           },
           {
-            "rank": 20,
+            "rank": 21,
             "player": "Ben Johnson",
             "profile_key": "ben johnson",
             "position": "HC",
@@ -33166,16 +33290,6 @@
             "starts": 12,
             "ppg": 1.6,
             "team": "CWR"
-          },
-          {
-            "rank": 21,
-            "player": "Liam Coen",
-            "profile_key": "liam coen",
-            "position": "HC",
-            "points": 19.0,
-            "starts": 9,
-            "ppg": 2.1,
-            "team": "AYP"
           },
           {
             "rank": 22,
@@ -33199,6 +33313,16 @@
           },
           {
             "rank": 24,
+            "player": "Joe Brady",
+            "profile_key": "joe brady",
+            "position": "HC",
+            "points": 14.0,
+            "starts": 7,
+            "ppg": 2.0,
+            "team": "CGK"
+          },
+          {
+            "rank": 25,
             "player": "Todd Bowles",
             "profile_key": "todd bowles",
             "position": "HC",
@@ -33206,16 +33330,6 @@
             "starts": 19,
             "ppg": 0.7,
             "team": "WJK"
-          },
-          {
-            "rank": 25,
-            "player": "Joe Brady",
-            "profile_key": "joe brady",
-            "position": "HC",
-            "points": 12.0,
-            "starts": 6,
-            "ppg": 2.0,
-            "team": "CGK"
           }
         ],
         "OL": [
@@ -33224,9 +33338,9 @@
             "player": "Detroit Lions",
             "profile_key": "detroit lions::ol",
             "position": "OL",
-            "points": 106.0,
-            "starts": 43,
-            "ppg": 2.5,
+            "points": 107.0,
+            "starts": 44,
+            "ppg": 2.4,
             "team": "SLS"
           },
           {
@@ -33234,8 +33348,8 @@
             "player": "Buffalo Bills",
             "profile_key": "buffalo bills::ol",
             "position": "OL",
-            "points": 99.0,
-            "starts": 44,
+            "points": 98.0,
+            "starts": 45,
             "ppg": 2.2,
             "team": "CGK"
           },
@@ -33244,9 +33358,9 @@
             "player": "San Francisco 49ers",
             "profile_key": "san francisco 49ers::ol",
             "position": "OL",
-            "points": 80.0,
-            "starts": 37,
-            "ppg": 2.2,
+            "points": 78.0,
+            "starts": 38,
+            "ppg": 2.1,
             "team": "S/T"
           },
           {
@@ -33314,8 +33428,8 @@
             "player": "Seattle Seahawks",
             "profile_key": "seattle seahawks::ol",
             "position": "OL",
-            "points": 38.0,
-            "starts": 20,
+            "points": 40.0,
+            "starts": 21,
             "ppg": 1.9,
             "team": "GSA"
           },
@@ -33324,9 +33438,9 @@
             "player": "Jacksonville Jaguars",
             "profile_key": "jacksonville jaguars::ol",
             "position": "OL",
-            "points": 23.0,
-            "starts": 14,
-            "ppg": 1.6,
+            "points": 25.0,
+            "starts": 15,
+            "ppg": 1.7,
             "team": "CWR"
           },
           {
@@ -33371,6 +33485,16 @@
           },
           {
             "rank": 16,
+            "player": "Denver Broncos",
+            "profile_key": "denver broncos::ol",
+            "position": "OL",
+            "points": 13.0,
+            "starts": 10,
+            "ppg": 1.3,
+            "team": "AYP"
+          },
+          {
+            "rank": 17,
             "player": "Tampa Bay Buccaneers",
             "profile_key": "tampa bay buccaneers::ol",
             "position": "OL",
@@ -33380,23 +33504,13 @@
             "team": "WJK"
           },
           {
-            "rank": 17,
-            "player": "Denver Broncos",
-            "profile_key": "denver broncos::ol",
-            "position": "OL",
-            "points": 9.0,
-            "starts": 9,
-            "ppg": 1.0,
-            "team": "AYP"
-          },
-          {
             "rank": 18,
             "player": "Minnesota Vikings",
             "profile_key": "minnesota vikings::ol",
             "position": "OL",
-            "points": 9.0,
-            "starts": 27,
-            "ppg": 0.3,
+            "points": 11.0,
+            "starts": 28,
+            "ppg": 0.4,
             "team": "AST"
           },
           {
@@ -33411,16 +33525,6 @@
           },
           {
             "rank": 20,
-            "player": "Los Angeles Chargers",
-            "profile_key": "los angeles chargers::ol",
-            "position": "OL",
-            "points": 8.0,
-            "starts": 13,
-            "ppg": 0.6,
-            "team": "J/J"
-          },
-          {
-            "rank": 21,
             "player": "Miami Dolphins",
             "profile_key": "miami dolphins::ol",
             "position": "OL",
@@ -33430,7 +33534,7 @@
             "team": "CWR"
           },
           {
-            "rank": 22,
+            "rank": 21,
             "player": "New England Patriots",
             "profile_key": "new england patriots::ol",
             "position": "OL",
@@ -33438,6 +33542,16 @@
             "starts": 3,
             "ppg": 2.7,
             "team": "SLS"
+          },
+          {
+            "rank": 22,
+            "player": "Los Angeles Chargers",
+            "profile_key": "los angeles chargers::ol",
+            "position": "OL",
+            "points": 7.0,
+            "starts": 14,
+            "ppg": 0.5,
+            "team": "J/J"
           },
           {
             "rank": 23,
@@ -33451,6 +33565,16 @@
           },
           {
             "rank": 24,
+            "player": "Las Vegas Raiders",
+            "profile_key": "las vegas raiders::ol",
+            "position": "OL",
+            "points": 1.0,
+            "starts": 3,
+            "ppg": 0.3,
+            "team": "WJK"
+          },
+          {
+            "rank": 25,
             "player": "Pittsburgh Steelers",
             "profile_key": "pittsburgh steelers::ol",
             "position": "OL",
@@ -33458,16 +33582,6 @@
             "starts": 1,
             "ppg": 0.0,
             "team": "S/T"
-          },
-          {
-            "rank": 25,
-            "player": "Las Vegas Raiders",
-            "profile_key": "las vegas raiders::ol",
-            "position": "OL",
-            "points": -1.0,
-            "starts": 2,
-            "ppg": -0.5,
-            "team": "WJK"
           }
         ]
       },
@@ -33478,8 +33592,8 @@
             "player": "Josh Allen",
             "profile_key": "josh allen",
             "position": "QB",
-            "points": 2867.0,
-            "starts": 107,
+            "points": 2898.0,
+            "starts": 108,
             "ppg": 26.8,
             "team": "CGK"
           },
@@ -33488,9 +33602,9 @@
             "player": "Joe Burrow",
             "profile_key": "joe burrow",
             "position": "QB",
-            "points": 624.0,
-            "starts": 25,
-            "ppg": 25.0,
+            "points": 652.0,
+            "starts": 26,
+            "ppg": 25.1,
             "team": "SLS"
           },
           {
@@ -33558,8 +33672,8 @@
             "player": "Dak Prescott",
             "profile_key": "dak prescott",
             "position": "QB",
-            "points": 1379.0,
-            "starts": 63,
+            "points": 1404.0,
+            "starts": 64,
             "ppg": 21.9,
             "team": "RPA"
           },
@@ -33585,16 +33699,6 @@
           },
           {
             "rank": 12,
-            "player": "Brock Purdy",
-            "profile_key": "brock purdy",
-            "position": "QB",
-            "points": 712.0,
-            "starts": 33,
-            "ppg": 21.6,
-            "team": "WJK"
-          },
-          {
-            "rank": 13,
             "player": "Kyler Murray",
             "profile_key": "kyler murray",
             "position": "QB",
@@ -33604,33 +33708,43 @@
             "team": "CWR"
           },
           {
-            "rank": 14,
-            "player": "Sam Darnold",
-            "profile_key": "sam darnold",
+            "rank": 13,
+            "player": "Brock Purdy",
+            "profile_key": "brock purdy",
             "position": "QB",
-            "points": 328.0,
-            "starts": 16,
-            "ppg": 20.5,
-            "team": "AYP"
+            "points": 714.0,
+            "starts": 34,
+            "ppg": 21.0,
+            "team": "WJK"
           },
           {
-            "rank": 15,
+            "rank": 14,
             "player": "Jordan Love",
             "profile_key": "jordan love",
             "position": "QB",
-            "points": 689.0,
-            "starts": 34,
-            "ppg": 20.3,
+            "points": 707.0,
+            "starts": 35,
+            "ppg": 20.2,
             "team": "J/J"
+          },
+          {
+            "rank": 15,
+            "player": "Sam Darnold",
+            "profile_key": "sam darnold",
+            "position": "QB",
+            "points": 340.0,
+            "starts": 17,
+            "ppg": 20.0,
+            "team": "AYP"
           },
           {
             "rank": 16,
             "player": "Trevor Lawrence",
             "profile_key": "trevor lawrence",
             "position": "QB",
-            "points": 461.0,
-            "starts": 23,
-            "ppg": 20.0,
+            "points": 478.0,
+            "starts": 24,
+            "ppg": 19.9,
             "team": "CWR"
           },
           {
@@ -33688,9 +33802,9 @@
             "player": "Jahmyr Gibbs",
             "profile_key": "jahmyr gibbs",
             "position": "RB",
-            "points": 994.0,
-            "starts": 58,
-            "ppg": 17.1,
+            "points": 1014.0,
+            "starts": 59,
+            "ppg": 17.2,
             "team": "S/T"
           },
           {
@@ -33708,9 +33822,9 @@
             "player": "Christian McCaffrey",
             "profile_key": "christian mccaffrey",
             "position": "RB",
-            "points": 1232.0,
-            "starts": 76,
-            "ppg": 16.2,
+            "points": 1236.0,
+            "starts": 77,
+            "ppg": 16.1,
             "team": "CGK"
           },
           {
@@ -33718,9 +33832,9 @@
             "player": "Derrick Henry",
             "profile_key": "derrick henry",
             "position": "RB",
-            "points": 1488.0,
-            "starts": 95,
-            "ppg": 15.7,
+            "points": 1484.0,
+            "starts": 96,
+            "ppg": 15.5,
             "team": "JDK"
           }
         ],
@@ -33730,8 +33844,8 @@
             "player": "Josh Allen",
             "profile_key": "josh allen",
             "position": "QB",
-            "points": 2867.0,
-            "starts": 107,
+            "points": 2898.0,
+            "starts": 108,
             "ppg": 26.8,
             "team": "CGK"
           },
@@ -33740,9 +33854,9 @@
             "player": "Joe Burrow",
             "profile_key": "joe burrow",
             "position": "QB",
-            "points": 624.0,
-            "starts": 25,
-            "ppg": 25.0,
+            "points": 652.0,
+            "starts": 26,
+            "ppg": 25.1,
             "team": "SLS"
           },
           {
@@ -33810,8 +33924,8 @@
             "player": "Dak Prescott",
             "profile_key": "dak prescott",
             "position": "QB",
-            "points": 1379.0,
-            "starts": 63,
+            "points": 1404.0,
+            "starts": 64,
             "ppg": 21.9,
             "team": "RPA"
           },
@@ -33837,16 +33951,6 @@
           },
           {
             "rank": 12,
-            "player": "Brock Purdy",
-            "profile_key": "brock purdy",
-            "position": "QB",
-            "points": 712.0,
-            "starts": 33,
-            "ppg": 21.6,
-            "team": "WJK"
-          },
-          {
-            "rank": 13,
             "player": "Kyler Murray",
             "profile_key": "kyler murray",
             "position": "QB",
@@ -33856,33 +33960,43 @@
             "team": "CWR"
           },
           {
-            "rank": 14,
-            "player": "Sam Darnold",
-            "profile_key": "sam darnold",
+            "rank": 13,
+            "player": "Brock Purdy",
+            "profile_key": "brock purdy",
             "position": "QB",
-            "points": 328.0,
-            "starts": 16,
-            "ppg": 20.5,
-            "team": "AYP"
+            "points": 714.0,
+            "starts": 34,
+            "ppg": 21.0,
+            "team": "WJK"
           },
           {
-            "rank": 15,
+            "rank": 14,
             "player": "Jordan Love",
             "profile_key": "jordan love",
             "position": "QB",
-            "points": 689.0,
-            "starts": 34,
-            "ppg": 20.3,
+            "points": 707.0,
+            "starts": 35,
+            "ppg": 20.2,
             "team": "J/J"
+          },
+          {
+            "rank": 15,
+            "player": "Sam Darnold",
+            "profile_key": "sam darnold",
+            "position": "QB",
+            "points": 340.0,
+            "starts": 17,
+            "ppg": 20.0,
+            "team": "AYP"
           },
           {
             "rank": 16,
             "player": "Trevor Lawrence",
             "profile_key": "trevor lawrence",
             "position": "QB",
-            "points": 461.0,
-            "starts": 23,
-            "ppg": 20.0,
+            "points": 478.0,
+            "starts": 24,
+            "ppg": 19.9,
             "team": "CWR"
           },
           {
@@ -33952,9 +34066,9 @@
             "player": "Jahmyr Gibbs",
             "profile_key": "jahmyr gibbs",
             "position": "RB",
-            "points": 994.0,
-            "starts": 58,
-            "ppg": 17.1,
+            "points": 1014.0,
+            "starts": 59,
+            "ppg": 17.2,
             "team": "S/T"
           },
           {
@@ -33962,9 +34076,9 @@
             "player": "Christian McCaffrey",
             "profile_key": "christian mccaffrey",
             "position": "RB",
-            "points": 1232.0,
-            "starts": 76,
-            "ppg": 16.2,
+            "points": 1236.0,
+            "starts": 77,
+            "ppg": 16.1,
             "team": "CGK"
           },
           {
@@ -33972,9 +34086,9 @@
             "player": "Derrick Henry",
             "profile_key": "derrick henry",
             "position": "RB",
-            "points": 1488.0,
-            "starts": 95,
-            "ppg": 15.7,
+            "points": 1484.0,
+            "starts": 96,
+            "ppg": 15.5,
             "team": "JDK"
           },
           {
@@ -33982,9 +34096,9 @@
             "player": "Jonathan Taylor",
             "profile_key": "jonathan taylor",
             "position": "RB",
-            "points": 1136.0,
-            "starts": 77,
-            "ppg": 14.8,
+            "points": 1148.0,
+            "starts": 78,
+            "ppg": 14.7,
             "team": "CWR"
           },
           {
@@ -33992,23 +34106,13 @@
             "player": "Chuba Hubbard",
             "profile_key": "chuba hubbard",
             "position": "RB",
-            "points": 391.0,
-            "starts": 27,
+            "points": 406.0,
+            "starts": 28,
             "ppg": 14.5,
             "team": "J/J"
           },
           {
             "rank": 6,
-            "player": "James Cook III",
-            "profile_key": "james cook",
-            "position": "RB",
-            "points": 749.0,
-            "starts": 52,
-            "ppg": 14.4,
-            "team": "CGK"
-          },
-          {
-            "rank": 7,
             "player": "Nick Chubb",
             "profile_key": "nick chubb",
             "position": "RB",
@@ -34018,7 +34122,7 @@
             "team": "GSA"
           },
           {
-            "rank": 8,
+            "rank": 7,
             "player": "Bijan Robinson",
             "profile_key": "bijan robinson",
             "position": "RB",
@@ -34028,17 +34132,17 @@
             "team": "CWR"
           },
           {
-            "rank": 9,
-            "player": "Kyren Williams",
-            "profile_key": "kyren williams",
+            "rank": 8,
+            "player": "James Cook III",
+            "profile_key": "james cook",
             "position": "RB",
-            "points": 657.0,
-            "starts": 48,
-            "ppg": 13.7,
-            "team": "S/T"
+            "points": 758.0,
+            "starts": 53,
+            "ppg": 14.3,
+            "team": "CGK"
           },
           {
-            "rank": 10,
+            "rank": 9,
             "player": "Bucky Irving",
             "profile_key": "bucky irving",
             "position": "RB",
@@ -34046,6 +34150,16 @@
             "starts": 26,
             "ppg": 13.5,
             "team": "SLS"
+          },
+          {
+            "rank": 10,
+            "player": "Kyren Williams",
+            "profile_key": "kyren williams",
+            "position": "RB",
+            "points": 661.0,
+            "starts": 49,
+            "ppg": 13.5,
+            "team": "S/T"
           },
           {
             "rank": 11,
@@ -34082,8 +34196,8 @@
             "player": "Kenneth Walker III",
             "profile_key": "kenneth walker",
             "position": "RB",
-            "points": 507.0,
-            "starts": 40,
+            "points": 520.0,
+            "starts": 41,
             "ppg": 12.7,
             "team": "AYP"
           },
@@ -34112,9 +34226,9 @@
             "player": "Josh Jacobs",
             "profile_key": "josh jacobs",
             "position": "RB",
-            "points": 1018.0,
-            "starts": 82,
-            "ppg": 12.4,
+            "points": 1020.0,
+            "starts": 83,
+            "ppg": 12.3,
             "team": "SLS"
           },
           {
@@ -34132,8 +34246,8 @@
             "player": "Tony Pollard",
             "profile_key": "tony pollard",
             "position": "RB",
-            "points": 579.0,
-            "starts": 50,
+            "points": 594.0,
+            "starts": 51,
             "ppg": 11.6,
             "team": "AST"
           },
@@ -34162,9 +34276,9 @@
             "player": "Ashton Jeanty",
             "profile_key": "ashton jeanty",
             "position": "RB",
-            "points": 310.0,
-            "starts": 28,
-            "ppg": 11.1,
+            "points": 329.0,
+            "starts": 29,
+            "ppg": 11.3,
             "team": "J/J"
           },
           {
@@ -34204,9 +34318,9 @@
             "player": "Jaxon Smith-Njigba",
             "profile_key": "jaxon smith njigba",
             "position": "WR",
-            "points": 552.0,
-            "starts": 40,
-            "ppg": 13.8,
+            "points": 570.0,
+            "starts": 41,
+            "ppg": 13.9,
             "team": "RPA"
           },
           {
@@ -34244,9 +34358,9 @@
             "player": "Ja'Marr Chase",
             "profile_key": "ja marr chase",
             "position": "WR",
-            "points": 1011.0,
-            "starts": 83,
-            "ppg": 12.2,
+            "points": 1020.0,
+            "starts": 84,
+            "ppg": 12.1,
             "team": "GSA"
           },
           {
@@ -34264,8 +34378,8 @@
             "player": "Amon-Ra St. Brown",
             "profile_key": "amon ra st brown",
             "position": "WR",
-            "points": 781.0,
-            "starts": 69,
+            "points": 791.0,
+            "starts": 70,
             "ppg": 11.3,
             "team": "S/T"
           },
@@ -34274,8 +34388,8 @@
             "player": "Justin Jefferson",
             "profile_key": "justin jefferson",
             "position": "WR",
-            "points": 988.0,
-            "starts": 88,
+            "points": 993.0,
+            "starts": 89,
             "ppg": 11.2,
             "team": "RPA"
           },
@@ -34294,23 +34408,13 @@
             "player": "CeeDee Lamb",
             "profile_key": "ceedee lamb",
             "position": "WR",
-            "points": 827.0,
-            "starts": 76,
-            "ppg": 10.9,
+            "points": 834.0,
+            "starts": 77,
+            "ppg": 10.8,
             "team": "AST"
           },
           {
             "rank": 11,
-            "player": "Christian Watson",
-            "profile_key": "christian watson",
-            "position": "WR",
-            "points": 172.0,
-            "starts": 16,
-            "ppg": 10.8,
-            "team": "J/J"
-          },
-          {
-            "rank": 12,
             "player": "Tyler Lockett",
             "profile_key": "tyler lockett",
             "position": "WR",
@@ -34318,6 +34422,16 @@
             "starts": 19,
             "ppg": 10.5,
             "team": "CGK"
+          },
+          {
+            "rank": 12,
+            "player": "Christian Watson",
+            "profile_key": "christian watson",
+            "position": "WR",
+            "points": 177.0,
+            "starts": 17,
+            "ppg": 10.4,
+            "team": "J/J"
           },
           {
             "rank": 13,
@@ -34364,9 +34478,9 @@
             "player": "Tee Higgins",
             "profile_key": "tee higgins",
             "position": "WR",
-            "points": 484.0,
-            "starts": 48,
-            "ppg": 10.1,
+            "points": 490.0,
+            "starts": 49,
+            "ppg": 10.0,
             "team": "SLS"
           },
           {
@@ -34404,9 +34518,9 @@
             "player": "Tetairoa McMillan",
             "profile_key": "tetairoa mcmillan",
             "position": "WR",
-            "points": 255.0,
-            "starts": 27,
-            "ppg": 9.4,
+            "points": 266.0,
+            "starts": 28,
+            "ppg": 9.5,
             "team": "AST"
           },
           {
@@ -34421,6 +34535,16 @@
           },
           {
             "rank": 23,
+            "player": "DJ Moore",
+            "profile_key": "dj moore",
+            "position": "WR",
+            "points": 669.0,
+            "starts": 73,
+            "ppg": 9.2,
+            "team": "WJK"
+          },
+          {
+            "rank": 24,
             "player": "DK Metcalf",
             "profile_key": "dk metcalf",
             "position": "WR",
@@ -34430,22 +34554,12 @@
             "team": "CGK"
           },
           {
-            "rank": 24,
-            "player": "DJ Moore",
-            "profile_key": "dj moore",
-            "position": "WR",
-            "points": 658.0,
-            "starts": 72,
-            "ppg": 9.1,
-            "team": "WJK"
-          },
-          {
             "rank": 25,
             "player": "Jameson Williams",
             "profile_key": "jameson williams",
             "position": "WR",
-            "points": 252.0,
-            "starts": 28,
+            "points": 261.0,
+            "starts": 29,
             "ppg": 9.0,
             "team": "WJK"
           }
@@ -34456,9 +34570,9 @@
             "player": "Travis Kelce",
             "profile_key": "travis kelce",
             "position": "TE",
-            "points": 901.0,
-            "starts": 93,
-            "ppg": 9.7,
+            "points": 907.0,
+            "starts": 94,
+            "ppg": 9.6,
             "team": "CGK"
           },
           {
@@ -34466,9 +34580,9 @@
             "player": "George Kittle",
             "profile_key": "george kittle",
             "position": "TE",
-            "points": 747.0,
-            "starts": 84,
-            "ppg": 8.9,
+            "points": 749.0,
+            "starts": 85,
+            "ppg": 8.8,
             "team": "JRW"
           },
           {
@@ -34476,9 +34590,9 @@
             "player": "Trey McBride",
             "profile_key": "trey mcbride",
             "position": "TE",
-            "points": 432.0,
-            "starts": 49,
-            "ppg": 8.8,
+            "points": 434.0,
+            "starts": 50,
+            "ppg": 8.7,
             "team": "S/T"
           },
           {
@@ -34486,8 +34600,8 @@
             "player": "Brock Bowers",
             "profile_key": "brock bowers",
             "position": "TE",
-            "points": 316.0,
-            "starts": 39,
+            "points": 325.0,
+            "starts": 40,
             "ppg": 8.1,
             "team": "WJK"
           },
@@ -34516,23 +34630,13 @@
             "player": "Harold Fannin Jr.",
             "profile_key": "harold fannin",
             "position": "TE",
-            "points": 119.0,
-            "starts": 17,
-            "ppg": 7.0,
+            "points": 124.0,
+            "starts": 18,
+            "ppg": 6.9,
             "team": "SLS"
           },
           {
             "rank": 8,
-            "player": "Sam LaPorta",
-            "profile_key": "sam laporta",
-            "position": "TE",
-            "points": 295.0,
-            "starts": 44,
-            "ppg": 6.7,
-            "team": "AYP"
-          },
-          {
-            "rank": 9,
             "player": "Dallas Goedert",
             "profile_key": "dallas goedert",
             "position": "TE",
@@ -34540,6 +34644,16 @@
             "starts": 27,
             "ppg": 6.6,
             "team": "GSA"
+          },
+          {
+            "rank": 9,
+            "player": "Sam LaPorta",
+            "profile_key": "sam laporta",
+            "position": "TE",
+            "points": 297.0,
+            "starts": 45,
+            "ppg": 6.6,
+            "team": "AYP"
           },
           {
             "rank": 10,
@@ -34563,16 +34677,6 @@
           },
           {
             "rank": 12,
-            "player": "T.J. Hockenson",
-            "profile_key": "t j hockenson",
-            "position": "TE",
-            "points": 384.0,
-            "starts": 60,
-            "ppg": 6.4,
-            "team": "AYP"
-          },
-          {
-            "rank": 13,
             "player": "Kyle Pitts",
             "profile_key": "kyle pitts",
             "position": "TE",
@@ -34580,6 +34684,16 @@
             "starts": 21,
             "ppg": 6.3,
             "team": "CGK"
+          },
+          {
+            "rank": 13,
+            "player": "T.J. Hockenson",
+            "profile_key": "t j hockenson",
+            "position": "TE",
+            "points": 387.0,
+            "starts": 61,
+            "ppg": 6.3,
+            "team": "AYP"
           },
           {
             "rank": 14,
@@ -34653,6 +34767,16 @@
           },
           {
             "rank": 21,
+            "player": "Dalton Kincaid",
+            "profile_key": "dalton kincaid",
+            "position": "TE",
+            "points": 262.0,
+            "starts": 54,
+            "ppg": 4.9,
+            "team": "RPA"
+          },
+          {
+            "rank": 22,
             "player": "Pat Freiermuth",
             "profile_key": "pat freiermuth",
             "position": "TE",
@@ -34660,16 +34784,6 @@
             "starts": 25,
             "ppg": 4.9,
             "team": "SLS"
-          },
-          {
-            "rank": 22,
-            "player": "Dalton Kincaid",
-            "profile_key": "dalton kincaid",
-            "position": "TE",
-            "points": 251.0,
-            "starts": 53,
-            "ppg": 4.7,
-            "team": "RPA"
           },
           {
             "rank": 23,
@@ -34728,8 +34842,8 @@
             "player": "Jason Myers",
             "profile_key": "jason myers",
             "position": "K",
-            "points": 310.0,
-            "starts": 42,
+            "points": 318.0,
+            "starts": 43,
             "ppg": 7.4,
             "team": "CGK"
           },
@@ -34738,9 +34852,9 @@
             "player": "Jake Bates",
             "profile_key": "jake bates",
             "position": "K",
-            "points": 205.0,
-            "starts": 28,
-            "ppg": 7.3,
+            "points": 208.0,
+            "starts": 29,
+            "ppg": 7.2,
             "team": "J/J"
           },
           {
@@ -34755,33 +34869,33 @@
           },
           {
             "rank": 6,
-            "player": "Chris Boswell",
-            "profile_key": "chris boswell",
-            "position": "K",
-            "points": 205.0,
-            "starts": 29,
-            "ppg": 7.1,
-            "team": "WJK"
-          },
-          {
-            "rank": 7,
-            "player": "Will Reichard",
-            "profile_key": "will reichard",
-            "position": "K",
-            "points": 138.0,
-            "starts": 20,
-            "ppg": 6.9,
-            "team": "SLS"
-          },
-          {
-            "rank": 8,
             "player": "Evan McPherson",
             "profile_key": "evan mcpherson",
             "position": "K",
-            "points": 285.0,
-            "starts": 42,
-            "ppg": 6.8,
+            "points": 296.0,
+            "starts": 43,
+            "ppg": 6.9,
             "team": "GSA"
+          },
+          {
+            "rank": 7,
+            "player": "Chris Boswell",
+            "profile_key": "chris boswell",
+            "position": "K",
+            "points": 204.0,
+            "starts": 30,
+            "ppg": 6.8,
+            "team": "WJK"
+          },
+          {
+            "rank": 8,
+            "player": "Will Reichard",
+            "profile_key": "will reichard",
+            "position": "K",
+            "points": 143.0,
+            "starts": 21,
+            "ppg": 6.8,
+            "team": "SLS"
           },
           {
             "rank": 9,
@@ -34808,8 +34922,8 @@
             "player": "Wil Lutz",
             "profile_key": "wil lutz",
             "position": "K",
-            "points": 261.0,
-            "starts": 42,
+            "points": 268.0,
+            "starts": 43,
             "ppg": 6.2,
             "team": "RPA"
           },
@@ -34818,9 +34932,9 @@
             "player": "Cairo Santos",
             "profile_key": "cairo santos",
             "position": "K",
-            "points": 129.0,
-            "starts": 21,
-            "ppg": 6.1,
+            "points": 132.0,
+            "starts": 22,
+            "ppg": 6.0,
             "team": "WJK"
           },
           {
@@ -34950,8 +35064,8 @@
             "player": "Seattle Seahawks",
             "profile_key": "seattle seahawks::d/st",
             "position": "D/ST",
-            "points": 261.0,
-            "starts": 32,
+            "points": 269.0,
+            "starts": 33,
             "ppg": 8.2,
             "team": "SLS"
           },
@@ -34990,8 +35104,8 @@
             "player": "Minnesota Vikings",
             "profile_key": "minnesota vikings::d/st",
             "position": "D/ST",
-            "points": 259.0,
-            "starts": 35,
+            "points": 267.0,
+            "starts": 36,
             "ppg": 7.4,
             "team": "S/T"
           },
@@ -35050,8 +35164,8 @@
             "player": "Houston Texans",
             "profile_key": "houston texans::d/st",
             "position": "D/ST",
-            "points": 217.0,
-            "starts": 32,
+            "points": 226.0,
+            "starts": 33,
             "ppg": 6.8,
             "team": "CWR"
           },
@@ -35060,9 +35174,9 @@
             "player": "San Francisco 49ers",
             "profile_key": "san francisco 49ers::d/st",
             "position": "D/ST",
-            "points": 494.0,
-            "starts": 74,
-            "ppg": 6.7,
+            "points": 497.0,
+            "starts": 75,
+            "ppg": 6.6,
             "team": "GSA"
           },
           {
@@ -35070,8 +35184,8 @@
             "player": "Jacksonville Jaguars",
             "profile_key": "jacksonville jaguars::d/st",
             "position": "D/ST",
-            "points": 163.0,
-            "starts": 25,
+            "points": 169.0,
+            "starts": 26,
             "ppg": 6.5,
             "team": "WJK"
           },
@@ -35100,8 +35214,8 @@
             "player": "Green Bay Packers",
             "profile_key": "green bay packers::d/st",
             "position": "D/ST",
-            "points": 198.0,
-            "starts": 32,
+            "points": 203.0,
+            "starts": 33,
             "ppg": 6.2,
             "team": "J/J"
           },
@@ -35120,9 +35234,9 @@
             "player": "New Orleans Saints",
             "profile_key": "new orleans saints::d/st",
             "position": "D/ST",
-            "points": 366.0,
-            "starts": 61,
-            "ppg": 6.0,
+            "points": 378.0,
+            "starts": 62,
+            "ppg": 6.1,
             "team": "CGK"
           },
           {
@@ -35130,9 +35244,9 @@
             "player": "Baltimore Ravens",
             "profile_key": "baltimore ravens::d/st",
             "position": "D/ST",
-            "points": 361.0,
-            "starts": 63,
-            "ppg": 5.7,
+            "points": 368.0,
+            "starts": 64,
+            "ppg": 5.8,
             "team": "AYP"
           },
           {
@@ -35150,9 +35264,9 @@
             "player": "Denver Broncos",
             "profile_key": "denver broncos::d/st",
             "position": "D/ST",
-            "points": 299.0,
-            "starts": 55,
-            "ppg": 5.4,
+            "points": 307.0,
+            "starts": 56,
+            "ppg": 5.5,
             "team": "AST"
           },
           {
@@ -35222,8 +35336,8 @@
             "player": "Dan Campbell",
             "profile_key": "dan campbell",
             "position": "HC",
-            "points": 49.0,
-            "starts": 25,
+            "points": 51.0,
+            "starts": 26,
             "ppg": 2.0,
             "team": "GSA"
           },
@@ -35252,23 +35366,13 @@
             "player": "Zac Taylor",
             "profile_key": "zac taylor",
             "position": "HC",
-            "points": 51.0,
-            "starts": 29,
+            "points": 54.0,
+            "starts": 30,
             "ppg": 1.8,
             "team": "RPA"
           },
           {
             "rank": 8,
-            "player": "Kyle Shanahan",
-            "profile_key": "kyle shanahan",
-            "position": "HC",
-            "points": 87.0,
-            "starts": 54,
-            "ppg": 1.6,
-            "team": "CWR"
-          },
-          {
-            "rank": 9,
             "player": "Sean McVay",
             "profile_key": "sean mcvay",
             "position": "HC",
@@ -35278,7 +35382,7 @@
             "team": "AST"
           },
           {
-            "rank": 10,
+            "rank": 9,
             "player": "Sean Payton",
             "profile_key": "sean payton",
             "position": "HC",
@@ -35288,7 +35392,7 @@
             "team": "WJK"
           },
           {
-            "rank": 11,
+            "rank": 10,
             "player": "John Harbaugh",
             "profile_key": "john harbaugh",
             "position": "HC",
@@ -35296,6 +35400,16 @@
             "starts": 83,
             "ppg": 1.5,
             "team": "JRW"
+          },
+          {
+            "rank": 11,
+            "player": "Kyle Shanahan",
+            "profile_key": "kyle shanahan",
+            "position": "HC",
+            "points": 85.0,
+            "starts": 55,
+            "ppg": 1.5,
+            "team": "CWR"
           },
           {
             "rank": 12,
@@ -35309,16 +35423,6 @@
           },
           {
             "rank": 13,
-            "player": "Kevin O\u2019Connell",
-            "profile_key": "kevin o connell",
-            "position": "HC",
-            "points": 46.0,
-            "starts": 33,
-            "ppg": 1.4,
-            "team": "S/T"
-          },
-          {
-            "rank": 14,
             "player": "Nick Sirianni",
             "profile_key": "nick sirianni",
             "position": "HC",
@@ -35326,6 +35430,16 @@
             "starts": 79,
             "ppg": 1.4,
             "team": "AYP"
+          },
+          {
+            "rank": 14,
+            "player": "Kevin O\u2019Connell",
+            "profile_key": "kevin o connell",
+            "position": "HC",
+            "points": 45.0,
+            "starts": 34,
+            "ppg": 1.3,
+            "team": "S/T"
           },
           {
             "rank": 15,
@@ -35342,9 +35456,9 @@
             "player": "Mike Vrabel",
             "profile_key": "mike vrabel",
             "position": "HC",
-            "points": 45.0,
-            "starts": 39,
-            "ppg": 1.2,
+            "points": 42.0,
+            "starts": 40,
+            "ppg": 1.1,
             "team": "S/T"
           },
           {
@@ -35352,8 +35466,8 @@
             "player": "DeMeco Ryans",
             "profile_key": "demeco ryans",
             "position": "HC",
-            "points": 22.0,
-            "starts": 23,
+            "points": 24.0,
+            "starts": 24,
             "ppg": 1.0,
             "team": "J/J"
           },
@@ -35414,9 +35528,9 @@
             "player": "Detroit Lions",
             "profile_key": "detroit lions::ol",
             "position": "OL",
-            "points": 106.0,
-            "starts": 43,
-            "ppg": 2.5,
+            "points": 107.0,
+            "starts": 44,
+            "ppg": 2.4,
             "team": "SLS"
           },
           {
@@ -35424,23 +35538,13 @@
             "player": "Buffalo Bills",
             "profile_key": "buffalo bills::ol",
             "position": "OL",
-            "points": 99.0,
-            "starts": 44,
+            "points": 98.0,
+            "starts": 45,
             "ppg": 2.2,
             "team": "CGK"
           },
           {
             "rank": 3,
-            "player": "San Francisco 49ers",
-            "profile_key": "san francisco 49ers::ol",
-            "position": "OL",
-            "points": 80.0,
-            "starts": 37,
-            "ppg": 2.2,
-            "team": "S/T"
-          },
-          {
-            "rank": 4,
             "player": "Kansas City Chiefs",
             "profile_key": "kansas city chiefs::ol",
             "position": "OL",
@@ -35448,6 +35552,16 @@
             "starts": 31,
             "ppg": 2.1,
             "team": "J/J"
+          },
+          {
+            "rank": 4,
+            "player": "San Francisco 49ers",
+            "profile_key": "san francisco 49ers::ol",
+            "position": "OL",
+            "points": 78.0,
+            "starts": 38,
+            "ppg": 2.1,
+            "team": "S/T"
           },
           {
             "rank": 5,
@@ -35484,8 +35598,8 @@
             "player": "Seattle Seahawks",
             "profile_key": "seattle seahawks::ol",
             "position": "OL",
-            "points": 38.0,
-            "starts": 20,
+            "points": 40.0,
+            "starts": 21,
             "ppg": 1.9,
             "team": "GSA"
           },
@@ -35514,9 +35628,9 @@
             "player": "Minnesota Vikings",
             "profile_key": "minnesota vikings::ol",
             "position": "OL",
-            "points": 9.0,
-            "starts": 27,
-            "ppg": 0.3,
+            "points": 11.0,
+            "starts": 28,
+            "ppg": 0.4,
             "team": "AST"
           }
         ]
@@ -38441,43 +38555,53 @@
               "player": "Josh Allen",
               "profile_key": "josh allen",
               "position": "QB",
-              "points": 364.0,
-              "starts": 14,
-              "ppg": 26.0,
+              "points": 395.0,
+              "starts": 15,
+              "ppg": 26.3,
               "team": "CGK"
             },
             {
               "rank": 2,
-              "player": "Brock Purdy",
-              "profile_key": "brock purdy",
-              "position": "QB",
-              "points": 323.0,
-              "starts": 13,
-              "ppg": 24.8,
-              "team": "WJK"
-            },
-            {
-              "rank": 3,
               "player": "Joe Burrow",
               "profile_key": "joe burrow",
               "position": "QB",
-              "points": 316.0,
-              "starts": 12,
-              "ppg": 26.3,
+              "points": 344.0,
+              "starts": 13,
+              "ppg": 26.5,
               "team": "SLS"
             },
             {
-              "rank": 4,
+              "rank": 3,
               "player": "Jahmyr Gibbs",
               "profile_key": "jahmyr gibbs",
               "position": "RB",
-              "points": 314.0,
-              "starts": 13,
-              "ppg": 24.2,
+              "points": 334.0,
+              "starts": 14,
+              "ppg": 23.9,
               "team": "S/T"
             },
             {
+              "rank": 4,
+              "player": "Brock Purdy",
+              "profile_key": "brock purdy",
+              "position": "QB",
+              "points": 325.0,
+              "starts": 14,
+              "ppg": 23.2,
+              "team": "WJK"
+            },
+            {
               "rank": 5,
+              "player": "Dak Prescott",
+              "profile_key": "dak prescott",
+              "position": "QB",
+              "points": 286.0,
+              "starts": 11,
+              "ppg": 26.0,
+              "team": "RPA"
+            },
+            {
+              "rank": 6,
               "player": "Bryce Young",
               "profile_key": "bryce young",
               "position": "QB",
@@ -38487,23 +38611,13 @@
               "team": "AST"
             },
             {
-              "rank": 6,
-              "player": "Dak Prescott",
-              "profile_key": "dak prescott",
-              "position": "QB",
-              "points": 261.0,
-              "starts": 10,
-              "ppg": 26.1,
-              "team": "RPA"
-            },
-            {
               "rank": 7,
               "player": "Jordan Love",
               "profile_key": "jordan love",
               "position": "QB",
-              "points": 257.0,
-              "starts": 11,
-              "ppg": 23.4,
+              "points": 275.0,
+              "starts": 12,
+              "ppg": 22.9,
               "team": "J/J"
             },
             {
@@ -38511,8 +38625,8 @@
               "player": "Jaxon Smith-Njigba",
               "profile_key": "jaxon smith njigba",
               "position": "WR",
-              "points": 248.0,
-              "starts": 14,
+              "points": 266.0,
+              "starts": 15,
               "ppg": 17.7,
               "team": "RPA"
             },
@@ -38531,9 +38645,9 @@
               "player": "Christian McCaffrey",
               "profile_key": "christian mccaffrey",
               "position": "RB",
-              "points": 237.0,
-              "starts": 14,
-              "ppg": 16.9,
+              "points": 241.0,
+              "starts": 15,
+              "ppg": 16.1,
               "team": "CGK"
             }
           ],
@@ -38543,33 +38657,43 @@
               "player": "Josh Allen",
               "profile_key": "josh allen",
               "position": "QB",
-              "points": 364.0,
-              "starts": 14,
-              "ppg": 26.0,
+              "points": 395.0,
+              "starts": 15,
+              "ppg": 26.3,
               "team": "CGK"
             },
             {
               "rank": 2,
-              "player": "Brock Purdy",
-              "profile_key": "brock purdy",
-              "position": "QB",
-              "points": 323.0,
-              "starts": 13,
-              "ppg": 24.8,
-              "team": "WJK"
-            },
-            {
-              "rank": 3,
               "player": "Joe Burrow",
               "profile_key": "joe burrow",
               "position": "QB",
-              "points": 316.0,
-              "starts": 12,
-              "ppg": 26.3,
+              "points": 344.0,
+              "starts": 13,
+              "ppg": 26.5,
               "team": "SLS"
             },
             {
+              "rank": 3,
+              "player": "Brock Purdy",
+              "profile_key": "brock purdy",
+              "position": "QB",
+              "points": 325.0,
+              "starts": 14,
+              "ppg": 23.2,
+              "team": "WJK"
+            },
+            {
               "rank": 4,
+              "player": "Dak Prescott",
+              "profile_key": "dak prescott",
+              "position": "QB",
+              "points": 286.0,
+              "starts": 11,
+              "ppg": 26.0,
+              "team": "RPA"
+            },
+            {
+              "rank": 5,
               "player": "Bryce Young",
               "profile_key": "bryce young",
               "position": "QB",
@@ -38577,16 +38701,6 @@
               "starts": 12,
               "ppg": 23.2,
               "team": "AST"
-            },
-            {
-              "rank": 5,
-              "player": "Dak Prescott",
-              "profile_key": "dak prescott",
-              "position": "QB",
-              "points": 261.0,
-              "starts": 10,
-              "ppg": 26.1,
-              "team": "RPA"
             }
           ],
           "RB": [
@@ -38595,9 +38709,9 @@
               "player": "Jahmyr Gibbs",
               "profile_key": "jahmyr gibbs",
               "position": "RB",
-              "points": 314.0,
-              "starts": 13,
-              "ppg": 24.2,
+              "points": 334.0,
+              "starts": 14,
+              "ppg": 23.9,
               "team": "S/T"
             },
             {
@@ -38605,9 +38719,9 @@
               "player": "Christian McCaffrey",
               "profile_key": "christian mccaffrey",
               "position": "RB",
-              "points": 237.0,
-              "starts": 14,
-              "ppg": 16.9,
+              "points": 241.0,
+              "starts": 15,
+              "ppg": 16.1,
               "team": "CGK"
             },
             {
@@ -38615,9 +38729,9 @@
               "player": "James Cook III",
               "profile_key": "james cook",
               "position": "RB",
-              "points": 228.0,
-              "starts": 14,
-              "ppg": 16.3,
+              "points": 237.0,
+              "starts": 15,
+              "ppg": 15.8,
               "team": "CGK"
             },
             {
@@ -38625,9 +38739,9 @@
               "player": "Chuba Hubbard",
               "profile_key": "chuba hubbard",
               "position": "RB",
-              "points": 211.0,
-              "starts": 10,
-              "ppg": 21.1,
+              "points": 226.0,
+              "starts": 11,
+              "ppg": 20.5,
               "team": "WJK"
             },
             {
@@ -38635,9 +38749,9 @@
               "player": "Kenneth Walker III",
               "profile_key": "kenneth walker",
               "position": "RB",
-              "points": 209.0,
-              "starts": 11,
-              "ppg": 19.0,
+              "points": 222.0,
+              "starts": 12,
+              "ppg": 18.5,
               "team": "GSA"
             }
           ],
@@ -38647,8 +38761,8 @@
               "player": "Jaxon Smith-Njigba",
               "profile_key": "jaxon smith njigba",
               "position": "WR",
-              "points": 248.0,
-              "starts": 14,
+              "points": 266.0,
+              "starts": 15,
               "ppg": 17.7,
               "team": "RPA"
             },
@@ -38657,9 +38771,9 @@
               "player": "CeeDee Lamb",
               "profile_key": "ceedee lamb",
               "position": "WR",
-              "points": 190.0,
-              "starts": 14,
-              "ppg": 13.6,
+              "points": 197.0,
+              "starts": 15,
+              "ppg": 13.1,
               "team": "AST"
             },
             {
@@ -38667,9 +38781,9 @@
               "player": "Ja'Marr Chase",
               "profile_key": "ja marr chase",
               "position": "WR",
-              "points": 173.0,
-              "starts": 14,
-              "ppg": 12.4,
+              "points": 182.0,
+              "starts": 15,
+              "ppg": 12.1,
               "team": "GSA"
             },
             {
@@ -38677,9 +38791,9 @@
               "player": "Amon-Ra St. Brown",
               "profile_key": "amon ra st brown",
               "position": "WR",
-              "points": 160.0,
-              "starts": 14,
-              "ppg": 11.4,
+              "points": 170.0,
+              "starts": 15,
+              "ppg": 11.3,
               "team": "S/T"
             },
             {
@@ -38687,8 +38801,8 @@
               "player": "Tetairoa McMillan",
               "profile_key": "tetairoa mcmillan",
               "position": "WR",
-              "points": 157.0,
-              "starts": 14,
+              "points": 168.0,
+              "starts": 15,
               "ppg": 11.2,
               "team": "AST"
             }
@@ -38699,9 +38813,9 @@
               "player": "George Kittle",
               "profile_key": "george kittle",
               "position": "TE",
-              "points": 134.0,
-              "starts": 14,
-              "ppg": 9.6,
+              "points": 136.0,
+              "starts": 15,
+              "ppg": 9.1,
               "team": "GSA"
             },
             {
@@ -38709,9 +38823,9 @@
               "player": "Trey McBride",
               "profile_key": "trey mcbride",
               "position": "TE",
-              "points": 124.0,
-              "starts": 14,
-              "ppg": 8.9,
+              "points": 126.0,
+              "starts": 15,
+              "ppg": 8.4,
               "team": "S/T"
             },
             {
@@ -38719,9 +38833,9 @@
               "player": "Brock Bowers",
               "profile_key": "brock bowers",
               "position": "TE",
-              "points": 96.0,
-              "starts": 11,
-              "ppg": 8.7,
+              "points": 105.0,
+              "starts": 12,
+              "ppg": 8.8,
               "team": "WJK"
             },
             {
@@ -38729,20 +38843,20 @@
               "player": "Isaiah Likely",
               "profile_key": "isaiah likely",
               "position": "TE",
-              "points": 81.0,
-              "starts": 10,
-              "ppg": 8.1,
+              "points": 96.0,
+              "starts": 11,
+              "ppg": 8.7,
               "team": "CWR"
             },
             {
               "rank": 5,
-              "player": "Sam LaPorta",
-              "profile_key": "sam laporta",
+              "player": "Dalton Kincaid",
+              "profile_key": "dalton kincaid",
               "position": "TE",
-              "points": 72.0,
-              "starts": 13,
-              "ppg": 5.5,
-              "team": "AYP"
+              "points": 80.0,
+              "starts": 15,
+              "ppg": 5.3,
+              "team": "RPA"
             }
           ],
           "K": [
@@ -38751,9 +38865,9 @@
               "player": "Evan McPherson",
               "profile_key": "evan mcpherson",
               "position": "K",
-              "points": 98.0,
-              "starts": 13,
-              "ppg": 7.5,
+              "points": 109.0,
+              "starts": 14,
+              "ppg": 7.8,
               "team": "GSA"
             },
             {
@@ -38761,13 +38875,23 @@
               "player": "Will Reichard",
               "profile_key": "will reichard",
               "position": "K",
-              "points": 96.0,
-              "starts": 13,
-              "ppg": 7.4,
+              "points": 101.0,
+              "starts": 14,
+              "ppg": 7.2,
               "team": "SLS"
             },
             {
               "rank": 3,
+              "player": "Jason Myers",
+              "profile_key": "jason myers",
+              "position": "K",
+              "points": 90.0,
+              "starts": 15,
+              "ppg": 6.0,
+              "team": "CGK"
+            },
+            {
+              "rank": 4,
               "player": "Tyler Bass",
               "profile_key": "tyler bass",
               "position": "K",
@@ -38777,49 +38901,49 @@
               "team": "AYP"
             },
             {
-              "rank": 4,
-              "player": "Jason Myers",
-              "profile_key": "jason myers",
-              "position": "K",
-              "points": 82.0,
-              "starts": 14,
-              "ppg": 5.9,
-              "team": "CGK"
-            },
-            {
               "rank": 5,
-              "player": "Matt Gay",
-              "profile_key": "matt gay",
+              "player": "Cam Little",
+              "profile_key": "cam little",
               "position": "K",
-              "points": 76.0,
-              "starts": 11,
-              "ppg": 6.9,
-              "team": "RPA"
+              "points": 81.0,
+              "starts": 8,
+              "ppg": 10.1,
+              "team": "CWR"
             }
           ],
           "D/ST": [
             {
               "rank": 1,
-              "player": "San Francisco 49ers",
-              "profile_key": "san francisco 49ers::d/st",
-              "position": "D/ST",
-              "points": 109.0,
-              "starts": 14,
-              "ppg": 7.8,
-              "team": "GSA"
-            },
-            {
-              "rank": 2,
               "player": "Minnesota Vikings",
               "profile_key": "minnesota vikings::d/st",
               "position": "D/ST",
-              "points": 106.0,
-              "starts": 11,
-              "ppg": 9.6,
+              "points": 114.0,
+              "starts": 12,
+              "ppg": 9.5,
               "team": "S/T"
             },
             {
+              "rank": 2,
+              "player": "San Francisco 49ers",
+              "profile_key": "san francisco 49ers::d/st",
+              "position": "D/ST",
+              "points": 112.0,
+              "starts": 15,
+              "ppg": 7.5,
+              "team": "GSA"
+            },
+            {
               "rank": 3,
+              "player": "Jacksonville Jaguars",
+              "profile_key": "jacksonville jaguars::d/st",
+              "position": "D/ST",
+              "points": 108.0,
+              "starts": 14,
+              "ppg": 7.7,
+              "team": "WJK"
+            },
+            {
+              "rank": 4,
               "player": "Chicago Bears",
               "profile_key": "chicago bears::d/st",
               "position": "D/ST",
@@ -38829,36 +38953,26 @@
               "team": "CGK"
             },
             {
-              "rank": 4,
-              "player": "Jacksonville Jaguars",
-              "profile_key": "jacksonville jaguars::d/st",
-              "position": "D/ST",
-              "points": 102.0,
-              "starts": 13,
-              "ppg": 7.8,
-              "team": "WJK"
-            },
-            {
               "rank": 5,
               "player": "Green Bay Packers",
               "profile_key": "green bay packers::d/st",
               "position": "D/ST",
-              "points": 81.0,
-              "starts": 10,
-              "ppg": 8.1,
+              "points": 86.0,
+              "starts": 11,
+              "ppg": 7.8,
               "team": "J/J"
             }
           ],
           "HC": [
             {
               "rank": 1,
-              "player": "Kyle Shanahan",
-              "profile_key": "kyle shanahan",
+              "player": "Liam Coen",
+              "profile_key": "liam coen",
               "position": "HC",
               "points": 19.0,
-              "starts": 8,
-              "ppg": 2.4,
-              "team": "CWR"
+              "starts": 9,
+              "ppg": 2.1,
+              "team": "AYP"
             },
             {
               "rank": 2,
@@ -38872,33 +38986,33 @@
             },
             {
               "rank": 3,
-              "player": "Liam Coen",
-              "profile_key": "liam coen",
+              "player": "Kyle Shanahan",
+              "profile_key": "kyle shanahan",
               "position": "HC",
               "points": 17.0,
-              "starts": 8,
-              "ppg": 2.1,
-              "team": "AYP"
+              "starts": 9,
+              "ppg": 1.9,
+              "team": "CWR"
             },
             {
               "rank": 4,
-              "player": "Kevin O\u2019Connell",
-              "profile_key": "kevin o connell",
+              "player": "Zac Taylor",
+              "profile_key": "zac taylor",
               "position": "HC",
-              "points": 13.0,
+              "points": 16.0,
               "starts": 7,
-              "ppg": 1.9,
-              "team": "S/T"
+              "ppg": 2.3,
+              "team": "RPA"
             },
             {
               "rank": 5,
-              "player": "Sean Payton",
-              "profile_key": "sean payton",
+              "player": "Dan Campbell",
+              "profile_key": "dan campbell",
               "position": "HC",
-              "points": 13.0,
-              "starts": 7,
-              "ppg": 1.9,
-              "team": "WJK"
+              "points": 14.0,
+              "starts": 6,
+              "ppg": 2.3,
+              "team": "GSA"
             }
           ],
           "OL": [
@@ -38917,9 +39031,9 @@
               "player": "Buffalo Bills",
               "profile_key": "buffalo bills::ol",
               "position": "OL",
-              "points": 34.0,
-              "starts": 14,
-              "ppg": 2.4,
+              "points": 33.0,
+              "starts": 15,
+              "ppg": 2.2,
               "team": "CGK"
             },
             {
@@ -38927,9 +39041,9 @@
               "player": "Detroit Lions",
               "profile_key": "detroit lions::ol",
               "position": "OL",
-              "points": 30.0,
-              "starts": 12,
-              "ppg": 2.5,
+              "points": 31.0,
+              "starts": 13,
+              "ppg": 2.4,
               "team": "SLS"
             },
             {
@@ -38937,9 +39051,9 @@
               "player": "San Francisco 49ers",
               "profile_key": "san francisco 49ers::ol",
               "position": "OL",
-              "points": 29.0,
-              "starts": 11,
-              "ppg": 2.6,
+              "points": 27.0,
+              "starts": 12,
+              "ppg": 2.2,
               "team": "S/T"
             },
             {
@@ -38947,8 +39061,8 @@
               "player": "Seattle Seahawks",
               "profile_key": "seattle seahawks::ol",
               "position": "OL",
-              "points": 21.0,
-              "starts": 11,
+              "points": 23.0,
+              "starts": 12,
               "ppg": 1.9,
               "team": "GSA"
             }
@@ -38958,5 +39072,5 @@
     },
     "ppg_min_starts": 16
   },
-  "updated_at": "2026-12-22T07:19:43.534200+00:00"
+  "updated_at": "2026-12-29T13:54:25.449332+00:00"
 }

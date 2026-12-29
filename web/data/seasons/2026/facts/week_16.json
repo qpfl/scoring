@@ -1,0 +1,826 @@
+{
+  "season": 2026,
+  "week": 16,
+  "week_label": "Semi-Finals",
+  "history_through": "2026 Week 15",
+  "headline": [
+    {
+      "id": "week_top_low",
+      "category": "league",
+      "subjects": [
+        "CGK"
+      ],
+      "template": "{team:CGK}'s 84 led the league, the lowest score to top a week in league history.",
+      "notability": 0.7,
+      "tags": [
+        "consolation",
+        "playoffs"
+      ]
+    },
+    {
+      "id": "lineup_cost",
+      "category": "team",
+      "subjects": [
+        "GSA"
+      ],
+      "template": "{team:GSA} lost to {team:J/J} by 13 but would have won by starting the best lineup on the roster (105), the 5th time this season.",
+      "notability": 0.87,
+      "tags": [
+        "consolation"
+      ]
+    },
+    {
+      "id": "owner_passed_points",
+      "category": "team",
+      "subjects": [
+        "CGK"
+      ],
+      "template": "Kaminska passed Griff for first place on the all-time career points list.",
+      "notability": 0.85,
+      "tags": [
+        "playoffs"
+      ]
+    },
+    {
+      "id": "lineup_cost",
+      "category": "team",
+      "subjects": [
+        "AYP"
+      ],
+      "template": "{team:AYP} lost to {team:AST} by 12 but would have won by starting the best lineup on the roster (81), the 4th time this season.",
+      "notability": 0.74,
+      "tags": [
+        "consolation"
+      ]
+    },
+    {
+      "id": "player_low",
+      "category": "player",
+      "subjects": [
+        "RPA"
+      ],
+      "template": "Derrick Henry ({team:RPA}) posted -4, the worst RB game in league history.",
+      "notability": 0.6,
+      "tags": [
+        "consolation"
+      ]
+    },
+    {
+      "id": "lineup_cost",
+      "category": "team",
+      "subjects": [
+        "CWR"
+      ],
+      "template": "{team:CWR} lost to {team:CGK} by 1 but would have won by starting the best lineup on the roster (89), the 4th time this season.",
+      "notability": 0.65,
+      "tags": [
+        "playoffs"
+      ]
+    },
+    {
+      "id": "player_hot_streak",
+      "category": "player",
+      "subjects": [
+        "CGK"
+      ],
+      "template": "Josh Allen ({team:CGK}) has scored 30+ in 3 straight starts.",
+      "notability": 0.55,
+      "tags": [
+        "playoffs"
+      ]
+    },
+    {
+      "id": "owner_games",
+      "category": "team",
+      "subjects": [
+        "SLS"
+      ],
+      "template": "Stephen reached 100 career games, with a record of 57-43.",
+      "notability": 0.6,
+      "tags": [
+        "playoffs"
+      ]
+    },
+    {
+      "id": "league_week_low",
+      "category": "league",
+      "subjects": [],
+      "template": "Teams averaged 70.5 points this week, the 4th-lowest-scoring week in league history.",
+      "notability": 0.414,
+      "tags": [
+        "consolation",
+        "playoffs"
+      ]
+    },
+    {
+      "id": "owner_games",
+      "category": "team",
+      "subjects": [
+        "AST"
+      ],
+      "template": "Anagh reached 50 career games, with a record of 17-33.",
+      "notability": 0.5,
+      "tags": [
+        "playoffs"
+      ]
+    }
+  ],
+  "more": [
+    {
+      "id": "player_swing",
+      "category": "player",
+      "subjects": [
+        "CGK",
+        "CWR"
+      ],
+      "template": "{team:CGK} beat {team:CWR} by 1; without Josh Allen's 31 points it would have been a loss.",
+      "notability": 0.508,
+      "tags": [
+        "playoffs"
+      ]
+    },
+    {
+      "id": "h2h_even",
+      "category": "team",
+      "subjects": [
+        "AST",
+        "AYP"
+      ],
+      "template": "{team:AST} beat {team:AYP} to even the all-time series at 3-3.",
+      "notability": 0.4,
+      "tags": [
+        "consolation"
+      ]
+    },
+    {
+      "id": "player_swing",
+      "category": "player",
+      "subjects": [
+        "SLS",
+        "S/T"
+      ],
+      "template": "{team:SLS} beat {team:S/T} by 5; without Joe Burrow's 28 points it would have been a loss.",
+      "notability": 0.342,
+      "tags": [
+        "playoffs"
+      ]
+    },
+    {
+      "id": "scorigami_week",
+      "category": "league",
+      "subjects": [],
+      "template": "Every game was a scorigami (67-55, 84-83, 83-70 and 66-61), first-time finals that take the league to 497 unique final scores.",
+      "notability": 0.3,
+      "tags": [
+        "consolation"
+      ]
+    }
+  ],
+  "all": [
+    {
+      "id": "week_top_low",
+      "category": "league",
+      "subjects": [
+        "CGK"
+      ],
+      "template": "{team:CGK}'s 84 led the league, the lowest score to top a week in league history.",
+      "notability": 0.7,
+      "tags": [
+        "consolation",
+        "playoffs"
+      ]
+    },
+    {
+      "id": "lineup_cost",
+      "category": "team",
+      "subjects": [
+        "GSA"
+      ],
+      "template": "{team:GSA} lost to {team:J/J} by 13 but would have won by starting the best lineup on the roster (105), the 5th time this season.",
+      "notability": 0.87,
+      "tags": [
+        "consolation"
+      ]
+    },
+    {
+      "id": "owner_passed_points",
+      "category": "team",
+      "subjects": [
+        "CGK"
+      ],
+      "template": "Kaminska passed Griff for first place on the all-time career points list.",
+      "notability": 0.85,
+      "tags": [
+        "playoffs"
+      ]
+    },
+    {
+      "id": "lineup_cost",
+      "category": "team",
+      "subjects": [
+        "AYP"
+      ],
+      "template": "{team:AYP} lost to {team:AST} by 12 but would have won by starting the best lineup on the roster (81), the 4th time this season.",
+      "notability": 0.74,
+      "tags": [
+        "consolation"
+      ]
+    },
+    {
+      "id": "player_low",
+      "category": "player",
+      "subjects": [
+        "RPA"
+      ],
+      "template": "Derrick Henry ({team:RPA}) posted -4, the worst RB game in league history.",
+      "notability": 0.6,
+      "tags": [
+        "consolation"
+      ]
+    },
+    {
+      "id": "lineup_cost",
+      "category": "team",
+      "subjects": [
+        "CWR"
+      ],
+      "template": "{team:CWR} lost to {team:CGK} by 1 but would have won by starting the best lineup on the roster (89), the 4th time this season.",
+      "notability": 0.65,
+      "tags": [
+        "playoffs"
+      ]
+    },
+    {
+      "id": "player_hot_streak",
+      "category": "player",
+      "subjects": [
+        "CGK"
+      ],
+      "template": "Josh Allen ({team:CGK}) has scored 30+ in 3 straight starts.",
+      "notability": 0.55,
+      "tags": [
+        "playoffs"
+      ]
+    },
+    {
+      "id": "owner_games",
+      "category": "team",
+      "subjects": [
+        "SLS"
+      ],
+      "template": "Stephen reached 100 career games, with a record of 57-43.",
+      "notability": 0.6,
+      "tags": [
+        "playoffs"
+      ]
+    },
+    {
+      "id": "player_swing",
+      "category": "player",
+      "subjects": [
+        "CGK",
+        "CWR"
+      ],
+      "template": "{team:CGK} beat {team:CWR} by 1; without Josh Allen's 31 points it would have been a loss.",
+      "notability": 0.508,
+      "tags": [
+        "playoffs"
+      ]
+    },
+    {
+      "id": "league_week_low",
+      "category": "league",
+      "subjects": [],
+      "template": "Teams averaged 70.5 points this week, the 4th-lowest-scoring week in league history.",
+      "notability": 0.414,
+      "tags": [
+        "consolation",
+        "playoffs"
+      ]
+    },
+    {
+      "id": "owner_games",
+      "category": "team",
+      "subjects": [
+        "AST"
+      ],
+      "template": "Anagh reached 50 career games, with a record of 17-33.",
+      "notability": 0.5,
+      "tags": [
+        "playoffs"
+      ]
+    },
+    {
+      "id": "h2h_even",
+      "category": "team",
+      "subjects": [
+        "AST",
+        "AYP"
+      ],
+      "template": "{team:AST} beat {team:AYP} to even the all-time series at 3-3.",
+      "notability": 0.4,
+      "tags": [
+        "consolation"
+      ]
+    },
+    {
+      "id": "player_swing",
+      "category": "player",
+      "subjects": [
+        "SLS",
+        "S/T"
+      ],
+      "template": "{team:SLS} beat {team:S/T} by 5; without Joe Burrow's 28 points it would have been a loss.",
+      "notability": 0.342,
+      "tags": [
+        "playoffs"
+      ]
+    },
+    {
+      "id": "scorigami_week",
+      "category": "league",
+      "subjects": [],
+      "template": "Every game was a scorigami (67-55, 84-83, 83-70 and 66-61), first-time finals that take the league to 497 unique final scores.",
+      "notability": 0.3,
+      "tags": [
+        "consolation"
+      ]
+    }
+  ],
+  "recaps": [
+    {
+      "team1": "CGK",
+      "team2": "CWR",
+      "notes": [
+        {
+          "id": "owner_passed_points",
+          "category": "team",
+          "subjects": [
+            "CGK"
+          ],
+          "template": "Kaminska passed Griff for first place on the all-time career points list.",
+          "notability": 0.85,
+          "tags": [
+            "playoffs"
+          ]
+        },
+        {
+          "id": "week_top_low",
+          "category": "league",
+          "subjects": [
+            "CGK"
+          ],
+          "template": "{team:CGK}'s 84 led the league, the lowest score to top a week in league history.",
+          "notability": 0.7,
+          "tags": [
+            "consolation",
+            "playoffs"
+          ]
+        },
+        {
+          "id": "lineup_cost",
+          "category": "team",
+          "subjects": [
+            "CWR"
+          ],
+          "template": "{team:CWR} lost to {team:CGK} by 1 but would have won by starting the best lineup on the roster (89), the 4th time this season.",
+          "notability": 0.65,
+          "tags": [
+            "playoffs"
+          ]
+        },
+        {
+          "id": "player_hot_streak",
+          "category": "player",
+          "subjects": [
+            "CGK"
+          ],
+          "template": "Josh Allen ({team:CGK}) has scored 30+ in 3 straight starts.",
+          "notability": 0.55,
+          "tags": [
+            "playoffs"
+          ]
+        },
+        {
+          "id": "recap_league_close",
+          "category": "team",
+          "subjects": [
+            "CGK",
+            "CWR"
+          ],
+          "template": "Decided by 1 point, tied for the closest finish in league history.",
+          "notability": 0.55,
+          "tags": []
+        },
+        {
+          "id": "player_swing",
+          "category": "player",
+          "subjects": [
+            "CGK",
+            "CWR"
+          ],
+          "template": "{team:CGK} beat {team:CWR} by 1; without Josh Allen's 31 points it would have been a loss.",
+          "notability": 0.508,
+          "tags": [
+            "playoffs"
+          ]
+        },
+        {
+          "id": "recap_series_close",
+          "category": "team",
+          "subjects": [
+            "CGK",
+            "CWR"
+          ],
+          "template": "At 1 point, it was tied for the closest of their 14 meetings.",
+          "notability": 0.5,
+          "tags": []
+        },
+        {
+          "id": "recap_series_streak",
+          "category": "team",
+          "subjects": [
+            "CGK",
+            "CWR"
+          ],
+          "template": "That's 3 straight for {team:CGK} against {team:CWR}.",
+          "notability": 0.47,
+          "tags": []
+        },
+        {
+          "id": "recap_series_record",
+          "category": "team",
+          "subjects": [
+            "CGK",
+            "CWR"
+          ],
+          "template": "{team:CWR} still leads the series 8-6 after 14 meetings.",
+          "notability": 0.4,
+          "tags": []
+        },
+        {
+          "id": "recap_scorigami",
+          "category": "team",
+          "subjects": [
+            "CGK",
+            "CWR"
+          ],
+          "template": "Scorigami: the first 84-83 final in QPFL history.",
+          "notability": 0.3,
+          "tags": []
+        }
+      ]
+    },
+    {
+      "team1": "SLS",
+      "team2": "S/T",
+      "notes": [
+        {
+          "id": "owner_games",
+          "category": "team",
+          "subjects": [
+            "SLS"
+          ],
+          "template": "Stephen reached 100 career games, with a record of 57-43.",
+          "notability": 0.6,
+          "tags": [
+            "playoffs"
+          ]
+        },
+        {
+          "id": "recap_upset",
+          "category": "team",
+          "subjects": [
+            "SLS",
+            "S/T"
+          ],
+          "template": "An upset: {team:SLS} won despite a projected 8.1-point deficit.",
+          "notability": 0.581,
+          "tags": []
+        },
+        {
+          "id": "recap_series_close",
+          "category": "team",
+          "subjects": [
+            "SLS",
+            "S/T"
+          ],
+          "template": "At 5 points, it was the 2nd-closest of their 12 meetings.",
+          "notability": 0.45,
+          "tags": []
+        },
+        {
+          "id": "recap_series_streak",
+          "category": "team",
+          "subjects": [
+            "SLS",
+            "S/T"
+          ],
+          "template": "That's 2 straight for {team:SLS} against {team:S/T}.",
+          "notability": 0.43,
+          "tags": []
+        },
+        {
+          "id": "recap_series_record",
+          "category": "team",
+          "subjects": [
+            "SLS",
+            "S/T"
+          ],
+          "template": "{team:SLS} leads the series 9-3 after 12 meetings.",
+          "notability": 0.4,
+          "tags": []
+        },
+        {
+          "id": "recap_top_player",
+          "category": "player",
+          "subjects": [
+            "SLS"
+          ],
+          "template": "Joe Burrow (QB) led the game with 28 points for {team:SLS}.",
+          "notability": 0.35,
+          "tags": [
+            "Joe Burrow"
+          ]
+        },
+        {
+          "id": "player_swing",
+          "category": "player",
+          "subjects": [
+            "SLS",
+            "S/T"
+          ],
+          "template": "{team:SLS} beat {team:S/T} by 5; without Joe Burrow's 28 points it would have been a loss.",
+          "notability": 0.342,
+          "tags": [
+            "playoffs"
+          ]
+        },
+        {
+          "id": "recap_bench_points",
+          "category": "team",
+          "subjects": [
+            "SLS"
+          ],
+          "template": "{team:SLS} left 21 points on the bench (best possible lineup: 87).",
+          "notability": 0.3,
+          "tags": []
+        },
+        {
+          "id": "recap_scorigami",
+          "category": "team",
+          "subjects": [
+            "SLS",
+            "S/T"
+          ],
+          "template": "Scorigami: the first 66-61 final in QPFL history.",
+          "notability": 0.3,
+          "tags": []
+        }
+      ]
+    },
+    {
+      "team1": "RPA",
+      "team2": "WJK",
+      "notes": [
+        {
+          "id": "player_low",
+          "category": "player",
+          "subjects": [
+            "RPA"
+          ],
+          "template": "Derrick Henry ({team:RPA}) posted -4, the worst RB game in league history.",
+          "notability": 0.6,
+          "tags": [
+            "consolation"
+          ]
+        },
+        {
+          "id": "recap_series_record",
+          "category": "team",
+          "subjects": [
+            "RPA",
+            "WJK"
+          ],
+          "template": "{team:WJK} still leads the series 6-5 after 11 meetings.",
+          "notability": 0.4,
+          "tags": []
+        },
+        {
+          "id": "recap_week_top",
+          "category": "team",
+          "subjects": [
+            "RPA"
+          ],
+          "template": "{team:RPA}'s 84 was tied for the week's highest score.",
+          "notability": 0.4,
+          "tags": []
+        },
+        {
+          "id": "recap_week_bottom",
+          "category": "team",
+          "subjects": [
+            "WJK"
+          ],
+          "template": "{team:WJK}'s 52 was the week's lowest score.",
+          "notability": 0.4,
+          "tags": []
+        },
+        {
+          "id": "recap_top_player",
+          "category": "player",
+          "subjects": [
+            "RPA"
+          ],
+          "template": "Dak Prescott (QB) led the game with 25 points for {team:RPA}.",
+          "notability": 0.35,
+          "tags": [
+            "Dak Prescott"
+          ]
+        },
+        {
+          "id": "recap_bench_points",
+          "category": "team",
+          "subjects": [
+            "RPA"
+          ],
+          "template": "{team:RPA} left 15 points on the bench (best possible lineup: 99).",
+          "notability": 0.3,
+          "tags": []
+        },
+        {
+          "id": "recap_bench_points",
+          "category": "team",
+          "subjects": [
+            "WJK"
+          ],
+          "template": "{team:WJK} left 46 points on the bench (best possible lineup: 98).",
+          "notability": 0.3,
+          "tags": []
+        }
+      ]
+    },
+    {
+      "team1": "AST",
+      "team2": "AYP",
+      "notes": [
+        {
+          "id": "lineup_cost",
+          "category": "team",
+          "subjects": [
+            "AYP"
+          ],
+          "template": "{team:AYP} lost to {team:AST} by 12 but would have won by starting the best lineup on the roster (81), the 4th time this season.",
+          "notability": 0.74,
+          "tags": [
+            "consolation"
+          ]
+        },
+        {
+          "id": "owner_games",
+          "category": "team",
+          "subjects": [
+            "AST"
+          ],
+          "template": "Anagh reached 50 career games, with a record of 17-33.",
+          "notability": 0.5,
+          "tags": [
+            "playoffs"
+          ]
+        },
+        {
+          "id": "h2h_even",
+          "category": "team",
+          "subjects": [
+            "AST",
+            "AYP"
+          ],
+          "template": "{team:AST} beat {team:AYP} to even the all-time series at 3-3.",
+          "notability": 0.4,
+          "tags": [
+            "consolation"
+          ]
+        },
+        {
+          "id": "recap_series_lowest_scoring",
+          "category": "team",
+          "subjects": [
+            "AST",
+            "AYP"
+          ],
+          "template": "Their 122 combined points were the 2nd-lowest-scoring meeting of 6.",
+          "notability": 0.4,
+          "tags": []
+        },
+        {
+          "id": "recap_top_player",
+          "category": "player",
+          "subjects": [
+            "AST"
+          ],
+          "template": "Tony Pollard (RB) led the game with 15 points for {team:AST}.",
+          "notability": 0.35,
+          "tags": [
+            "Tony Pollard"
+          ]
+        },
+        {
+          "id": "recap_bench_points",
+          "category": "team",
+          "subjects": [
+            "AST"
+          ],
+          "template": "{team:AST} left 15 points on the bench (best possible lineup: 82).",
+          "notability": 0.3,
+          "tags": []
+        },
+        {
+          "id": "recap_scorigami",
+          "category": "team",
+          "subjects": [
+            "AST",
+            "AYP"
+          ],
+          "template": "Scorigami: the first 67-55 final in QPFL history.",
+          "notability": 0.3,
+          "tags": []
+        }
+      ]
+    },
+    {
+      "team1": "J/J",
+      "team2": "GSA",
+      "notes": [
+        {
+          "id": "lineup_cost",
+          "category": "team",
+          "subjects": [
+            "GSA"
+          ],
+          "template": "{team:GSA} lost to {team:J/J} by 13 but would have won by starting the best lineup on the roster (105), the 5th time this season.",
+          "notability": 0.87,
+          "tags": [
+            "consolation"
+          ]
+        },
+        {
+          "id": "recap_series_record",
+          "category": "team",
+          "subjects": [
+            "J/J",
+            "GSA"
+          ],
+          "template": "{team:GSA} still leads the series 11-7 after 18 meetings.",
+          "notability": 0.4,
+          "tags": []
+        },
+        {
+          "id": "recap_top_player",
+          "category": "player",
+          "subjects": [
+            "J/J"
+          ],
+          "template": "Ashton Jeanty (RB) led the game with 19 points for {team:J/J}.",
+          "notability": 0.35,
+          "tags": [
+            "Ashton Jeanty"
+          ]
+        },
+        {
+          "id": "recap_bench_points",
+          "category": "team",
+          "subjects": [
+            "J/J"
+          ],
+          "template": "{team:J/J} left 29 points on the bench (best possible lineup: 112).",
+          "notability": 0.3,
+          "tags": []
+        },
+        {
+          "id": "recap_scorigami",
+          "category": "team",
+          "subjects": [
+            "J/J",
+            "GSA"
+          ],
+          "template": "Scorigami: the first 83-70 final in QPFL history.",
+          "notability": 0.3,
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "names": {
+    "GSA": "Griff",
+    "CGK": "Kaminska",
+    "RPA": "Ryan",
+    "S/T": "Spencer/Tim",
+    "CWR": "Redacted/Jack",
+    "J/J": "Joe/Joe",
+    "SLS": "Stephen",
+    "AYP": "Arnav",
+    "AST": "Anagh",
+    "WJK": "Bill"
+  },
+  "generated_at": "2026-12-29T13:54:27.244349+00:00"
+}

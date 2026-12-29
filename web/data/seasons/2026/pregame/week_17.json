@@ -1,0 +1,2158 @@
+{
+  "season": 2026,
+  "week": 17,
+  "week_label": "Championship Week",
+  "history_through": [
+    2026,
+    16
+  ],
+  "matchups": [
+    {
+      "team1": "CGK",
+      "team2": "SLS",
+      "storylines": [
+        {
+          "id": "pre_series_playoffs",
+          "category": "team",
+          "subjects": [
+            "CGK",
+            "SLS"
+          ],
+          "template": "{team:CGK} and {team:SLS} have met 3 times in the playoffs; {team:CGK} won 3 of them.",
+          "notability": 0.59,
+          "tags": []
+        },
+        {
+          "id": "pre_playoff_rematch",
+          "category": "team",
+          "subjects": [
+            "CGK",
+            "SLS"
+          ],
+          "template": "A rematch of the 2025 Semi-Finals, which {team:CGK} won 106-70.",
+          "notability": 0.5,
+          "tags": []
+        },
+        {
+          "id": "pre_team_streak",
+          "category": "team",
+          "subjects": [
+            "CGK"
+          ],
+          "template": "{team:CGK} {has:CGK} won 3 straight.",
+          "notability": 0.42,
+          "tags": [],
+          "check": {
+            "type": "win",
+            "team": "CGK",
+            "expect": true
+          }
+        },
+        {
+          "id": "pre_form_top_half",
+          "category": "team",
+          "subjects": [
+            "CGK"
+          ],
+          "template": "{team:CGK} {has:CGK} finished in the top half of the league 3 weeks running.",
+          "notability": 0.42,
+          "tags": [],
+          "check": {
+            "type": "top_half",
+            "team": "CGK",
+            "expect": true
+          }
+        },
+        {
+          "id": "pre_series_closest",
+          "category": "team",
+          "subjects": [
+            "CGK",
+            "SLS"
+          ],
+          "template": "Their closest meeting was decided by 2 points: {team:SLS} won 92-90 (Week 4, 2021).",
+          "notability": 0.4,
+          "tags": []
+        },
+        {
+          "id": "pre_series_widest",
+          "category": "team",
+          "subjects": [
+            "CGK",
+            "SLS"
+          ],
+          "template": "Their most lopsided meeting was a 69-point win: {team:SLS} won 121-52 (Week 12, 2026).",
+          "notability": 0.4,
+          "tags": []
+        },
+        {
+          "id": "pre_last_meeting",
+          "category": "team",
+          "subjects": [
+            "CGK",
+            "SLS"
+          ],
+          "template": "{team:SLS} won the last meeting 121-52 (Week 12, 2026).",
+          "notability": 0.35,
+          "tags": []
+        }
+      ],
+      "revenge": [
+        {
+          "id": "pre_revenge",
+          "category": "player",
+          "subjects": [
+            "CGK",
+            "SLS"
+          ],
+          "template": "Pat Freiermuth faces former team {team:SLS} (24 starts, 121 points there, 2022-2024).",
+          "notability": 0.57,
+          "tags": [
+            "bench"
+          ]
+        }
+      ],
+      "records": [],
+      "milestones": [],
+      "series": {
+        "games": 12,
+        "wins": 8,
+        "losses": 4,
+        "ties": 0,
+        "season": {
+          "wins": 1,
+          "losses": 1,
+          "ties": 0
+        },
+        "scored_games": 12,
+        "points_for": 1070.0,
+        "points_against": 965.0
+      },
+      "breakdown": {
+        "team1": {
+          "abbrev": "CGK",
+          "seed": 1,
+          "games": 16,
+          "record": {
+            "wins": 12,
+            "losses": 3,
+            "ties": 0
+          },
+          "ppg": 99.6,
+          "ppg_rank": 1,
+          "pa_pg": 89.8,
+          "last": [
+            {
+              "week": 14,
+              "opponent": "S/T",
+              "score": 134.0,
+              "opp_score": 103.0,
+              "result": "W"
+            },
+            {
+              "week": 15,
+              "opponent": "GSA",
+              "score": 140.0,
+              "opp_score": 86.0,
+              "result": "W"
+            },
+            {
+              "week": 16,
+              "opponent": "CWR",
+              "score": 84.0,
+              "opp_score": 83.0,
+              "result": "W"
+            }
+          ],
+          "last_avg": 119.3,
+          "last_delta": 19.8,
+          "high": {
+            "week": 15,
+            "opponent": "GSA",
+            "score": 140.0,
+            "opp_score": 86.0,
+            "result": "W"
+          },
+          "low": {
+            "week": 12,
+            "opponent": "SLS",
+            "score": 52.0,
+            "opp_score": 121.0,
+            "result": "L"
+          },
+          "stdev": 21.5,
+          "top_half": 12,
+          "efficiency": 83.8,
+          "bench_pg": 19.2,
+          "mvps": [
+            {
+              "name": "Josh Allen",
+              "position": "QB",
+              "starts": 15,
+              "points": 395.0,
+              "ppg": 26.3
+            },
+            {
+              "name": "Christian McCaffrey",
+              "position": "RB",
+              "starts": 15,
+              "points": 241.0,
+              "ppg": 16.1
+            },
+            {
+              "name": "James Cook III",
+              "position": "RB",
+              "starts": 15,
+              "points": 237.0,
+              "ppg": 15.8
+            }
+          ],
+          "positions": {
+            "QB": {
+              "avg": 26.3,
+              "rank": 1
+            },
+            "RB": {
+              "avg": 31.5,
+              "rank": 2
+            },
+            "WR": {
+              "avg": 17.7,
+              "rank": 7
+            },
+            "TE": {
+              "avg": 6.1,
+              "rank": 6
+            },
+            "K": {
+              "avg": 6.2,
+              "rank": 6
+            },
+            "D/ST": {
+              "avg": 8.1,
+              "rank": 3
+            },
+            "HC": {
+              "avg": 1.6,
+              "rank": 2
+            },
+            "OL": {
+              "avg": 2.0,
+              "rank": 4
+            }
+          },
+          "pedigree": {
+            "wins": 6,
+            "losses": 4,
+            "ties": 0,
+            "appearances": 6,
+            "finals": 4,
+            "titles": 1,
+            "title_seasons": [
+              2025
+            ]
+          }
+        },
+        "team2": {
+          "abbrev": "SLS",
+          "seed": 3,
+          "games": 16,
+          "record": {
+            "wins": 9,
+            "losses": 6,
+            "ties": 0
+          },
+          "ppg": 89.6,
+          "ppg_rank": 3,
+          "pa_pg": 84.3,
+          "last": [
+            {
+              "week": 14,
+              "opponent": "RPA",
+              "score": 78.0,
+              "opp_score": 95.0,
+              "result": "L"
+            },
+            {
+              "week": 15,
+              "opponent": "WJK",
+              "score": 98.0,
+              "opp_score": 97.0,
+              "result": "W"
+            },
+            {
+              "week": 16,
+              "opponent": "S/T",
+              "score": 66.0,
+              "opp_score": 61.0,
+              "result": "W"
+            }
+          ],
+          "last_avg": 80.7,
+          "last_delta": -9.0,
+          "high": {
+            "week": 8,
+            "opponent": "J/J",
+            "score": 141.0,
+            "opp_score": 107.0,
+            "result": "W"
+          },
+          "low": {
+            "week": 2,
+            "opponent": "CGK",
+            "score": 58.0,
+            "opp_score": 109.0,
+            "result": "L"
+          },
+          "stdev": 24.6,
+          "top_half": 7,
+          "efficiency": 83.7,
+          "bench_pg": 17.4,
+          "mvps": [
+            {
+              "name": "Joe Burrow",
+              "position": "QB",
+              "starts": 13,
+              "points": 344.0,
+              "ppg": 26.5
+            },
+            {
+              "name": "Bucky Irving",
+              "position": "RB",
+              "starts": 13,
+              "points": 194.0,
+              "ppg": 14.9
+            },
+            {
+              "name": "Tee Higgins",
+              "position": "WR",
+              "starts": 11,
+              "points": 127.0,
+              "ppg": 11.5
+            }
+          ],
+          "positions": {
+            "QB": {
+              "avg": 24.4,
+              "rank": 2
+            },
+            "RB": {
+              "avg": 24.1,
+              "rank": 5
+            },
+            "WR": {
+              "avg": 17.1,
+              "rank": 8
+            },
+            "TE": {
+              "avg": 5.9,
+              "rank": 7
+            },
+            "K": {
+              "avg": 6.6,
+              "rank": 4
+            },
+            "D/ST": {
+              "avg": 9.6,
+              "rank": 1
+            },
+            "HC": {
+              "avg": -0.2,
+              "rank": 10
+            },
+            "OL": {
+              "avg": 2.2,
+              "rank": 2
+            }
+          },
+          "pedigree": {
+            "wins": 1,
+            "losses": 4,
+            "ties": 0,
+            "appearances": 5,
+            "finals": 0,
+            "titles": 0,
+            "title_seasons": []
+          }
+        },
+        "head_to_head": {
+          "this_season": [
+            {
+              "week": 2,
+              "opponent": "SLS",
+              "score": 109.0,
+              "opp_score": 58.0,
+              "result": "W"
+            },
+            {
+              "week": 12,
+              "opponent": "SLS",
+              "score": 52.0,
+              "opp_score": 121.0,
+              "result": "L"
+            }
+          ],
+          "all_time": {
+            "wins": 8,
+            "losses": 4,
+            "ties": 0
+          },
+          "playoffs": {
+            "wins": 3,
+            "losses": 0,
+            "ties": 0
+          },
+          "avg_for": 89.2,
+          "avg_against": 80.4,
+          "last_meeting": {
+            "week": 12,
+            "opponent": "SLS",
+            "score": 52.0,
+            "opp_score": 121.0,
+            "result": "L",
+            "season": 2026
+          }
+        },
+        "position_edges": {
+          "gaps": {
+            "QB": 1.9,
+            "RB": 7.4,
+            "WR": 0.6,
+            "TE": 0.2,
+            "K": -0.4,
+            "D/ST": -1.5,
+            "HC": 1.8,
+            "OL": -0.2
+          },
+          "team1": [
+            {
+              "position": "RB",
+              "edge": 7.4
+            },
+            {
+              "position": "QB",
+              "edge": 1.9
+            },
+            {
+              "position": "HC",
+              "edge": 1.8
+            }
+          ],
+          "team2": [
+            {
+              "position": "D/ST",
+              "edge": 1.5
+            }
+          ]
+        },
+        "carry_in": null
+      }
+    },
+    {
+      "team1": "S/T",
+      "team2": "CWR",
+      "storylines": [
+        {
+          "id": "pre_series_streak",
+          "category": "team",
+          "subjects": [
+            "S/T",
+            "CWR"
+          ],
+          "template": "{team:S/T} {has:S/T} won 4 straight against {team:CWR}.",
+          "notability": 0.61,
+          "tags": [],
+          "check": {
+            "type": "win",
+            "team": "S/T",
+            "expect": true
+          }
+        },
+        {
+          "id": "pre_playoff_rematch",
+          "category": "team",
+          "subjects": [
+            "S/T",
+            "CWR"
+          ],
+          "template": "A rematch of the 2025 Semi-Finals, which {team:S/T} won 88-72.",
+          "notability": 0.5,
+          "tags": []
+        },
+        {
+          "id": "pre_series_closest",
+          "category": "team",
+          "subjects": [
+            "S/T",
+            "CWR"
+          ],
+          "template": "Their closest meeting was decided by 1 point: {team:S/T} won 128-127 (Week 10, 2025).",
+          "notability": 0.4,
+          "tags": []
+        },
+        {
+          "id": "pre_series_widest",
+          "category": "team",
+          "subjects": [
+            "S/T",
+            "CWR"
+          ],
+          "template": "Their most lopsided meeting was a 71-point win: {team:S/T} won 100-29 (Week 8, 2026).",
+          "notability": 0.4,
+          "tags": []
+        },
+        {
+          "id": "pre_last_meeting",
+          "category": "team",
+          "subjects": [
+            "S/T",
+            "CWR"
+          ],
+          "template": "{team:S/T} won the last meeting 121-85 (Week 13, 2026).",
+          "notability": 0.35,
+          "tags": []
+        }
+      ],
+      "revenge": [],
+      "records": [],
+      "milestones": [
+        {
+          "id": "pre_milestone_owner_games",
+          "category": "team",
+          "subjects": [
+            "S/T"
+          ],
+          "template": "Spencer plays career game 100 this week.",
+          "notability": 0.35,
+          "tags": []
+        }
+      ],
+      "series": {
+        "games": 14,
+        "wins": 8,
+        "losses": 6,
+        "ties": 0,
+        "season": {
+          "wins": 2,
+          "losses": 0,
+          "ties": 0
+        },
+        "scored_games": 14,
+        "points_for": 1294.0,
+        "points_against": 1169.0
+      },
+      "breakdown": {
+        "team1": {
+          "abbrev": "S/T",
+          "seed": 2,
+          "games": 16,
+          "record": {
+            "wins": 11,
+            "losses": 4,
+            "ties": 0
+          },
+          "ppg": 97.6,
+          "ppg_rank": 2,
+          "pa_pg": 82.1,
+          "last": [
+            {
+              "week": 14,
+              "opponent": "CGK",
+              "score": 103.0,
+              "opp_score": 134.0,
+              "result": "L"
+            },
+            {
+              "week": 15,
+              "opponent": "AYP",
+              "score": 68.0,
+              "opp_score": 62.0,
+              "result": "W"
+            },
+            {
+              "week": 16,
+              "opponent": "SLS",
+              "score": 61.0,
+              "opp_score": 66.0,
+              "result": "L"
+            }
+          ],
+          "last_avg": 77.3,
+          "last_delta": -20.2,
+          "high": {
+            "week": 1,
+            "opponent": "WJK",
+            "score": 126.0,
+            "opp_score": 74.0,
+            "result": "W"
+          },
+          "low": {
+            "week": 6,
+            "opponent": "AYP",
+            "score": 34.0,
+            "opp_score": 106.0,
+            "result": "L"
+          },
+          "stdev": 24.4,
+          "top_half": 10,
+          "efficiency": 85.2,
+          "bench_pg": 17.0,
+          "mvps": [
+            {
+              "name": "Jahmyr Gibbs",
+              "position": "RB",
+              "starts": 14,
+              "points": 334.0,
+              "ppg": 23.9
+            },
+            {
+              "name": "Cam Ward",
+              "position": "QB",
+              "starts": 5,
+              "points": 105.0,
+              "ppg": 21.0
+            },
+            {
+              "name": "Zach Charbonnet",
+              "position": "RB",
+              "starts": 3,
+              "points": 44.0,
+              "ppg": 14.7
+            }
+          ],
+          "positions": {
+            "QB": {
+              "avg": 16.6,
+              "rank": 9
+            },
+            "RB": {
+              "avg": 33.5,
+              "rank": 1
+            },
+            "WR": {
+              "avg": 22.4,
+              "rank": 3
+            },
+            "TE": {
+              "avg": 8.0,
+              "rank": 2
+            },
+            "K": {
+              "avg": 4.9,
+              "rank": 9
+            },
+            "D/ST": {
+              "avg": 8.8,
+              "rank": 2
+            },
+            "HC": {
+              "avg": 1.0,
+              "rank": 5
+            },
+            "OL": {
+              "avg": 2.3,
+              "rank": 1
+            }
+          },
+          "pedigree": {
+            "wins": 3,
+            "losses": 3,
+            "ties": 0,
+            "appearances": 4,
+            "finals": 2,
+            "titles": 1,
+            "title_seasons": [
+              2023
+            ]
+          }
+        },
+        "team2": {
+          "abbrev": "CWR",
+          "seed": 4,
+          "games": 16,
+          "record": {
+            "wins": 9,
+            "losses": 6,
+            "ties": 0
+          },
+          "ppg": 81.7,
+          "ppg_rank": 9,
+          "pa_pg": 74.7,
+          "last": [
+            {
+              "week": 14,
+              "opponent": "AST",
+              "score": 112.0,
+              "opp_score": 87.0,
+              "result": "W"
+            },
+            {
+              "week": 15,
+              "opponent": "RPA",
+              "score": 38.0,
+              "opp_score": 74.0,
+              "result": "L"
+            },
+            {
+              "week": 16,
+              "opponent": "CGK",
+              "score": 83.0,
+              "opp_score": 84.0,
+              "result": "L"
+            }
+          ],
+          "last_avg": 77.7,
+          "last_delta": -4.0,
+          "high": {
+            "week": 10,
+            "opponent": "AYP",
+            "score": 112.0,
+            "opp_score": 39.0,
+            "result": "W"
+          },
+          "low": {
+            "week": 8,
+            "opponent": "S/T",
+            "score": 29.0,
+            "opp_score": 100.0,
+            "result": "L"
+          },
+          "stdev": 23.4,
+          "top_half": 8,
+          "efficiency": 78.5,
+          "bench_pg": 22.4,
+          "mvps": [
+            {
+              "name": "Trevor Lawrence",
+              "position": "QB",
+              "starts": 7,
+              "points": 154.0,
+              "ppg": 22.0
+            },
+            {
+              "name": "Lamar Jackson",
+              "position": "QB",
+              "starts": 4,
+              "points": 66.0,
+              "ppg": 16.5
+            },
+            {
+              "name": "Jared Goff",
+              "position": "QB",
+              "starts": 5,
+              "points": 78.0,
+              "ppg": 15.6
+            }
+          ],
+          "positions": {
+            "QB": {
+              "avg": 18.6,
+              "rank": 8
+            },
+            "RB": {
+              "avg": 24.7,
+              "rank": 4
+            },
+            "WR": {
+              "avg": 12.6,
+              "rank": 10
+            },
+            "TE": {
+              "avg": 7.9,
+              "rank": 3
+            },
+            "K": {
+              "avg": 8.7,
+              "rank": 1
+            },
+            "D/ST": {
+              "avg": 5.9,
+              "rank": 8
+            },
+            "HC": {
+              "avg": 1.6,
+              "rank": 3
+            },
+            "OL": {
+              "avg": 1.7,
+              "rank": 5
+            }
+          },
+          "pedigree": {
+            "wins": 2,
+            "losses": 3,
+            "ties": 0,
+            "appearances": 4,
+            "finals": 1,
+            "titles": 1,
+            "title_seasons": [
+              2020
+            ]
+          }
+        },
+        "head_to_head": {
+          "this_season": [
+            {
+              "week": 8,
+              "opponent": "CWR",
+              "score": 100.0,
+              "opp_score": 29.0,
+              "result": "W"
+            },
+            {
+              "week": 13,
+              "opponent": "CWR",
+              "score": 121.0,
+              "opp_score": 85.0,
+              "result": "W"
+            }
+          ],
+          "all_time": {
+            "wins": 8,
+            "losses": 6,
+            "ties": 0
+          },
+          "playoffs": {
+            "wins": 1,
+            "losses": 0,
+            "ties": 0
+          },
+          "avg_for": 92.4,
+          "avg_against": 83.5,
+          "last_meeting": {
+            "week": 13,
+            "opponent": "CWR",
+            "score": 121.0,
+            "opp_score": 85.0,
+            "result": "W",
+            "season": 2026
+          }
+        },
+        "position_edges": {
+          "gaps": {
+            "QB": -2.0,
+            "RB": 8.8,
+            "WR": 9.8,
+            "TE": 0.1,
+            "K": -3.8,
+            "D/ST": 2.9,
+            "HC": -0.6,
+            "OL": 0.6
+          },
+          "team1": [
+            {
+              "position": "WR",
+              "edge": 9.8
+            },
+            {
+              "position": "RB",
+              "edge": 8.8
+            },
+            {
+              "position": "D/ST",
+              "edge": 2.9
+            }
+          ],
+          "team2": [
+            {
+              "position": "K",
+              "edge": 3.8
+            },
+            {
+              "position": "QB",
+              "edge": 2.0
+            }
+          ]
+        },
+        "carry_in": null
+      }
+    },
+    {
+      "team1": "WJK",
+      "team2": "RPA",
+      "storylines": [
+        {
+          "id": "pre_series_streak",
+          "category": "team",
+          "subjects": [
+            "WJK",
+            "RPA"
+          ],
+          "template": "{team:WJK} {has:WJK} won 3 straight against {team:RPA}.",
+          "notability": 0.57,
+          "tags": [],
+          "check": {
+            "type": "win",
+            "team": "WJK",
+            "expect": true
+          }
+        },
+        {
+          "id": "pre_form_top_half",
+          "category": "team",
+          "subjects": [
+            "WJK"
+          ],
+          "template": "{team:WJK} {has:WJK} finished in the top half of the league 3 weeks running.",
+          "notability": 0.42,
+          "tags": [],
+          "check": {
+            "type": "top_half",
+            "team": "WJK",
+            "expect": true
+          }
+        },
+        {
+          "id": "pre_series_widest",
+          "category": "team",
+          "subjects": [
+            "WJK",
+            "RPA"
+          ],
+          "template": "Their most lopsided meeting was a 58-point win: {team:RPA} won 116-58 (the 2022 Semi-Finals).",
+          "notability": 0.4,
+          "tags": []
+        },
+        {
+          "id": "pre_last_meeting",
+          "category": "team",
+          "subjects": [
+            "WJK",
+            "RPA"
+          ],
+          "template": "{team:WJK} won the last meeting 111-105 (Week 10, 2026).",
+          "notability": 0.35,
+          "tags": []
+        }
+      ],
+      "revenge": [],
+      "records": [],
+      "milestones": [],
+      "series": {
+        "games": 11,
+        "wins": 6,
+        "losses": 5,
+        "ties": 0,
+        "season": {
+          "wins": 2,
+          "losses": 0,
+          "ties": 0
+        },
+        "scored_games": 11,
+        "points_for": 909.0,
+        "points_against": 934.0
+      },
+      "breakdown": {
+        "team1": {
+          "abbrev": "WJK",
+          "seed": 5,
+          "games": 16,
+          "record": {
+            "wins": 8,
+            "losses": 7,
+            "ties": 0
+          },
+          "ppg": 89.1,
+          "ppg_rank": 4,
+          "pa_pg": 89.1,
+          "last": [
+            {
+              "week": 14,
+              "opponent": "GSA",
+              "score": 146.0,
+              "opp_score": 72.0,
+              "result": "W"
+            },
+            {
+              "week": 15,
+              "opponent": "SLS",
+              "score": 97.0,
+              "opp_score": 98.0,
+              "result": "L"
+            },
+            {
+              "week": 16,
+              "opponent": "RPA",
+              "score": 52.0,
+              "opp_score": 84.0,
+              "result": "-"
+            }
+          ],
+          "last_avg": 98.3,
+          "last_delta": 9.3,
+          "high": {
+            "week": 14,
+            "opponent": "GSA",
+            "score": 146.0,
+            "opp_score": 72.0,
+            "result": "W"
+          },
+          "low": {
+            "week": 16,
+            "opponent": "RPA",
+            "score": 52.0,
+            "opp_score": 84.0,
+            "result": "-"
+          },
+          "stdev": 24.5,
+          "top_half": 8,
+          "efficiency": 80.6,
+          "bench_pg": 21.5,
+          "mvps": [
+            {
+              "name": "Brock Purdy",
+              "position": "QB",
+              "starts": 14,
+              "points": 325.0,
+              "ppg": 23.2
+            },
+            {
+              "name": "Chuba Hubbard",
+              "position": "RB",
+              "starts": 11,
+              "points": 226.0,
+              "ppg": 20.5
+            },
+            {
+              "name": "Jaylen Warren",
+              "position": "RB",
+              "starts": 5,
+              "points": 68.0,
+              "ppg": 13.6
+            }
+          ],
+          "positions": {
+            "QB": {
+              "avg": 22.3,
+              "rank": 4
+            },
+            "RB": {
+              "avg": 25.6,
+              "rank": 3
+            },
+            "WR": {
+              "avg": 18.7,
+              "rank": 6
+            },
+            "TE": {
+              "avg": 7.4,
+              "rank": 4
+            },
+            "K": {
+              "avg": 5.8,
+              "rank": 8
+            },
+            "D/ST": {
+              "avg": 7.6,
+              "rank": 5
+            },
+            "HC": {
+              "avg": 0.9,
+              "rank": 8
+            },
+            "OL": {
+              "avg": 0.9,
+              "rank": 8
+            }
+          },
+          "pedigree": {
+            "wins": 1,
+            "losses": 1,
+            "ties": 0,
+            "appearances": 2,
+            "finals": 0,
+            "titles": 0,
+            "title_seasons": []
+          }
+        },
+        "team2": {
+          "abbrev": "RPA",
+          "seed": 6,
+          "games": 16,
+          "record": {
+            "wins": 7,
+            "losses": 8,
+            "ties": 0
+          },
+          "ppg": 84.7,
+          "ppg_rank": 6,
+          "pa_pg": 76.2,
+          "last": [
+            {
+              "week": 14,
+              "opponent": "SLS",
+              "score": 95.0,
+              "opp_score": 78.0,
+              "result": "W"
+            },
+            {
+              "week": 15,
+              "opponent": "CWR",
+              "score": 74.0,
+              "opp_score": 38.0,
+              "result": "W"
+            },
+            {
+              "week": 16,
+              "opponent": "WJK",
+              "score": 84.0,
+              "opp_score": 52.0,
+              "result": "-"
+            }
+          ],
+          "last_avg": 84.3,
+          "last_delta": -0.4,
+          "high": {
+            "week": 2,
+            "opponent": "J/J",
+            "score": 130.0,
+            "opp_score": 70.0,
+            "result": "W"
+          },
+          "low": {
+            "week": 9,
+            "opponent": "CWR",
+            "score": 44.0,
+            "opp_score": 76.0,
+            "result": "L"
+          },
+          "stdev": 19.9,
+          "top_half": 8,
+          "efficiency": 83.7,
+          "bench_pg": 16.5,
+          "mvps": [
+            {
+              "name": "Dak Prescott",
+              "position": "QB",
+              "starts": 11,
+              "points": 286.0,
+              "ppg": 26.0
+            },
+            {
+              "name": "Jaxon Smith-Njigba",
+              "position": "WR",
+              "starts": 15,
+              "points": 266.0,
+              "ppg": 17.7
+            },
+            {
+              "name": "Matthew Stafford",
+              "position": "QB",
+              "starts": 5,
+              "points": 65.0,
+              "ppg": 13.0
+            }
+          ],
+          "positions": {
+            "QB": {
+              "avg": 21.9,
+              "rank": 5
+            },
+            "RB": {
+              "avg": 18.2,
+              "rank": 9
+            },
+            "WR": {
+              "avg": 25.1,
+              "rank": 1
+            },
+            "TE": {
+              "avg": 6.2,
+              "rank": 5
+            },
+            "K": {
+              "avg": 6.8,
+              "rank": 3
+            },
+            "D/ST": {
+              "avg": 4.2,
+              "rank": 10
+            },
+            "HC": {
+              "avg": 1.4,
+              "rank": 4
+            },
+            "OL": {
+              "avg": 0.8,
+              "rank": 9
+            }
+          },
+          "pedigree": {
+            "wins": 1,
+            "losses": 1,
+            "ties": 1,
+            "appearances": 2,
+            "finals": 1,
+            "titles": 0,
+            "title_seasons": []
+          }
+        },
+        "head_to_head": {
+          "this_season": [
+            {
+              "week": 6,
+              "opponent": "RPA",
+              "score": 64.0,
+              "opp_score": 56.0,
+              "result": "W"
+            },
+            {
+              "week": 10,
+              "opponent": "RPA",
+              "score": 111.0,
+              "opp_score": 105.0,
+              "result": "W"
+            },
+            {
+              "week": 16,
+              "opponent": "RPA",
+              "score": 52.0,
+              "opp_score": 84.0,
+              "result": "-"
+            }
+          ],
+          "all_time": {
+            "wins": 6,
+            "losses": 5,
+            "ties": 0
+          },
+          "playoffs": {
+            "wins": 0,
+            "losses": 0,
+            "ties": 0
+          },
+          "avg_for": 82.6,
+          "avg_against": 84.9,
+          "last_meeting": {
+            "week": 10,
+            "opponent": "RPA",
+            "score": 111.0,
+            "opp_score": 105.0,
+            "result": "W",
+            "season": 2026
+          }
+        },
+        "position_edges": {
+          "gaps": {
+            "QB": 0.4,
+            "RB": 7.4,
+            "WR": -6.4,
+            "TE": 1.2,
+            "K": -1.0,
+            "D/ST": 3.4,
+            "HC": -0.5,
+            "OL": 0.1
+          },
+          "team1": [
+            {
+              "position": "RB",
+              "edge": 7.4
+            },
+            {
+              "position": "D/ST",
+              "edge": 3.4
+            },
+            {
+              "position": "TE",
+              "edge": 1.2
+            }
+          ],
+          "team2": [
+            {
+              "position": "WR",
+              "edge": 6.4
+            },
+            {
+              "position": "K",
+              "edge": 1.0
+            }
+          ]
+        },
+        "carry_in": -32.0
+      }
+    },
+    {
+      "team1": "GSA",
+      "team2": "AYP",
+      "storylines": [
+        {
+          "id": "pre_series_streak",
+          "category": "team",
+          "subjects": [
+            "GSA",
+            "AYP"
+          ],
+          "template": "{team:GSA} {has:GSA} won 8 straight against {team:AYP}.",
+          "notability": 0.77,
+          "tags": [],
+          "check": {
+            "type": "win",
+            "team": "GSA",
+            "expect": true
+          }
+        },
+        {
+          "id": "pre_opponent_scoring",
+          "category": "team",
+          "subjects": [
+            "GSA",
+            "AYP"
+          ],
+          "template": "{team:GSA} {has:GSA} averaged 102.9 against {team:AYP} in 13 meetings, 10.4 more than against everyone else.",
+          "notability": 0.469,
+          "tags": []
+        },
+        {
+          "id": "pre_form_bottom_half",
+          "category": "team",
+          "subjects": [
+            "GSA"
+          ],
+          "template": "{team:GSA} {has:GSA} finished in the bottom half of the league 4 weeks running.",
+          "notability": 0.46,
+          "tags": [],
+          "check": {
+            "type": "top_half",
+            "team": "GSA",
+            "expect": false
+          }
+        },
+        {
+          "id": "pre_team_streak",
+          "category": "team",
+          "subjects": [
+            "GSA"
+          ],
+          "template": "{team:GSA} {has:GSA} lost 3 straight.",
+          "notability": 0.42,
+          "tags": [],
+          "check": {
+            "type": "win",
+            "team": "GSA",
+            "expect": false
+          }
+        },
+        {
+          "id": "pre_form_bottom_half",
+          "category": "team",
+          "subjects": [
+            "AYP"
+          ],
+          "template": "{team:AYP} {has:AYP} finished in the bottom half of the league 3 weeks running.",
+          "notability": 0.42,
+          "tags": [],
+          "check": {
+            "type": "top_half",
+            "team": "AYP",
+            "expect": false
+          }
+        },
+        {
+          "id": "pre_series_closest",
+          "category": "team",
+          "subjects": [
+            "GSA",
+            "AYP"
+          ],
+          "template": "Their closest meeting was decided by 1 point: {team:GSA} won 91-90 (Week 14, 2022).",
+          "notability": 0.4,
+          "tags": []
+        },
+        {
+          "id": "pre_series_widest",
+          "category": "team",
+          "subjects": [
+            "GSA",
+            "AYP"
+          ],
+          "template": "Their most lopsided meeting was a 55-point win: {team:GSA} won 120-65 (Week 2, 2026).",
+          "notability": 0.4,
+          "tags": []
+        },
+        {
+          "id": "pre_last_meeting",
+          "category": "team",
+          "subjects": [
+            "GSA",
+            "AYP"
+          ],
+          "template": "{team:GSA} won the last meeting 120-65 (Week 2, 2026).",
+          "notability": 0.35,
+          "tags": []
+        }
+      ],
+      "revenge": [
+        {
+          "id": "pre_revenge",
+          "category": "player",
+          "subjects": [
+            "AYP",
+            "GSA"
+          ],
+          "template": "Tyler Bass faces former team {team:GSA} (traded away Week 6, 2025; 36 starts, 219 points there, 2022-2024). Averages 4 in 3 starts against them.",
+          "notability": 0.7,
+          "tags": [
+            "bench"
+          ]
+        },
+        {
+          "id": "pre_revenge",
+          "category": "player",
+          "subjects": [
+            "GSA",
+            "AYP"
+          ],
+          "template": "Kenneth Walker III faces former team {team:AYP} (traded away Week 8, 2025; 28 starts, 293 points there, 2022-2025).",
+          "notability": 0.69,
+          "tags": [
+            "bench"
+          ]
+        },
+        {
+          "id": "pre_revenge",
+          "category": "player",
+          "subjects": [
+            "GSA",
+            "AYP"
+          ],
+          "template": "Marvin Harrison Jr. faces former team {team:AYP} (traded away Week 8, 2025; 11 starts, 82 points there, 2024-2025).",
+          "notability": 0.605,
+          "tags": [
+            "bench"
+          ]
+        }
+      ],
+      "records": [],
+      "milestones": [],
+      "series": {
+        "games": 14,
+        "wins": 13,
+        "losses": 1,
+        "ties": 0,
+        "season": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 0
+        },
+        "scored_games": 13,
+        "points_for": 1338.0,
+        "points_against": 1018.0
+      },
+      "breakdown": {
+        "team1": {
+          "abbrev": "GSA",
+          "seed": 8,
+          "games": 16,
+          "record": {
+            "wins": 5,
+            "losses": 10,
+            "ties": 0
+          },
+          "ppg": 87.2,
+          "ppg_rank": 5,
+          "pa_pg": 94.2,
+          "last": [
+            {
+              "week": 14,
+              "opponent": "WJK",
+              "score": 72.0,
+              "opp_score": 146.0,
+              "result": "L"
+            },
+            {
+              "week": 15,
+              "opponent": "CGK",
+              "score": 86.0,
+              "opp_score": 140.0,
+              "result": "L"
+            },
+            {
+              "week": 16,
+              "opponent": "J/J",
+              "score": 70.0,
+              "opp_score": 83.0,
+              "result": "L"
+            }
+          ],
+          "last_avg": 76.0,
+          "last_delta": -11.2,
+          "high": {
+            "week": 9,
+            "opponent": "AST",
+            "score": 121.0,
+            "opp_score": 89.0,
+            "result": "W"
+          },
+          "low": {
+            "week": 12,
+            "opponent": "CWR",
+            "score": 49.0,
+            "opp_score": 71.0,
+            "result": "L"
+          },
+          "stdev": 21.6,
+          "top_half": 8,
+          "efficiency": 80.3,
+          "bench_pg": 21.4,
+          "mvps": [
+            {
+              "name": "Caleb Williams",
+              "position": "QB",
+              "starts": 3,
+              "points": 73.0,
+              "ppg": 24.3
+            },
+            {
+              "name": "Patrick Mahomes II",
+              "position": "QB",
+              "starts": 12,
+              "points": 243.0,
+              "ppg": 20.2
+            },
+            {
+              "name": "Kenneth Walker III",
+              "position": "RB",
+              "starts": 12,
+              "points": 222.0,
+              "ppg": 18.5
+            }
+          ],
+          "positions": {
+            "QB": {
+              "avg": 19.7,
+              "rank": 7
+            },
+            "RB": {
+              "avg": 20.0,
+              "rank": 8
+            },
+            "WR": {
+              "avg": 19.2,
+              "rank": 5
+            },
+            "TE": {
+              "avg": 9.3,
+              "rank": 1
+            },
+            "K": {
+              "avg": 7.3,
+              "rank": 2
+            },
+            "D/ST": {
+              "avg": 8.0,
+              "rank": 4
+            },
+            "HC": {
+              "avg": 2.0,
+              "rank": 1
+            },
+            "OL": {
+              "avg": 1.6,
+              "rank": 6
+            }
+          },
+          "pedigree": {
+            "wins": 7,
+            "losses": 2,
+            "ties": 0,
+            "appearances": 5,
+            "finals": 4,
+            "titles": 3,
+            "title_seasons": [
+              2021,
+              2022,
+              2024
+            ]
+          }
+        },
+        "team2": {
+          "abbrev": "AYP",
+          "seed": 10,
+          "games": 16,
+          "record": {
+            "wins": 5,
+            "losses": 10,
+            "ties": 0
+          },
+          "ppg": 70.6,
+          "ppg_rank": 10,
+          "pa_pg": 82.6,
+          "last": [
+            {
+              "week": 14,
+              "opponent": "J/J",
+              "score": 76.0,
+              "opp_score": 61.0,
+              "result": "W"
+            },
+            {
+              "week": 15,
+              "opponent": "S/T",
+              "score": 62.0,
+              "opp_score": 68.0,
+              "result": "L"
+            },
+            {
+              "week": 16,
+              "opponent": "AST",
+              "score": 55.0,
+              "opp_score": 67.0,
+              "result": "L"
+            }
+          ],
+          "last_avg": 64.3,
+          "last_delta": -6.2,
+          "high": {
+            "week": 6,
+            "opponent": "S/T",
+            "score": 106.0,
+            "opp_score": 34.0,
+            "result": "W"
+          },
+          "low": {
+            "week": 10,
+            "opponent": "CWR",
+            "score": 39.0,
+            "opp_score": 112.0,
+            "result": "L"
+          },
+          "stdev": 19.5,
+          "top_half": 3,
+          "efficiency": 81.4,
+          "bench_pg": 16.1,
+          "mvps": [
+            {
+              "name": "Drake Maye",
+              "position": "QB",
+              "starts": 9,
+              "points": 175.0,
+              "ppg": 19.4
+            },
+            {
+              "name": "Sam Darnold",
+              "position": "QB",
+              "starts": 6,
+              "points": 90.0,
+              "ppg": 15.0
+            },
+            {
+              "name": "Jonah Coleman",
+              "position": "RB",
+              "starts": 8,
+              "points": 108.0,
+              "ppg": 13.5
+            }
+          ],
+          "positions": {
+            "QB": {
+              "avg": 16.6,
+              "rank": 9
+            },
+            "RB": {
+              "avg": 20.7,
+              "rank": 7
+            },
+            "WR": {
+              "avg": 14.4,
+              "rank": 9
+            },
+            "TE": {
+              "avg": 5.4,
+              "rank": 9
+            },
+            "K": {
+              "avg": 6.1,
+              "rank": 7
+            },
+            "D/ST": {
+              "avg": 5.8,
+              "rank": 9
+            },
+            "HC": {
+              "avg": 1.0,
+              "rank": 5
+            },
+            "OL": {
+              "avg": 0.7,
+              "rank": 10
+            }
+          },
+          "pedigree": {
+            "wins": 1,
+            "losses": 1,
+            "ties": 1,
+            "appearances": 3,
+            "finals": 0,
+            "titles": 0,
+            "title_seasons": []
+          }
+        },
+        "head_to_head": {
+          "this_season": [
+            {
+              "week": 2,
+              "opponent": "AYP",
+              "score": 120.0,
+              "opp_score": 65.0,
+              "result": "W"
+            }
+          ],
+          "all_time": {
+            "wins": 13,
+            "losses": 1,
+            "ties": 0
+          },
+          "playoffs": {
+            "wins": 1,
+            "losses": 0,
+            "ties": 0
+          },
+          "avg_for": 102.9,
+          "avg_against": 78.3,
+          "last_meeting": {
+            "week": 2,
+            "opponent": "AYP",
+            "score": 120.0,
+            "opp_score": 65.0,
+            "result": "W",
+            "season": 2026
+          }
+        },
+        "position_edges": {
+          "gaps": {
+            "QB": 3.1,
+            "RB": -0.7,
+            "WR": 4.8,
+            "TE": 3.9,
+            "K": 1.2,
+            "D/ST": 2.2,
+            "HC": 1.0,
+            "OL": 0.9
+          },
+          "team1": [
+            {
+              "position": "WR",
+              "edge": 4.8
+            },
+            {
+              "position": "TE",
+              "edge": 3.9
+            },
+            {
+              "position": "QB",
+              "edge": 3.1
+            }
+          ],
+          "team2": []
+        },
+        "carry_in": null
+      }
+    },
+    {
+      "team1": "AST",
+      "team2": "J/J",
+      "storylines": [
+        {
+          "id": "pre_opponent_scoring",
+          "category": "team",
+          "subjects": [
+            "AST",
+            "J/J"
+          ],
+          "template": "{team:AST} {has:AST} averaged 89.3 against {team:J/J} in 6 meetings, 11.9 more than against everyone else.",
+          "notability": 0.479,
+          "tags": []
+        },
+        {
+          "id": "pre_series_widest",
+          "category": "team",
+          "subjects": [
+            "AST",
+            "J/J"
+          ],
+          "template": "Their most lopsided meeting was a 50-point win: {team:J/J} won 121-71 (the 2025 Semi-Finals).",
+          "notability": 0.4,
+          "tags": []
+        },
+        {
+          "id": "pre_last_meeting",
+          "category": "team",
+          "subjects": [
+            "AST",
+            "J/J"
+          ],
+          "template": "{team:J/J} won the last meeting 119-115 (Week 15, 2026).",
+          "notability": 0.35,
+          "tags": []
+        }
+      ],
+      "revenge": [],
+      "records": [],
+      "milestones": [
+        {
+          "id": "pre_milestone_owner_wins",
+          "category": "team",
+          "subjects": [
+            "J/J"
+          ],
+          "template": "A win would be Joe W.'s 50th career win.",
+          "notability": 0.55,
+          "tags": [],
+          "check": {
+            "type": "win",
+            "team": "J/J",
+            "expect": true
+          }
+        }
+      ],
+      "series": {
+        "games": 6,
+        "wins": 3,
+        "losses": 3,
+        "ties": 0,
+        "season": {
+          "wins": 1,
+          "losses": 1,
+          "ties": 0
+        },
+        "scored_games": 6,
+        "points_for": 536.0,
+        "points_against": 516.0
+      },
+      "breakdown": {
+        "team1": {
+          "abbrev": "AST",
+          "seed": 7,
+          "games": 16,
+          "record": {
+            "wins": 5,
+            "losses": 10,
+            "ties": 0
+          },
+          "ppg": 82.0,
+          "ppg_rank": 8,
+          "pa_pg": 93.2,
+          "last": [
+            {
+              "week": 14,
+              "opponent": "CWR",
+              "score": 87.0,
+              "opp_score": 112.0,
+              "result": "L"
+            },
+            {
+              "week": 15,
+              "opponent": "J/J",
+              "score": 115.0,
+              "opp_score": 119.0,
+              "result": "L"
+            },
+            {
+              "week": 16,
+              "opponent": "AYP",
+              "score": 67.0,
+              "opp_score": 55.0,
+              "result": "W"
+            }
+          ],
+          "last_avg": 89.7,
+          "last_delta": 7.7,
+          "high": {
+            "week": 15,
+            "opponent": "J/J",
+            "score": 115.0,
+            "opp_score": 119.0,
+            "result": "L"
+          },
+          "low": {
+            "week": 6,
+            "opponent": "CWR",
+            "score": 47.0,
+            "opp_score": 86.0,
+            "result": "L"
+          },
+          "stdev": 16.0,
+          "top_half": 8,
+          "efficiency": 81.7,
+          "bench_pg": 18.4,
+          "mvps": [
+            {
+              "name": "Bryce Young",
+              "position": "QB",
+              "starts": 12,
+              "points": 279.0,
+              "ppg": 23.2
+            },
+            {
+              "name": "Tony Pollard",
+              "position": "RB",
+              "starts": 11,
+              "points": 160.0,
+              "ppg": 14.5
+            },
+            {
+              "name": "CeeDee Lamb",
+              "position": "WR",
+              "starts": 15,
+              "points": 197.0,
+              "ppg": 13.1
+            }
+          ],
+          "positions": {
+            "QB": {
+              "avg": 21.4,
+              "rank": 6
+            },
+            "RB": {
+              "avg": 18.1,
+              "rank": 10
+            },
+            "WR": {
+              "avg": 22.9,
+              "rank": 2
+            },
+            "TE": {
+              "avg": 5.8,
+              "rank": 8
+            },
+            "K": {
+              "avg": 4.8,
+              "rank": 10
+            },
+            "D/ST": {
+              "avg": 6.8,
+              "rank": 6
+            },
+            "HC": {
+              "avg": 1.0,
+              "rank": 5
+            },
+            "OL": {
+              "avg": 1.2,
+              "rank": 7
+            }
+          },
+          "pedigree": {
+            "wins": 0,
+            "losses": 2,
+            "ties": 1,
+            "appearances": 3,
+            "finals": 0,
+            "titles": 0,
+            "title_seasons": []
+          }
+        },
+        "team2": {
+          "abbrev": "J/J",
+          "seed": 9,
+          "games": 16,
+          "record": {
+            "wins": 4,
+            "losses": 11,
+            "ties": 0
+          },
+          "ppg": 84.6,
+          "ppg_rank": 7,
+          "pa_pg": 100.3,
+          "last": [
+            {
+              "week": 14,
+              "opponent": "AYP",
+              "score": 61.0,
+              "opp_score": 76.0,
+              "result": "L"
+            },
+            {
+              "week": 15,
+              "opponent": "AST",
+              "score": 119.0,
+              "opp_score": 115.0,
+              "result": "W"
+            },
+            {
+              "week": 16,
+              "opponent": "GSA",
+              "score": 83.0,
+              "opp_score": 70.0,
+              "result": "W"
+            }
+          ],
+          "last_avg": 87.7,
+          "last_delta": 3.0,
+          "high": {
+            "week": 15,
+            "opponent": "AST",
+            "score": 119.0,
+            "opp_score": 115.0,
+            "result": "W"
+          },
+          "low": {
+            "week": 10,
+            "opponent": "S/T",
+            "score": 58.0,
+            "opp_score": 111.0,
+            "result": "L"
+          },
+          "stdev": 18.8,
+          "top_half": 8,
+          "efficiency": 78.6,
+          "bench_pg": 23.0,
+          "mvps": [
+            {
+              "name": "Jordan Love",
+              "position": "QB",
+              "starts": 12,
+              "points": 275.0,
+              "ppg": 22.9
+            },
+            {
+              "name": "Ashton Jeanty",
+              "position": "RB",
+              "starts": 14,
+              "points": 167.0,
+              "ppg": 11.9
+            },
+            {
+              "name": "D'Andre Swift",
+              "position": "RB",
+              "starts": 14,
+              "points": 156.0,
+              "ppg": 11.1
+            }
+          ],
+          "positions": {
+            "QB": {
+              "avg": 23.2,
+              "rank": 3
+            },
+            "RB": {
+              "avg": 21.7,
+              "rank": 6
+            },
+            "WR": {
+              "avg": 20.4,
+              "rank": 4
+            },
+            "TE": {
+              "avg": 3.9,
+              "rank": 10
+            },
+            "K": {
+              "avg": 6.4,
+              "rank": 5
+            },
+            "D/ST": {
+              "avg": 6.2,
+              "rank": 7
+            },
+            "HC": {
+              "avg": 0.7,
+              "rank": 9
+            },
+            "OL": {
+              "avg": 2.1,
+              "rank": 3
+            }
+          },
+          "pedigree": {
+            "wins": 0,
+            "losses": 2,
+            "ties": 1,
+            "appearances": 3,
+            "finals": 0,
+            "titles": 0,
+            "title_seasons": []
+          }
+        },
+        "head_to_head": {
+          "this_season": [
+            {
+              "week": 4,
+              "opponent": "J/J",
+              "score": 102.0,
+              "opp_score": 70.0,
+              "result": "W"
+            },
+            {
+              "week": 15,
+              "opponent": "J/J",
+              "score": 115.0,
+              "opp_score": 119.0,
+              "result": "L"
+            }
+          ],
+          "all_time": {
+            "wins": 3,
+            "losses": 3,
+            "ties": 0
+          },
+          "playoffs": {
+            "wins": 0,
+            "losses": 0,
+            "ties": 0
+          },
+          "avg_for": 89.3,
+          "avg_against": 86.0,
+          "last_meeting": {
+            "week": 15,
+            "opponent": "J/J",
+            "score": 115.0,
+            "opp_score": 119.0,
+            "result": "L",
+            "season": 2026
+          }
+        },
+        "position_edges": {
+          "gaps": {
+            "QB": -1.8,
+            "RB": -3.6,
+            "WR": 2.5,
+            "TE": 1.9,
+            "K": -1.6,
+            "D/ST": 0.6,
+            "HC": 0.3,
+            "OL": -0.9
+          },
+          "team1": [
+            {
+              "position": "WR",
+              "edge": 2.5
+            },
+            {
+              "position": "TE",
+              "edge": 1.9
+            }
+          ],
+          "team2": [
+            {
+              "position": "RB",
+              "edge": 3.6
+            },
+            {
+              "position": "QB",
+              "edge": 1.8
+            },
+            {
+              "position": "K",
+              "edge": 1.6
+            }
+          ]
+        },
+        "carry_in": null
+      }
+    }
+  ],
+  "names": {
+    "GSA": "Griff",
+    "CGK": "Kaminska",
+    "RPA": "Ryan",
+    "S/T": "Spencer/Tim",
+    "CWR": "Redacted/Jack",
+    "J/J": "Joe/Joe",
+    "SLS": "Stephen",
+    "AYP": "Arnav",
+    "AST": "Anagh",
+    "WJK": "Bill"
+  },
+  "generated_at": "2026-12-29T13:54:30.852336+00:00"
+}
