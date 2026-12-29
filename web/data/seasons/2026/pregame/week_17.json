@@ -12,6 +12,23 @@
       "team2": "SLS",
       "storylines": [
         {
+          "id": "pre_player_hot",
+          "category": "player",
+          "subjects": [
+            "CGK"
+          ],
+          "template": "Josh Allen has scored 20+ in 4 straight starts.",
+          "notability": 0.6,
+          "tags": [],
+          "check": {
+            "type": "player_points",
+            "team": "CGK",
+            "player": "Josh Allen",
+            "position": "QB",
+            "min": 20
+          }
+        },
+        {
           "id": "pre_series_playoffs",
           "category": "team",
           "subjects": [
@@ -31,6 +48,16 @@
           ],
           "template": "A rematch of the 2025 Semi-Finals, which {team:CGK} won 106-70.",
           "notability": 0.5,
+          "tags": []
+        },
+        {
+          "id": "pre_player_leader",
+          "category": "player",
+          "subjects": [
+            "CGK"
+          ],
+          "template": "Josh Allen leads all QPFL QB starters this season with 395 points.",
+          "notability": 0.45,
           "tags": []
         },
         {
@@ -105,15 +132,93 @@
             "CGK",
             "SLS"
           ],
-          "template": "Pat Freiermuth faces former team {team:SLS} (24 starts, 121 points there, 2022-2024).",
+          "template": "Pat Freiermuth faces former team {team:SLS} (24 starts, 121 points there, 2022-2024). On the bench for now.",
           "notability": 0.57,
           "tags": [
             "bench"
           ]
         }
       ],
-      "records": [],
-      "milestones": [],
+      "records": [
+        {
+          "id": "pre_record_season",
+          "category": "player",
+          "subjects": [
+            "CGK"
+          ],
+          "template": "Josh Allen is 27 points behind Josh Allen (2024) for 4th in single-season points, with 25 projected this week.",
+          "notability": 0.713,
+          "tags": [
+            "season",
+            "player-season-most-points"
+          ],
+          "check": {
+            "type": "player_points",
+            "team": "CGK",
+            "player": "Josh Allen",
+            "position": "QB",
+            "min": 27.0,
+            "over": true
+          }
+        },
+        {
+          "id": "pre_record_season",
+          "category": "player",
+          "subjects": [
+            "CGK"
+          ],
+          "template": "Buffalo Bills is 2 points behind Kansas City Chiefs (2026) for 3rd in single-season OL points, with 1.6 projected this week.",
+          "notability": 0.633,
+          "tags": [
+            "season",
+            "player-season-most-points-ol"
+          ],
+          "check": {
+            "type": "player_points",
+            "team": "CGK",
+            "player": "Buffalo Bills",
+            "position": "OL",
+            "min": 2.0,
+            "over": true
+          }
+        }
+      ],
+      "milestones": [
+        {
+          "id": "pre_milestone_points",
+          "category": "player",
+          "subjects": [
+            "CGK"
+          ],
+          "template": "Christian McCaffrey needs 14 points for 1,250 career points as a QPFL starter.",
+          "notability": 0.5,
+          "tags": [],
+          "check": {
+            "type": "player_points",
+            "team": "CGK",
+            "player": "Christian McCaffrey",
+            "position": "RB",
+            "min": 14.0
+          }
+        },
+        {
+          "id": "pre_milestone_points",
+          "category": "player",
+          "subjects": [
+            "CGK"
+          ],
+          "template": "Zay Flowers needs 6 points for 250 career points as a QPFL starter.",
+          "notability": 0.4,
+          "tags": [],
+          "check": {
+            "type": "player_points",
+            "team": "CGK",
+            "player": "Zay Flowers",
+            "position": "WR",
+            "min": 6.0
+          }
+        }
+      ],
       "series": {
         "games": 12,
         "wins": 8,
@@ -2154,5 +2259,5 @@
     "AST": "Anagh",
     "WJK": "Bill"
   },
-  "generated_at": "2026-12-29T14:49:37.554419+00:00"
+  "generated_at": "2026-12-29T15:47:12.542066+00:00"
 }
