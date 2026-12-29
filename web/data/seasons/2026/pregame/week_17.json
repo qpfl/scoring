@@ -1025,6 +1025,16 @@
           }
         },
         {
+          "id": "pre_player_leader",
+          "category": "player",
+          "subjects": [
+            "RPA"
+          ],
+          "template": "Jaxon Smith-Njigba leads all QPFL WR starters this season with 266 points.",
+          "notability": 0.45,
+          "tags": []
+        },
+        {
           "id": "pre_form_top_half",
           "category": "team",
           "subjects": [
@@ -1063,8 +1073,89 @@
         }
       ],
       "revenge": [],
-      "records": [],
-      "milestones": [],
+      "records": [
+        {
+          "id": "pre_record_career",
+          "category": "player",
+          "subjects": [
+            "RPA"
+          ],
+          "template": "Matt Gay is 9 points behind Younghoe Koo for 4th in career K points, with 7.5 projected this week.",
+          "notability": 0.613,
+          "tags": [
+            "career",
+            "player-career-most-points-k"
+          ],
+          "check": {
+            "type": "player_points",
+            "team": "RPA",
+            "player": "Matt Gay",
+            "position": "K",
+            "min": 9.0,
+            "over": true
+          }
+        },
+        {
+          "id": "pre_record_career",
+          "category": "player",
+          "subjects": [
+            "RPA"
+          ],
+          "template": "Green Bay Packers is 1 point behind Kansas City Chiefs for 4th in career OL points, with 1.6 projected this week.",
+          "notability": 0.613,
+          "tags": [
+            "career",
+            "player-career-most-points-ol"
+          ],
+          "check": {
+            "type": "player_points",
+            "team": "RPA",
+            "player": "Green Bay Packers",
+            "position": "OL",
+            "min": 1.0,
+            "over": true
+          }
+        },
+        {
+          "id": "pre_record_thirties",
+          "category": "player",
+          "subjects": [
+            "RPA"
+          ],
+          "template": "A 30-point game would move Dak Prescott past Jalen Hurts for 4th in career 30-point games.",
+          "notability": 0.45,
+          "tags": [
+            "career",
+            "player-career-thirty-point-games"
+          ],
+          "check": {
+            "type": "player_points",
+            "team": "RPA",
+            "player": "Dak Prescott",
+            "position": "QB",
+            "min": 30
+          }
+        }
+      ],
+      "milestones": [
+        {
+          "id": "pre_milestone_points",
+          "category": "player",
+          "subjects": [
+            "RPA"
+          ],
+          "template": "Justin Jefferson needs 7 points for 1,000 career points as a QPFL starter.",
+          "notability": 0.475,
+          "tags": [],
+          "check": {
+            "type": "player_points",
+            "team": "RPA",
+            "player": "Justin Jefferson",
+            "position": "WR",
+            "min": 7.0
+          }
+        }
+      ],
       "series": {
         "games": 11,
         "wins": 6,
@@ -2313,5 +2404,5 @@
     "AST": "Anagh",
     "WJK": "Bill"
   },
-  "generated_at": "2026-12-29T18:27:45.194943+00:00"
+  "generated_at": "2026-12-29T19:18:56.303908+00:00"
 }
