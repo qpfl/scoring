@@ -10857,6 +10857,44 @@ function hofSeasonsHtml(hof) {
     return html;
 }
 
+// Time each name battle combatant has spent without the contested name (see
+// qpfl/name_battles.py).
+function hofRedactingsHtml(battles) {
+    if (!battles?.length) return '';
+    const when = ({ season, week }) => `${season} Week ${week}`;
+    const stretch = run => run
+        ? `${when(run.start)} – ${when(run.end)}${run.ongoing ? ' (ongoing)' : ''}`
+        : '—';
+    return `
+        <div class="hof-section-title rivalry-subtitle">Redactings</div>
+        <div class="table-scroll-wrapper">
+        <table class="rivalry-table">
+            <thead>
+                <tr>
+                    <th>Rivalry</th>
+                    <th>Owner</th>
+                    <th>Total Weeks</th>
+                    <th>Longest</th>
+                    <th>Longest Stretch</th>
+                </tr>
+            </thead>
+            <tbody>
+                ${battles.flatMap(battle => battle.owners.map((owner, i) => `
+                    <tr class="rivalry-week-row ${myTeamClass(owner.abbrev)}">
+                        ${i === 0 ? `<td rowspan="${battle.owners.length}">${escapeHtml(battle.name)}</td>` : ''}
+                        <td class="${myTeamClass(owner.abbrev)}">${escapeHtml(owner.name)}</td>
+                        <td class="rivalry-weeks">${owner.total_weeks}</td>
+                        <td class="rivalry-weeks">${owner.longest?.weeks ?? 0}</td>
+                        <td>${stretch(owner.longest)}</td>
+                    </tr>
+                `)).join('')}
+            </tbody>
+        </table>
+        </div>
+        <p class="rivalry-note">Weeks redacted since the league began in 2020, playoffs included. A redacting runs from the week after a loss through the week the name is won back.</p>
+    `;
+}
+
 function hofRivalriesHtml(hof) {
     let html = '';
     // Rivalry Records (Head-to-Head) - Only show official Rivalry Week matchups
@@ -10907,6 +10945,7 @@ function hofRivalriesHtml(hof) {
                         </tbody>
                     </table>
                     </div>
+                    ${hofRedactingsHtml(hof.rivalry_records.redactings)}
                 </div>
             `;
         }

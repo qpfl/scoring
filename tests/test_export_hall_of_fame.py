@@ -1,5 +1,6 @@
 import json
 
+from qpfl import name_battles
 from scripts import export_hall_of_fame as hof
 
 
@@ -900,3 +901,82 @@ def test_spencer_is_credited_for_his_season_with_kaminska():
     assert 'S/T' not in rows
     assert (rows['SRY']['Seasons'], rows['SRY']['Record']) == ('2', '1-1')
     assert (rows['TJG']['Seasons'], rows['TJG']['Record']) == ('1', '0-1')
+
+
+def _filler_week(number):
+    return {'week': number, 'has_scores': True, 'matchups': []}
+
+
+def _battle(battle_id, a, b):
+    return name_battles.Battle(
+        id=battle_id,
+        name=battle_id,
+        affects_first_name=False,
+        combatants={x: {'win': x, 'lose': f'Redacted {x}'} for x in (a, b)},
+    )
+
+
+def test_redactings_total_every_run_and_keep_the_longest():
+    seasons = [
+        # CWR wins week 1, so CGK is redacted from week 2.
+        {'season': 2024, 'weeks': [_week(1, 80, 70), _filler_week(2), _filler_week(3)]},
+        # Another CWR win extends it; the week 3 win ends it, that week included.
+        # CWR wins straight back in week 4, starting a second CGK run.
+        {
+            'season': 2025,
+            'weeks': [_week(1, 90, 60), _filler_week(2), _week(3, 50, 75), _week(4, 80, 70)],
+        },
+        # A 0 is a missing lineup, not a loss.
+        {'season': 2026, 'weeks': [_week(1, 0, 70), _filler_week(2)]},
+    ]
+
+    assert hof.calculate_redactings(seasons, [_battle('connor', 'CGK', 'CWR')]) == [
+        {
+            'id': 'connor',
+            'name': 'connor',
+            'owners': [
+                {
+                    'abbrev': 'CGK',
+                    'name': 'Redacted CGK',
+                    'total_weeks': 7,
+                    'longest': {
+                        'weeks': 5,
+                        'start': {'season': 2024, 'week': 2},
+                        'end': {'season': 2025, 'week': 3},
+                        'ongoing': False,
+                    },
+                },
+                {
+                    'abbrev': 'CWR',
+                    'name': 'Redacted CWR',
+                    'total_weeks': 1,
+                    'longest': {
+                        'weeks': 1,
+                        'start': {'season': 2025, 'week': 4},
+                        'end': {'season': 2025, 'week': 4},
+                        'ongoing': False,
+                    },
+                },
+            ],
+        }
+    ]
+
+
+def test_redactings_follow_managers_across_team_codes():
+    game = {'team1': _team('JDK', 90), 'team2': _team('WJK', 80)}
+    rematch = {'team1': _team('J/J', 70), 'team2': _team('WJK', 80)}
+    seasons = [
+        {'season': 2023, 'weeks': [{'week': 1, 'matchups': [game]}, _filler_week(2)]},
+        {'season': 2024, 'weeks': [{'week': 1, 'matchups': [rematch]}, _filler_week(2)]},
+    ]
+
+    [battle] = hof.calculate_redactings(seasons, [_battle('kuhl', 'WJK', 'J/J')])
+
+    totals = {owner['abbrev']: owner['total_weeks'] for owner in battle['owners']}
+    assert totals == {'WJK': 2, 'J/J': 1}
+    assert [o['longest']['ongoing'] for o in battle['owners']] == [False, True]
+
+
+def test_redactings_skip_battles_not_yet_fought():
+    seasons = [{'season': 2024, 'weeks': [_filler_week(1)]}]
+    assert hof.calculate_redactings(seasons, [_battle('connor', 'CGK', 'CWR')]) == []

@@ -1565,6 +1565,83 @@ def calculate_rivalry_records(all_seasons: list[dict]) -> dict:
     }
 
 
+# Earlier team codes of the managers in data/name_battles.json.
+_NAME_BATTLE_CODES = {'CGK/SRY': 'CGK', 'CWR/SLS': 'CWR', 'JDK': 'J/J'}
+
+
+def _name_battle_winner(week: dict, battle: name_battles.Battle) -> str | None:
+    """Winner of the battle's game in ``week``, or None without a decisive one."""
+    for matchup in week.get('matchups', []):
+        scores = {}
+        for side in ('team1', 'team2'):
+            team = matchup[side]
+            abbrev = team['abbrev']
+            scores[_NAME_BATTLE_CODES.get(abbrev, abbrev)] = get_team_score(team)
+        if set(scores) != set(battle.abbrevs):
+            continue
+        # A 0 means no lineup was submitted, which doesn't settle a name battle.
+        if any(score is None or score <= 0 for score in scores.values()):
+            continue
+        a, b = battle.abbrevs
+        if scores[a] != scores[b]:
+            return a if scores[a] > scores[b] else b
+    return None
+
+
+def calculate_redactings(all_seasons: list[dict], battles: list[name_battles.Battle]) -> list[dict]:
+    """Total and longest time each name battle combatant has been redacted.
+
+    A loss redacts the loser from the following week through the week they next
+    beat their rival, so the week of the win still counts. Offseasons don't
+    break a run and add no weeks. A run with no win yet is ``ongoing`` and ends
+    at the last completed week. Every game since the league began counts.
+    """
+    timeline = sorted(
+        (
+            (season_data['season'], week['week'], week)
+            for season_data in all_seasons
+            for week in season_data.get('weeks', [])
+        ),
+        key=lambda entry: entry[:2],
+    )
+
+    result = []
+    for battle in battles:
+        runs: dict[str, list[dict]] = {abbrev: [] for abbrev in battle.abbrevs}
+        redacted = None
+        run = None
+        for season, week_num, week in timeline:
+            if redacted:
+                point = {'season': season, 'week': week_num}
+                if run is None:
+                    run = {'weeks': 0, 'start': point, 'end': point, 'ongoing': True}
+                    runs[redacted].append(run)
+                run['weeks'] += 1
+                run['end'] = point
+            winner = _name_battle_winner(week, battle)
+            if winner is None:
+                continue
+            loser = next(abbrev for abbrev in battle.abbrevs if abbrev != winner)
+            if loser != redacted:
+                if run:
+                    run['ongoing'] = False
+                redacted, run = loser, None
+
+        owners = [
+            {
+                'abbrev': abbrev,
+                'name': battle.combatants[abbrev]['lose'],
+                'total_weeks': sum(r['weeks'] for r in owner_runs),
+                'longest': max(owner_runs, key=lambda r: r['weeks'], default=None),
+            }
+            for abbrev, owner_runs in runs.items()
+        ]
+        if any(owner['total_weeks'] for owner in owners):
+            owners.sort(key=lambda owner: -owner['total_weeks'])
+            result.append({'id': battle.id, 'name': battle.name, 'owners': owners})
+    return result
+
+
 def _matches_franchise(team_abbrev: str, franchise_abbrev: str) -> bool:
     franchise_codes = {franchise_abbrev, *FRANCHISE_LINEAGE.get(franchise_abbrev, set())}
     if team_abbrev in franchise_codes:
@@ -2820,6 +2897,9 @@ def generate_hall_of_fame(
 
     print('  Calculating rivalry records...')
     rivalry_records = calculate_rivalry_records(all_seasons)
+    rivalry_records['redactings'] = calculate_redactings(
+        all_seasons, name_battles.load_config(SOURCE_DATA_DIR / 'name_battles.json')
+    )
 
     print('  Calculating team Hall of Fame stats...')
     team_hall_of_fame = calculate_team_hall_of_fame(all_seasons, finishes_by_year, rivalry_records)

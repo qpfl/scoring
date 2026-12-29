@@ -103131,7 +103131,129 @@
           "pa": 948.0
         }
       }
-    }
+    },
+    "redactings": [
+      {
+        "id": "connor_bowl",
+        "name": "Connor Bowl",
+        "owners": [
+          {
+            "abbrev": "CGK",
+            "name": "Redacted Kaminska",
+            "total_weeks": 68,
+            "longest": {
+              "weeks": 24,
+              "start": {
+                "season": 2024,
+                "week": 6
+              },
+              "end": {
+                "season": 2025,
+                "week": 12
+              },
+              "ongoing": false
+            }
+          },
+          {
+            "abbrev": "CWR",
+            "name": "Redacted Reardon",
+            "total_weeks": 44,
+            "longest": {
+              "weeks": 21,
+              "start": {
+                "season": 2025,
+                "week": 13
+              },
+              "end": {
+                "season": 2026,
+                "week": 16
+              },
+              "ongoing": true
+            }
+          }
+        ]
+      },
+      {
+        "id": "brother_bowl",
+        "name": "Brother Bowl",
+        "owners": [
+          {
+            "abbrev": "RPA",
+            "name": "Ryan Redacted",
+            "total_weeks": 73,
+            "longest": {
+              "weeks": 73,
+              "start": {
+                "season": 2022,
+                "week": 1
+              },
+              "end": {
+                "season": 2026,
+                "week": 5
+              },
+              "ongoing": false
+            }
+          },
+          {
+            "abbrev": "GSA",
+            "name": "Griffin Redacted",
+            "total_weeks": 25,
+            "longest": {
+              "weeks": 14,
+              "start": {
+                "season": 2021,
+                "week": 3
+              },
+              "end": {
+                "season": 2021,
+                "week": 16
+              },
+              "ongoing": false
+            }
+          }
+        ]
+      },
+      {
+        "id": "kuhl_cup",
+        "name": "Kuhl Cup",
+        "owners": [
+          {
+            "abbrev": "WJK",
+            "name": "Bill Censored",
+            "total_weeks": 54,
+            "longest": {
+              "weeks": 21,
+              "start": {
+                "season": 2023,
+                "week": 11
+              },
+              "end": {
+                "season": 2024,
+                "week": 14
+              },
+              "ongoing": false
+            }
+          },
+          {
+            "abbrev": "J/J",
+            "name": "Joe Censored",
+            "total_weeks": 25,
+            "longest": {
+              "weeks": 12,
+              "start": {
+                "season": 2025,
+                "week": 11
+              },
+              "end": {
+                "season": 2026,
+                "week": 5
+              },
+              "ongoing": false
+            }
+          }
+        ]
+      }
+    ]
   },
   "team_hall_of_fame": {
     "GSA": {
@@ -118628,5 +118750,5 @@
   "completed_through": {
     "2026": 16
   },
-  "updated_at": "2026-12-29T13:54:25.374084+00:00"
+  "updated_at": "2026-12-29T23:53:50.012882+00:00"
 }
