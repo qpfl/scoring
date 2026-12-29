@@ -1527,10 +1527,15 @@
             "GSA"
           ],
           "template": "Tyler Bass faces former team {team:GSA} (traded away Week 6, 2025; 36 starts, 219 points there, 2022-2024). Averages 4 in 3 starts against them.",
-          "notability": 0.7,
+          "notability": 0.8,
           "tags": [
-            "bench"
-          ]
+            "starter"
+          ],
+          "check": {
+            "type": "win",
+            "team": "AYP",
+            "expect": true
+          }
         },
         {
           "id": "pre_revenge",
@@ -1560,7 +1565,24 @@
         }
       ],
       "records": [],
-      "milestones": [],
+      "milestones": [
+        {
+          "id": "pre_milestone_starts",
+          "category": "player",
+          "subjects": [
+            "AYP"
+          ],
+          "template": "Kansas City Chiefs is set for career start 50.",
+          "notability": 0.35,
+          "tags": [],
+          "check": {
+            "type": "player_start",
+            "team": "AYP",
+            "player": "Kansas City Chiefs",
+            "position": "D/ST"
+          }
+        }
+      ],
       "series": {
         "games": 14,
         "wins": 13,
@@ -2291,5 +2313,5 @@
     "AST": "Anagh",
     "WJK": "Bill"
   },
-  "generated_at": "2026-12-29T17:35:31.098806+00:00"
+  "generated_at": "2026-12-29T18:27:45.194943+00:00"
 }
