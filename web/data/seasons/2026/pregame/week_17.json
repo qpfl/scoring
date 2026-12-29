@@ -585,6 +585,16 @@
           "tags": []
         },
         {
+          "id": "pre_player_leader",
+          "category": "player",
+          "subjects": [
+            "S/T"
+          ],
+          "template": "Jahmyr Gibbs leads all QPFL RB starters this season with 334 points.",
+          "notability": 0.45,
+          "tags": []
+        },
+        {
           "id": "pre_series_closest",
           "category": "team",
           "subjects": [
@@ -619,7 +629,29 @@
         }
       ],
       "revenge": [],
-      "records": [],
+      "records": [
+        {
+          "id": "pre_record_career",
+          "category": "player",
+          "subjects": [
+            "S/T"
+          ],
+          "template": "Jahmyr Gibbs is 6 points behind Josh Jacobs for 4th in career RB points, with 17.2 projected this week.",
+          "notability": 0.613,
+          "tags": [
+            "career",
+            "player-career-most-points-rb"
+          ],
+          "check": {
+            "type": "player_points",
+            "team": "S/T",
+            "player": "Jahmyr Gibbs",
+            "position": "RB",
+            "min": 6.0,
+            "over": true
+          }
+        }
+      ],
       "milestones": [
         {
           "id": "pre_milestone_owner_games",
@@ -2259,5 +2291,5 @@
     "AST": "Anagh",
     "WJK": "Bill"
   },
-  "generated_at": "2026-12-29T17:27:13.543386+00:00"
+  "generated_at": "2026-12-29T17:35:31.098806+00:00"
 }
