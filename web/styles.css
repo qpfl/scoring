@@ -6642,6 +6642,21 @@ a.schedule-row:focus-visible {
     font-weight: 600;
 }
 
+.rivalry-subtitle {
+    margin-top: 1.5rem;
+}
+
+.rivalry-note {
+    margin-top: 0.75rem;
+    color: var(--text-muted);
+    font-size: var(--text-xs);
+}
+
+.rivalry-weeks {
+    font-family: var(--font-mono);
+    font-weight: 600;
+}
+
 .rivalry-points {
     color: var(--text-muted);
     font-size: var(--text-sm);
