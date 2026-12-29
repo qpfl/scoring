@@ -1,6 +1,6 @@
 {
   "week": 17,
-  "scored_at": "2026-12-29T15:46:57.347380+00:00",
+  "scored_at": "2026-12-29T17:27:01.047091+00:00",
   "teams": [
     {
       "name": "2 Billion Dollar Pitts",
@@ -1182,12 +1182,13 @@
           "score": 0.0,
           "found": false,
           "starter": false,
-          "projected_points": 10.8,
+          "projected_points": 0.0,
           "nfl_opponent": "NO",
           "nfl_is_home": true,
           "kickoff": "2027-01-03T18:00:00+00:00",
           "game_final": false,
-          "on_bye": false
+          "on_bye": false,
+          "unavailable_reason": "practice_squad"
         },
         {
           "name": "Jalen Hurts",
@@ -1983,12 +1984,13 @@
           "score": 0.0,
           "found": false,
           "starter": false,
-          "projected_points": 15.9,
+          "projected_points": 0.0,
           "nfl_opponent": "DAL",
           "nfl_is_home": false,
           "kickoff": "2027-01-03T18:00:00+00:00",
           "game_final": false,
-          "on_bye": false
+          "on_bye": false,
+          "unavailable_reason": "doubtful"
         },
         {
           "name": "Omarion Hampton",
@@ -4306,12 +4308,13 @@
             "score": 0.0,
             "found": false,
             "starter": false,
-            "projected_points": 10.8,
+            "projected_points": 0.0,
             "nfl_opponent": "NO",
             "nfl_is_home": true,
             "kickoff": "2027-01-03T18:00:00+00:00",
             "game_final": false,
-            "on_bye": false
+            "on_bye": false,
+            "unavailable_reason": "practice_squad"
           },
           {
             "name": "Jalen Hurts",
@@ -5911,12 +5914,13 @@
             "score": 0.0,
             "found": false,
             "starter": false,
-            "projected_points": 15.9,
+            "projected_points": 0.0,
             "nfl_opponent": "DAL",
             "nfl_is_home": false,
             "kickoff": "2027-01-03T18:00:00+00:00",
             "game_final": false,
-            "on_bye": false
+            "on_bye": false,
+            "unavailable_reason": "doubtful"
           },
           {
             "name": "Omarion Hampton",
