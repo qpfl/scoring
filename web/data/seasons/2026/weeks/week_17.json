@@ -1,6 +1,6 @@
 {
   "week": 17,
-  "scored_at": "2026-12-30T17:11:28.643062+00:00",
+  "scored_at": "2026-12-30T21:48:01.936317+00:00",
   "teams": [
     {
       "name": "2 Billion Dollar Pitts",
@@ -295,7 +295,7 @@
           "score": 0.0,
           "found": false,
           "starter": true,
-          "projected_points": 3.1,
+          "projected_points": 3.0,
           "nfl_opponent": "MIA",
           "nfl_is_home": false,
           "kickoff": "2027-01-03T18:00:00+00:00",
@@ -375,10 +375,10 @@
       "total_score": 0.0,
       "avatar": "images/avatars/CGK/2026-w1.png",
       "projection_ready": true,
-      "projected_total": 95.2,
-      "win_probability": 0.6856,
+      "projected_total": 95.1,
+      "win_probability": 0.6839,
       "starters_remaining": 10,
-      "pregame_total": 95.2,
+      "pregame_total": 95.1,
       "score_rank": 1
     },
     {
@@ -1532,7 +1532,7 @@
       "avatar": "images/avatars/SLS/2026-w0.png",
       "projection_ready": true,
       "projected_total": 85.2,
-      "win_probability": 0.3144,
+      "win_probability": 0.3161,
       "starters_remaining": 10,
       "pregame_total": 85.2,
       "score_rank": 4
@@ -1831,7 +1831,7 @@
           "score": 0.0,
           "found": false,
           "starter": false,
-          "projected_points": -1.7,
+          "projected_points": -1.8,
           "nfl_opponent": "CIN",
           "nfl_is_home": false,
           "kickoff": "2027-01-01T01:15:00+00:00",
@@ -2225,7 +2225,7 @@
           "score": 0.0,
           "found": false,
           "starter": true,
-          "projected_points": 2.7,
+          "projected_points": 2.8,
           "nfl_opponent": "BAL",
           "nfl_is_home": true,
           "kickoff": "2027-01-01T01:15:00+00:00",
@@ -2304,10 +2304,10 @@
       ],
       "total_score": 0.0,
       "projection_ready": true,
-      "projected_total": 83.0,
+      "projected_total": 83.1,
       "win_probability": null,
       "starters_remaining": 9,
-      "pregame_total": 88.2,
+      "pregame_total": 88.4,
       "score_rank": 6
     },
     {
@@ -3143,7 +3143,7 @@
           "kickoff": "2027-01-03T18:00:00+00:00",
           "game_final": false,
           "on_bye": false,
-          "unavailable_reason": "out"
+          "unavailable_reason": "ir"
         },
         {
           "name": "Kenneth Walker III",
@@ -4183,7 +4183,7 @@
             "score": 0.0,
             "found": false,
             "starter": true,
-            "projected_points": 3.1,
+            "projected_points": 3.0,
             "nfl_opponent": "MIA",
             "nfl_is_home": false,
             "kickoff": "2027-01-03T18:00:00+00:00",
@@ -4263,10 +4263,10 @@
         "total_score": 0.0,
         "avatar": "images/avatars/CGK/2026-w1.png",
         "projection_ready": true,
-        "projected_total": 95.2,
-        "win_probability": 0.6856,
+        "projected_total": 95.1,
+        "win_probability": 0.6839,
         "starters_remaining": 10,
-        "pregame_total": 95.2,
+        "pregame_total": 95.1,
         "score_rank": 1
       },
       "team2": {
@@ -4659,7 +4659,7 @@
         "avatar": "images/avatars/SLS/2026-w0.png",
         "projection_ready": true,
         "projected_total": 85.2,
-        "win_probability": 0.3144,
+        "win_probability": 0.3161,
         "starters_remaining": 10,
         "pregame_total": 85.2,
         "score_rank": 4
@@ -6142,7 +6142,7 @@
             "score": 0.0,
             "found": false,
             "starter": true,
-            "projected_points": 2.7,
+            "projected_points": 2.8,
             "nfl_opponent": "BAL",
             "nfl_is_home": true,
             "kickoff": "2027-01-01T01:15:00+00:00",
@@ -6221,10 +6221,10 @@
         ],
         "total_score": 0.0,
         "projection_ready": true,
-        "projected_total": 83.0,
+        "projected_total": 83.1,
         "win_probability": null,
         "starters_remaining": 9,
-        "pregame_total": 88.2,
+        "pregame_total": 88.4,
         "score_rank": 6
       },
       "bracket": "mid_bowl",
@@ -6284,7 +6284,7 @@
             "kickoff": "2027-01-03T18:00:00+00:00",
             "game_final": false,
             "on_bye": false,
-            "unavailable_reason": "out"
+            "unavailable_reason": "ir"
           },
           {
             "name": "Kenneth Walker III",
@@ -7335,7 +7335,7 @@
             "score": 0.0,
             "found": false,
             "starter": false,
-            "projected_points": -1.7,
+            "projected_points": -1.8,
             "nfl_opponent": "CIN",
             "nfl_is_home": false,
             "kickoff": "2027-01-01T01:15:00+00:00",
