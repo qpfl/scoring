@@ -51,22 +51,6 @@
           "tags": []
         },
         {
-          "id": "pre_projection_closest",
-          "category": "team",
-          "subjects": [
-            "CGK",
-            "SLS"
-          ],
-          "template": "The closest projected game of the week: {team:CGK} by 10.",
-          "notability": 0.45,
-          "tags": [],
-          "check": {
-            "type": "win",
-            "team": "CGK",
-            "expect": true
-          }
-        },
-        {
           "id": "pre_player_leader",
           "category": "player",
           "subjects": [
@@ -676,6 +660,22 @@
           "tags": []
         },
         {
+          "id": "pre_projection_closest",
+          "category": "team",
+          "subjects": [
+            "S/T",
+            "CWR"
+          ],
+          "template": "The closest projected game of the week: {team:CWR} by 4.2.",
+          "notability": 0.45,
+          "tags": [],
+          "check": {
+            "type": "win",
+            "team": "CWR",
+            "expect": true
+          }
+        },
+        {
           "id": "pre_player_leader",
           "category": "player",
           "subjects": [
@@ -744,6 +744,23 @@
         }
       ],
       "milestones": [
+        {
+          "id": "pre_milestone_points",
+          "category": "player",
+          "subjects": [
+            "CWR"
+          ],
+          "template": "Trevor Lawrence needs 22 points for 500 career points as a QPFL starter.",
+          "notability": 0.425,
+          "tags": [],
+          "check": {
+            "type": "player_points",
+            "team": "CWR",
+            "player": "Trevor Lawrence",
+            "position": "QB",
+            "min": 22.0
+          }
+        },
         {
           "id": "pre_milestone_owner_games",
           "category": "team",
@@ -2620,5 +2637,5 @@
     "AST": "Anagh",
     "WJK": "Bill"
   },
-  "generated_at": "2026-12-30T04:20:36.056173+00:00"
+  "generated_at": "2026-12-30T09:05:24.907373+00:00"
 }
