@@ -1546,6 +1546,16 @@
           }
         },
         {
+          "id": "pre_player_leader",
+          "category": "player",
+          "subjects": [
+            "GSA"
+          ],
+          "template": "George Kittle leads all QPFL TE starters this season with 136 points.",
+          "notability": 0.45,
+          "tags": []
+        },
+        {
           "id": "pre_team_streak",
           "category": "team",
           "subjects": [
@@ -1636,10 +1646,15 @@
             "AYP"
           ],
           "template": "Kenneth Walker III faces former team {team:AYP} (traded away Week 8, 2025; 28 starts, 293 points there, 2022-2025).",
-          "notability": 0.69,
+          "notability": 0.79,
           "tags": [
-            "bench"
-          ]
+            "starter"
+          ],
+          "check": {
+            "type": "win",
+            "team": "GSA",
+            "expect": true
+          }
         },
         {
           "id": "pre_revenge",
@@ -1648,15 +1663,109 @@
             "GSA",
             "AYP"
           ],
-          "template": "Marvin Harrison Jr. faces former team {team:AYP} (traded away Week 8, 2025; 11 starts, 82 points there, 2024-2025).",
+          "template": "Marvin Harrison Jr. faces former team {team:AYP} (traded away Week 8, 2025; 11 starts, 82 points there, 2024-2025). On the bench for now.",
           "notability": 0.605,
           "tags": [
             "bench"
           ]
         }
       ],
-      "records": [],
+      "records": [
+        {
+          "id": "pre_record_season",
+          "category": "player",
+          "subjects": [
+            "GSA"
+          ],
+          "template": "San Francisco 49ers is 2 points behind Minnesota Vikings (2026) for 2nd in single-season D/ST points, with 6.7 projected this week.",
+          "notability": 0.675,
+          "tags": [
+            "season",
+            "player-season-most-points-dst"
+          ],
+          "check": {
+            "type": "player_points",
+            "team": "GSA",
+            "player": "San Francisco 49ers",
+            "position": "D/ST",
+            "min": 2.0,
+            "over": true
+          }
+        },
+        {
+          "id": "pre_record_season",
+          "category": "player",
+          "subjects": [
+            "GSA"
+          ],
+          "template": "Evan McPherson is 9 points behind Cameron Dicker (2025) for 3rd in single-season K points, with 7.9 projected this week.",
+          "notability": 0.633,
+          "tags": [
+            "season",
+            "player-season-most-points-k"
+          ],
+          "check": {
+            "type": "player_points",
+            "team": "GSA",
+            "player": "Evan McPherson",
+            "position": "K",
+            "min": 9.0,
+            "over": true
+          }
+        }
+      ],
       "milestones": [
+        {
+          "id": "pre_milestone_points",
+          "category": "player",
+          "subjects": [
+            "GSA"
+          ],
+          "template": "George Kittle needs 1 point for 750 career points as a QPFL starter.",
+          "notability": 0.45,
+          "tags": [],
+          "check": {
+            "type": "player_points",
+            "team": "GSA",
+            "player": "George Kittle",
+            "position": "TE",
+            "min": 1.0
+          }
+        },
+        {
+          "id": "pre_milestone_points",
+          "category": "player",
+          "subjects": [
+            "GSA"
+          ],
+          "template": "San Francisco 49ers needs 3 points for 500 career points as a QPFL starter.",
+          "notability": 0.425,
+          "tags": [],
+          "check": {
+            "type": "player_points",
+            "team": "GSA",
+            "player": "San Francisco 49ers",
+            "position": "D/ST",
+            "min": 3.0
+          }
+        },
+        {
+          "id": "pre_milestone_points",
+          "category": "player",
+          "subjects": [
+            "GSA"
+          ],
+          "template": "Garrett Wilson needs 4 points for 250 career points as a QPFL starter.",
+          "notability": 0.4,
+          "tags": [],
+          "check": {
+            "type": "player_points",
+            "team": "GSA",
+            "player": "Garrett Wilson",
+            "position": "WR",
+            "min": 4.0
+          }
+        },
         {
           "id": "pre_milestone_starts",
           "category": "player",
@@ -2404,5 +2513,5 @@
     "AST": "Anagh",
     "WJK": "Bill"
   },
-  "generated_at": "2026-12-29T23:58:28.982263+00:00"
+  "generated_at": "2026-12-30T00:00:48.905160+00:00"
 }
