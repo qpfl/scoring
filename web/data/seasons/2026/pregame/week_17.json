@@ -51,6 +51,22 @@
           "tags": []
         },
         {
+          "id": "pre_projection_closest",
+          "category": "team",
+          "subjects": [
+            "CGK",
+            "SLS"
+          ],
+          "template": "The closest projected game of the week: {team:CGK} by 10.",
+          "notability": 0.45,
+          "tags": [],
+          "check": {
+            "type": "win",
+            "team": "CGK",
+            "expect": true
+          }
+        },
+        {
           "id": "pre_player_leader",
           "category": "player",
           "subjects": [
@@ -181,6 +197,48 @@
             "min": 2.0,
             "over": true
           }
+        },
+        {
+          "id": "pre_record_season",
+          "category": "player",
+          "subjects": [
+            "SLS"
+          ],
+          "template": "Detroit Lions is 2 points behind Buffalo Bills (2026) for 4th in single-season OL points, with 1.6 projected this week.",
+          "notability": 0.613,
+          "tags": [
+            "season",
+            "player-season-most-points-ol"
+          ],
+          "check": {
+            "type": "player_points",
+            "team": "SLS",
+            "player": "Detroit Lions",
+            "position": "OL",
+            "min": 2.0,
+            "over": true
+          }
+        },
+        {
+          "id": "pre_record_season",
+          "category": "player",
+          "subjects": [
+            "SLS"
+          ],
+          "template": "Will Reichard is 8 points behind Justin Tucker (2023) for 5th in single-season K points, with 7.2 projected this week.",
+          "notability": 0.6,
+          "tags": [
+            "season",
+            "player-season-most-points-k"
+          ],
+          "check": {
+            "type": "player_points",
+            "team": "SLS",
+            "player": "Will Reichard",
+            "position": "K",
+            "min": 8.0,
+            "over": true
+          }
         }
       ],
       "milestones": [
@@ -205,6 +263,23 @@
           "id": "pre_milestone_points",
           "category": "player",
           "subjects": [
+            "SLS"
+          ],
+          "template": "Tee Higgins needs 10 points for 500 career points as a QPFL starter.",
+          "notability": 0.425,
+          "tags": [],
+          "check": {
+            "type": "player_points",
+            "team": "SLS",
+            "player": "Tee Higgins",
+            "position": "WR",
+            "min": 10.0
+          }
+        },
+        {
+          "id": "pre_milestone_points",
+          "category": "player",
+          "subjects": [
             "CGK"
           ],
           "template": "Zay Flowers needs 6 points for 250 career points as a QPFL starter.",
@@ -216,6 +291,22 @@
             "player": "Zay Flowers",
             "position": "WR",
             "min": 6.0
+          }
+        },
+        {
+          "id": "pre_milestone_starts",
+          "category": "player",
+          "subjects": [
+            "SLS"
+          ],
+          "template": "Tee Higgins is set for career start 50.",
+          "notability": 0.35,
+          "tags": [],
+          "check": {
+            "type": "player_start",
+            "team": "SLS",
+            "player": "Tee Higgins",
+            "position": "WR"
           }
         }
       ],
@@ -1546,6 +1637,22 @@
           }
         },
         {
+          "id": "pre_projection_widest",
+          "category": "team",
+          "subjects": [
+            "GSA",
+            "AYP"
+          ],
+          "template": "The week's biggest projected favorite: {team:GSA} by 15.1.",
+          "notability": 0.45,
+          "tags": [],
+          "check": {
+            "type": "win",
+            "team": "GSA",
+            "expect": true
+          }
+        },
+        {
           "id": "pre_player_leader",
           "category": "player",
           "subjects": [
@@ -2513,5 +2620,5 @@
     "AST": "Anagh",
     "WJK": "Bill"
   },
-  "generated_at": "2026-12-30T00:01:32.440339+00:00"
+  "generated_at": "2026-12-30T00:09:49.197882+00:00"
 }
