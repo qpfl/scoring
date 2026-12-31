@@ -1,6 +1,6 @@
 {
   "week": 17,
-  "scored_at": "2026-12-31T20:21:44.669506+00:00",
+  "scored_at": "2026-12-31T20:28:46.151103+00:00",
   "teams": [
     {
       "name": "2 Billion Dollar Pitts",
@@ -2385,20 +2385,6 @@
           "on_bye": false
         },
         {
-          "name": "Ollie Gordon II",
-          "nfl_team": "MIA",
-          "position": "RB",
-          "score": 0.0,
-          "found": false,
-          "starter": false,
-          "projected_points": 7.8,
-          "nfl_opponent": "BUF",
-          "nfl_is_home": true,
-          "kickoff": "2027-01-03T18:00:00+00:00",
-          "game_final": false,
-          "on_bye": false
-        },
-        {
           "name": "De'Von Achane",
           "nfl_team": "MIA",
           "position": "RB",
@@ -2412,6 +2398,20 @@
           "game_final": false,
           "on_bye": false,
           "unavailable_reason": "ir"
+        },
+        {
+          "name": "Woody Marks",
+          "nfl_team": "HOU",
+          "position": "RB",
+          "score": 0.0,
+          "found": false,
+          "starter": false,
+          "projected_points": 9.5,
+          "nfl_opponent": "GB",
+          "nfl_is_home": false,
+          "kickoff": "2027-01-05T01:15:00+00:00",
+          "game_final": false,
+          "on_bye": false
         },
         {
           "name": "Christian Watson",
@@ -2652,19 +2652,6 @@
           "nfl_opponent": "IND",
           "nfl_is_home": true,
           "kickoff": "2027-01-03T18:00:00+00:00",
-          "game_final": false,
-          "on_bye": false
-        },
-        {
-          "name": "Woody Marks",
-          "nfl_team": "HOU",
-          "position": "RB",
-          "score": 0.0,
-          "found": false,
-          "projected_points": 9.5,
-          "nfl_opponent": "GB",
-          "nfl_is_home": false,
-          "kickoff": "2027-01-05T01:15:00+00:00",
           "game_final": false,
           "on_bye": false
         },
@@ -7508,20 +7495,6 @@
             "on_bye": false
           },
           {
-            "name": "Ollie Gordon II",
-            "nfl_team": "MIA",
-            "position": "RB",
-            "score": 0.0,
-            "found": false,
-            "starter": false,
-            "projected_points": 7.8,
-            "nfl_opponent": "BUF",
-            "nfl_is_home": true,
-            "kickoff": "2027-01-03T18:00:00+00:00",
-            "game_final": false,
-            "on_bye": false
-          },
-          {
             "name": "De'Von Achane",
             "nfl_team": "MIA",
             "position": "RB",
@@ -7535,6 +7508,20 @@
             "game_final": false,
             "on_bye": false,
             "unavailable_reason": "ir"
+          },
+          {
+            "name": "Woody Marks",
+            "nfl_team": "HOU",
+            "position": "RB",
+            "score": 0.0,
+            "found": false,
+            "starter": false,
+            "projected_points": 9.5,
+            "nfl_opponent": "GB",
+            "nfl_is_home": false,
+            "kickoff": "2027-01-05T01:15:00+00:00",
+            "game_final": false,
+            "on_bye": false
           },
           {
             "name": "Christian Watson",
@@ -7775,19 +7762,6 @@
             "nfl_opponent": "IND",
             "nfl_is_home": true,
             "kickoff": "2027-01-03T18:00:00+00:00",
-            "game_final": false,
-            "on_bye": false
-          },
-          {
-            "name": "Woody Marks",
-            "nfl_team": "HOU",
-            "position": "RB",
-            "score": 0.0,
-            "found": false,
-            "projected_points": 9.5,
-            "nfl_opponent": "GB",
-            "nfl_is_home": false,
-            "kickoff": "2027-01-05T01:15:00+00:00",
             "game_final": false,
             "on_bye": false
           },
