@@ -7124,6 +7124,11 @@ function offRosterScore(week, player) {
     return typeof entry === 'number' ? { score: entry, found: true } : entry;
 }
 
+// The NFL team a player was on in a given week, so byes follow mid-season moves
+function nflTeamForWeek(player, ...weekEntries) {
+    return weekEntries.find(entry => entry?.nfl_team)?.nfl_team || player.nfl_team;
+}
+
 function buildTeamTaxiHistory(weeksWithScores, teamAbbrev, liveRoster = null) {
     const taxiPlayerMap = new Map();
 
@@ -7239,7 +7244,11 @@ function renderTeams() {
                     weeks: {}
                 });
             }
-            playerMap.get(key).weeks[week.week] = {
+            const entry = playerMap.get(key);
+            // Weeks run in order, so a mid-season NFL move ends on the newest team
+            entry.nfl_team = player.nfl_team || entry.nfl_team;
+            entry.weeks[week.week] = {
+                nfl_team: player.nfl_team,
                 score: player.score,
                 starter: player.starter,
                 game_final: player.game_final
@@ -7270,6 +7279,8 @@ function renderTeams() {
                     isNewlyActivated: true // Flag to indicate no history yet
                 });
             }
+            const entry = playerMap.get(key);
+            entry.nfl_team = player.nfl_team || entry.nfl_team;
         });
     } else if (weeksWithScores.length > 0) {
         // Past season: use the roster from the last week of the season
@@ -7354,7 +7365,12 @@ function renderTeams() {
 
             const weekScores = weeksWithScores.map(w => {
                 const weekData = player.weeks[w.week];
-                const status = getPlayerStatus({ nfl_team: player.nfl_team }, w.week);
+                // Any score from this week, on another roster or as a free agent
+                const globalScore = globalPlayerScores[w.week]?.[player.name.toLowerCase()]
+                    || offRosterScore(w.week, player);
+                const status = getPlayerStatus(
+                    { nfl_team: nflTeamForWeek(player, weekData, globalScore) }, w.week
+                );
 
                 if (weekData) {
                     // Player was on this roster this week
@@ -7375,8 +7391,6 @@ function renderTeams() {
                 } else {
                     // Player wasn't on this roster - check if they have a score elsewhere,
                     // on another roster or as a free agent
-                    const globalScore = globalPlayerScores[w.week]?.[player.name.toLowerCase()]
-                        || offRosterScore(w.week, player);
                     if (globalScore && globalScore.score !== undefined) {
                         fullTotal += globalScore.score;
                         if (status.status === 'bye') {
@@ -7452,7 +7466,12 @@ function renderTeams() {
 
             const weekScores = weeksWithScores.map(w => {
                 const score = playerData.weeks[w.week];
-                const status = getPlayerStatus({ nfl_team: playerData.nfl_team }, w.week);
+                // Any score from this week, on another roster or as a free agent
+                const globalScore = globalPlayerScores[w.week]?.[playerData.name.toLowerCase()]
+                    || offRosterScore(w.week, playerData);
+                const status = getPlayerStatus(
+                    { nfl_team: nflTeamForWeek(playerData, globalScore) }, w.week
+                );
 
                 if (score !== undefined) {
                     // Player was on taxi squad this week
@@ -7469,8 +7488,6 @@ function renderTeams() {
                 } else {
                     // Player wasn't on taxi squad - check if they have a score elsewhere,
                     // on another roster or as a free agent
-                    const globalScore = globalPlayerScores[w.week]?.[playerData.name.toLowerCase()]
-                        || offRosterScore(w.week, playerData);
                     if (globalScore && globalScore.score !== undefined) {
                         fullTotal += globalScore.score;
                         if (status.status === 'bye') {

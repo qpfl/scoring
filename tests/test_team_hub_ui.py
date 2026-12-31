@@ -1,4 +1,5 @@
 import json
+import re
 import subprocess
 from pathlib import Path
 
@@ -409,3 +410,95 @@ def test_team_hall_uses_the_league_hall_of_fame_layout():
     assert 'Finishes by Year' not in renderer
     # Owners link to their League Hall of Fame profiles.
     assert 'hofOwnerLink(owner.ownerId' in renderer
+
+
+def render_team_page(data_obj: dict, team_abbrev: str, byes: dict) -> str:
+    """Run the real renderTeams() with DOM stubs and return the roster HTML it writes."""
+    app = WEB_APP.read_text(encoding='utf-8')
+    code = app[app.index('function offRosterScore') : app.index('function renderTeamHistory()')]
+    script = f"""
+const data = {json.dumps(data_obj)};
+const byes = {json.dumps(byes)};
+let currentTeam = {json.dumps(team_abbrev)};
+const currentSeason = 2026;
+const LIVE_SEASON = 2026;
+const ROSTER_POSITION_ORDER = ['QB', 'RB', 'WR', 'TE', 'K', 'D/ST', 'HC', 'OL'];
+const elements = {{}};
+const document = {{
+    getElementById: id => (elements[id] ??= {{
+        innerHTML: '', textContent: '', style: {{}}, dataset: {{}},
+        classList: {{ add() {{}}, remove() {{}}, toggle() {{}} }},
+        querySelectorAll: () => [], querySelector: () => ({{}}), addEventListener() {{}},
+    }}),
+    querySelector: () => null,
+    querySelectorAll: () => [],
+}};
+const floatMyTeam = teams => teams;
+const myTeamClass = () => '';
+const escapeHtml = value => String(value);
+const centerActiveScrollableItem = () => {{}};
+const normalizeTeamRoster = roster => ({{
+    roster: roster.filter(p => !p.taxi), taxi_squad: roster.filter(p => p.taxi),
+}});
+const getPlayerStatus = (player, week) => byes[player.nfl_team] === week
+    ? {{ status: 'bye', label: 'BYE' }} : {{ status: 'played', label: '' }};
+const isPlayerScoreFinal = () => true;
+const nflTeamWithOpponentHtml = nflTeam => `[${{nflTeam}}]`;
+const playerProfileButton = name => name;
+const teamProfileButton = abbrev => abbrev;
+const playerInjuryBadge = () => '';
+const rosterMetricCells = () => '';
+{code}
+renderTeamHubHeader = () => {{}};
+renderTeams();
+process.stdout.write(Object.values(elements).map(e => e.innerHTML).join('\\n'));
+"""
+    result = subprocess.run(['node', '-'], input=script, check=True, capture_output=True, text=True)
+    return result.stdout
+
+
+def team_page_row(html: str, name: str) -> tuple[str, list[str]]:
+    row = next(r for r in re.findall(r'<tr.*?</tr>', html, re.S) if name in r)
+    nfl_team = re.search(r'\[(\w+)\]', row).group(1)
+    cells = re.findall(r'<td class="week-score[^"]*">(.*?)</td>', row, re.S)
+    return nfl_team, [re.sub(r'<[^>]+>', '', cell) for cell in cells]
+
+
+def test_team_page_follows_mid_season_nfl_trades():
+    """The label is the newest NFL team; each week's bye is the team he was on then."""
+
+    def week(num, nfl_team, score):
+        entry = {'position': 'WR', 'nfl_team': nfl_team, 'score': score}
+        return {
+            'week': num,
+            'has_scores': True,
+            'matchups': [
+                {
+                    'team1': {
+                        'abbrev': 'GSA',
+                        'roster': [{'name': 'Active Mover', 'starter': True, **entry}],
+                        'taxi_squad': [{'name': 'Taxi Mover', **entry}],
+                    },
+                    'team2': {'abbrev': 'CGK', 'roster': [], 'taxi_squad': []},
+                }
+            ],
+        }
+
+    data_obj = {
+        'standings': [{'abbrev': 'GSA'}],
+        # Traded ARI -> HOU after week 2, before HOU's week 3 bye and ARI's in week 4.
+        'weeks': [week(1, 'ARI', 5), week(2, 'ARI', 6), week(3, 'HOU', 0), week(4, 'HOU', 9)],
+        'rosters': {
+            'GSA': [
+                {'name': 'Active Mover', 'position': 'WR', 'nfl_team': 'KC'},
+                {'name': 'Taxi Mover', 'position': 'WR', 'nfl_team': 'KC', 'taxi': True},
+            ]
+        },
+    }
+
+    # KC (the live roster's team, newer than any scored week) has its bye in week 1.
+    html = render_team_page(data_obj, 'GSA', {'ARI': 4, 'HOU': 3, 'KC': 1})
+
+    expected = ('KC', ['5', '6', 'BYE', '9', '20'])
+    assert team_page_row(html, 'Active Mover') == expected
+    assert team_page_row(html, 'Taxi Mover') == expected
