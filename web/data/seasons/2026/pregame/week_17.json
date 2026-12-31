@@ -660,22 +660,6 @@
           "tags": []
         },
         {
-          "id": "pre_projection_closest",
-          "category": "team",
-          "subjects": [
-            "S/T",
-            "CWR"
-          ],
-          "template": "The closest projected game of the week: {team:CWR} by 4.2.",
-          "notability": 0.45,
-          "tags": [],
-          "check": {
-            "type": "win",
-            "team": "CWR",
-            "expect": true
-          }
-        },
-        {
           "id": "pre_player_leader",
           "category": "player",
           "subjects": [
@@ -1133,6 +1117,22 @@
           }
         },
         {
+          "id": "pre_projection_closest",
+          "category": "team",
+          "subjects": [
+            "WJK",
+            "RPA"
+          ],
+          "template": "The closest projected game of the week: {team:RPA} by 2.2.",
+          "notability": 0.45,
+          "tags": [],
+          "check": {
+            "type": "win",
+            "team": "RPA",
+            "expect": true
+          }
+        },
+        {
           "id": "pre_player_leader",
           "category": "player",
           "subjects": [
@@ -1182,6 +1182,27 @@
       ],
       "revenge": [],
       "records": [
+        {
+          "id": "pre_record_season",
+          "category": "player",
+          "subjects": [
+            "WJK"
+          ],
+          "template": "Jacksonville Jaguars is 6 points behind Minnesota Vikings (2026) for 2nd in single-season D/ST points, with 6.7 projected this week.",
+          "notability": 0.675,
+          "tags": [
+            "season",
+            "player-season-most-points-dst"
+          ],
+          "check": {
+            "type": "player_points",
+            "team": "WJK",
+            "player": "Jacksonville Jaguars",
+            "position": "D/ST",
+            "min": 6.0,
+            "over": true
+          }
+        },
         {
           "id": "pre_record_career",
           "category": "player",
@@ -2637,5 +2658,5 @@
     "AST": "Anagh",
     "WJK": "Bill"
   },
-  "generated_at": "2026-12-31T02:07:33.165923+00:00"
+  "generated_at": "2026-12-31T06:11:11.604082+00:00"
 }
