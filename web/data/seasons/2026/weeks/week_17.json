@@ -1,6 +1,6 @@
 {
   "week": 17,
-  "scored_at": "2026-12-31T20:28:46.151103+00:00",
+  "scored_at": "2026-12-31T20:29:33.450588+00:00",
   "teams": [
     {
       "name": "2 Billion Dollar Pitts",
@@ -2456,20 +2456,6 @@
           "on_bye": false
         },
         {
-          "name": "Xavier Worthy",
-          "nfl_team": "KC",
-          "position": "WR",
-          "score": 0.0,
-          "found": false,
-          "starter": false,
-          "projected_points": 3.8,
-          "nfl_opponent": "LAC",
-          "nfl_is_home": false,
-          "kickoff": "2027-01-03T01:00:00+00:00",
-          "game_final": false,
-          "on_bye": false
-        },
-        {
           "name": "Davante Adams",
           "nfl_team": "LAR",
           "position": "WR",
@@ -2480,6 +2466,21 @@
           "nfl_opponent": "TB",
           "nfl_is_home": false,
           "kickoff": "2027-01-03T18:00:00+00:00",
+          "game_final": false,
+          "on_bye": false,
+          "unavailable_reason": "ir"
+        },
+        {
+          "name": "Jaylin Noel",
+          "nfl_team": "HOU",
+          "position": "WR",
+          "score": 0.0,
+          "found": false,
+          "starter": false,
+          "projected_points": 0.0,
+          "nfl_opponent": "GB",
+          "nfl_is_home": false,
+          "kickoff": "2027-01-05T01:15:00+00:00",
           "game_final": false,
           "on_bye": false,
           "unavailable_reason": "ir"
@@ -2654,20 +2655,6 @@
           "kickoff": "2027-01-03T18:00:00+00:00",
           "game_final": false,
           "on_bye": false
-        },
-        {
-          "name": "Jaylin Noel",
-          "nfl_team": "HOU",
-          "position": "WR",
-          "score": 0.0,
-          "found": false,
-          "projected_points": 0.0,
-          "nfl_opponent": "GB",
-          "nfl_is_home": false,
-          "kickoff": "2027-01-05T01:15:00+00:00",
-          "game_final": false,
-          "on_bye": false,
-          "unavailable_reason": "ir"
         },
         {
           "name": "Max Klare",
@@ -7566,20 +7553,6 @@
             "on_bye": false
           },
           {
-            "name": "Xavier Worthy",
-            "nfl_team": "KC",
-            "position": "WR",
-            "score": 0.0,
-            "found": false,
-            "starter": false,
-            "projected_points": 3.8,
-            "nfl_opponent": "LAC",
-            "nfl_is_home": false,
-            "kickoff": "2027-01-03T01:00:00+00:00",
-            "game_final": false,
-            "on_bye": false
-          },
-          {
             "name": "Davante Adams",
             "nfl_team": "LAR",
             "position": "WR",
@@ -7590,6 +7563,21 @@
             "nfl_opponent": "TB",
             "nfl_is_home": false,
             "kickoff": "2027-01-03T18:00:00+00:00",
+            "game_final": false,
+            "on_bye": false,
+            "unavailable_reason": "ir"
+          },
+          {
+            "name": "Jaylin Noel",
+            "nfl_team": "HOU",
+            "position": "WR",
+            "score": 0.0,
+            "found": false,
+            "starter": false,
+            "projected_points": 0.0,
+            "nfl_opponent": "GB",
+            "nfl_is_home": false,
+            "kickoff": "2027-01-05T01:15:00+00:00",
             "game_final": false,
             "on_bye": false,
             "unavailable_reason": "ir"
@@ -7764,20 +7752,6 @@
             "kickoff": "2027-01-03T18:00:00+00:00",
             "game_final": false,
             "on_bye": false
-          },
-          {
-            "name": "Jaylin Noel",
-            "nfl_team": "HOU",
-            "position": "WR",
-            "score": 0.0,
-            "found": false,
-            "projected_points": 0.0,
-            "nfl_opponent": "GB",
-            "nfl_is_home": false,
-            "kickoff": "2027-01-05T01:15:00+00:00",
-            "game_final": false,
-            "on_bye": false,
-            "unavailable_reason": "ir"
           },
           {
             "name": "Max Klare",
