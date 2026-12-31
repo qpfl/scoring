@@ -1117,22 +1117,6 @@
           }
         },
         {
-          "id": "pre_projection_closest",
-          "category": "team",
-          "subjects": [
-            "WJK",
-            "RPA"
-          ],
-          "template": "The closest projected game of the week: {team:RPA} by 2.",
-          "notability": 0.45,
-          "tags": [],
-          "check": {
-            "type": "win",
-            "team": "RPA",
-            "expect": true
-          }
-        },
-        {
           "id": "pre_player_leader",
           "category": "player",
           "subjects": [
@@ -2268,6 +2252,22 @@
           "tags": []
         },
         {
+          "id": "pre_projection_closest",
+          "category": "team",
+          "subjects": [
+            "AST",
+            "J/J"
+          ],
+          "template": "The closest projected game of the week: {team:J/J} by 1.8.",
+          "notability": 0.45,
+          "tags": [],
+          "check": {
+            "type": "win",
+            "team": "J/J",
+            "expect": true
+          }
+        },
+        {
           "id": "pre_series_widest",
           "category": "team",
           "subjects": [
@@ -2306,6 +2306,39 @@
             "type": "win",
             "team": "J/J",
             "expect": true
+          }
+        },
+        {
+          "id": "pre_milestone_points",
+          "category": "player",
+          "subjects": [
+            "J/J"
+          ],
+          "template": "D'Andre Swift needs 9 points for 500 career points as a QPFL starter.",
+          "notability": 0.425,
+          "tags": [],
+          "check": {
+            "type": "player_points",
+            "team": "J/J",
+            "player": "D'Andre Swift",
+            "position": "RB",
+            "min": 9.0
+          }
+        },
+        {
+          "id": "pre_milestone_starts",
+          "category": "player",
+          "subjects": [
+            "J/J"
+          ],
+          "template": "D'Andre Swift is set for career start 50.",
+          "notability": 0.35,
+          "tags": [],
+          "check": {
+            "type": "player_start",
+            "team": "J/J",
+            "player": "D'Andre Swift",
+            "position": "RB"
           }
         }
       ],
@@ -2658,5 +2691,5 @@
     "AST": "Anagh",
     "WJK": "Bill"
   },
-  "generated_at": "2026-12-31T20:29:49.499316+00:00"
+  "generated_at": "2026-12-31T20:30:29.881110+00:00"
 }
