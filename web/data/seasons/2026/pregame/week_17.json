@@ -230,23 +230,6 @@
           "id": "pre_milestone_points",
           "category": "player",
           "subjects": [
-            "CGK"
-          ],
-          "template": "Christian McCaffrey needs 14 points for 1,250 career points as a QPFL starter.",
-          "notability": 0.5,
-          "tags": [],
-          "check": {
-            "type": "player_points",
-            "team": "CGK",
-            "player": "Christian McCaffrey",
-            "position": "RB",
-            "min": 14.0
-          }
-        },
-        {
-          "id": "pre_milestone_points",
-          "category": "player",
-          "subjects": [
             "SLS"
           ],
           "template": "Tee Higgins needs 10 points for 500 career points as a QPFL starter.",
@@ -2691,5 +2674,5 @@
     "AST": "Anagh",
     "WJK": "Bill"
   },
-  "generated_at": "2026-12-31T21:43:14.039287+00:00"
+  "generated_at": "2026-12-31T23:31:45.127550+00:00"
 }

@@ -1,6 +1,6 @@
 {
   "week": 17,
-  "scored_at": "2026-12-31T21:42:59.036097+00:00",
+  "scored_at": "2026-12-31T23:31:29.973622+00:00",
   "teams": [
     {
       "name": "2 Billion Dollar Pitts",
@@ -56,7 +56,7 @@
           "position": "RB",
           "score": 0.0,
           "found": false,
-          "starter": true,
+          "starter": false,
           "projected_points": 15.1,
           "nfl_opponent": "PHI",
           "nfl_is_home": true,
@@ -84,7 +84,7 @@
           "position": "RB",
           "score": 0.0,
           "found": false,
-          "starter": false,
+          "starter": true,
           "projected_points": 12.3,
           "nfl_opponent": "NYG",
           "nfl_is_home": true,
@@ -375,10 +375,10 @@
       "total_score": 0.0,
       "avatar": "images/avatars/CGK/2026-w1.png",
       "projection_ready": true,
-      "projected_total": 95.2,
-      "win_probability": 0.7025,
+      "projected_total": 92.1,
+      "win_probability": 0.6458,
       "starters_remaining": 10,
-      "pregame_total": 95.2,
+      "pregame_total": 92.1,
       "score_rank": 1
     },
     {
@@ -916,12 +916,13 @@
           "score": 0.0,
           "found": false,
           "starter": false,
-          "projected_points": 4.1,
+          "projected_points": 0.0,
           "nfl_opponent": "WAS",
           "nfl_is_home": true,
           "kickoff": "2027-01-02T21:30:00+00:00",
           "game_final": false,
-          "on_bye": false
+          "on_bye": false,
+          "unavailable_reason": "out"
         },
         {
           "name": "Isaiah Likely",
@@ -1531,7 +1532,7 @@
       "avatar": "images/avatars/SLS/2026-w0.png",
       "projection_ready": true,
       "projected_total": 84.5,
-      "win_probability": 0.2975,
+      "win_probability": 0.3542,
       "starters_remaining": 10,
       "pregame_total": 84.5,
       "score_rank": 4
@@ -3917,7 +3918,7 @@
             "position": "RB",
             "score": 0.0,
             "found": false,
-            "starter": true,
+            "starter": false,
             "projected_points": 15.1,
             "nfl_opponent": "PHI",
             "nfl_is_home": true,
@@ -3945,7 +3946,7 @@
             "position": "RB",
             "score": 0.0,
             "found": false,
-            "starter": false,
+            "starter": true,
             "projected_points": 12.3,
             "nfl_opponent": "NYG",
             "nfl_is_home": true,
@@ -4236,10 +4237,10 @@
         "total_score": 0.0,
         "avatar": "images/avatars/CGK/2026-w1.png",
         "projection_ready": true,
-        "projected_total": 95.2,
-        "win_probability": 0.7025,
+        "projected_total": 92.1,
+        "win_probability": 0.6458,
         "starters_remaining": 10,
-        "pregame_total": 95.2,
+        "pregame_total": 92.1,
         "score_rank": 1
       },
       "team2": {
@@ -4631,7 +4632,7 @@
         "avatar": "images/avatars/SLS/2026-w0.png",
         "projection_ready": true,
         "projected_total": 84.5,
-        "win_probability": 0.2975,
+        "win_probability": 0.3542,
         "starters_remaining": 10,
         "pregame_total": 84.5,
         "score_rank": 4
@@ -5186,12 +5187,13 @@
             "score": 0.0,
             "found": false,
             "starter": false,
-            "projected_points": 4.1,
+            "projected_points": 0.0,
             "nfl_opponent": "WAS",
             "nfl_is_home": true,
             "kickoff": "2027-01-02T21:30:00+00:00",
             "game_final": false,
-            "on_bye": false
+            "on_bye": false,
+            "unavailable_reason": "out"
           },
           {
             "name": "Isaiah Likely",
