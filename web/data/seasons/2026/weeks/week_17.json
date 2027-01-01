@@ -1,6 +1,6 @@
 {
   "week": 17,
-  "scored_at": "2027-01-01T17:37:51.767535+00:00",
+  "scored_at": "2027-01-01T21:19:03.017619+00:00",
   "teams": [
     {
       "name": "2 Billion Dollar Pitts",
@@ -114,12 +114,13 @@
           "score": 0.0,
           "found": false,
           "starter": false,
-          "projected_points": 7.3,
+          "projected_points": 0.0,
           "nfl_opponent": "MIA",
           "nfl_is_home": false,
           "kickoff": "2027-01-03T18:00:00+00:00",
           "game_final": false,
-          "on_bye": false
+          "on_bye": false,
+          "unavailable_reason": "out"
         },
         {
           "name": "Zay Flowers",
@@ -374,19 +375,20 @@
           "position": "TE",
           "score": 0.0,
           "found": false,
-          "projected_points": 5.5,
+          "projected_points": 0.0,
           "nfl_opponent": "MIA",
           "nfl_is_home": false,
           "kickoff": "2027-01-03T18:00:00+00:00",
           "game_final": false,
-          "on_bye": false
+          "on_bye": false,
+          "unavailable_reason": "out"
         }
       ],
       "total_score": 15.0,
       "avatar": "images/avatars/CGK/2026-w1.png",
       "projection_ready": true,
       "projected_total": 99.6,
-      "win_probability": 0.4818,
+      "win_probability": 0.4649,
       "starters_remaining": 9,
       "pregame_total": 92.1,
       "score_rank": 4
@@ -531,12 +533,13 @@
           "score": 0.0,
           "found": false,
           "starter": true,
-          "projected_points": 6.7,
+          "projected_points": 0.0,
           "nfl_opponent": "PIT",
           "nfl_is_home": true,
           "kickoff": "2027-01-03T18:00:00+00:00",
           "game_final": false,
-          "on_bye": false
+          "on_bye": false,
+          "unavailable_reason": "out"
         },
         {
           "name": "Denzel Boston",
@@ -753,9 +756,9 @@
       ],
       "total_score": 0.0,
       "projection_ready": true,
-      "projected_total": 85.1,
-      "win_probability": 0.4183,
-      "starters_remaining": 10,
+      "projected_total": 78.0,
+      "win_probability": 0.2885,
+      "starters_remaining": 9,
       "pregame_total": 85.1,
       "score_rank": 5
     },
@@ -1148,7 +1151,7 @@
       "avatar": "images/avatars/CWR/2026-w1.png",
       "projection_ready": true,
       "projected_total": 89.4,
-      "win_probability": 0.5817,
+      "win_probability": 0.7115,
       "starters_remaining": 10,
       "pregame_total": 89.4,
       "score_rank": 6
@@ -1240,7 +1243,7 @@
           "position": "RB",
           "score": 0.0,
           "found": false,
-          "starter": false,
+          "starter": true,
           "projected_points": 9.5,
           "nfl_opponent": "MIN",
           "nfl_is_home": true,
@@ -1254,7 +1257,7 @@
           "position": "RB",
           "score": 0.0,
           "found": false,
-          "starter": true,
+          "starter": false,
           "projected_points": 8.7,
           "nfl_opponent": "HOU",
           "nfl_is_home": true,
@@ -1553,10 +1556,10 @@
       "total_score": 50.0,
       "avatar": "images/avatars/SLS/2026-w0.png",
       "projection_ready": true,
-      "projected_total": 100.4,
-      "win_probability": 0.5182,
+      "projected_total": 101.2,
+      "win_probability": 0.5351,
       "starters_remaining": 8,
-      "pregame_total": 84.5,
+      "pregame_total": 85.3,
       "score_rank": 1
     },
     {
@@ -1784,12 +1787,13 @@
           "score": 0.0,
           "found": false,
           "starter": false,
-          "projected_points": 5.4,
+          "projected_points": 0.0,
           "nfl_opponent": "LAC",
           "nfl_is_home": false,
           "kickoff": "2027-01-03T01:00:00+00:00",
           "game_final": false,
-          "on_bye": false
+          "on_bye": false,
+          "unavailable_reason": "out"
         },
         {
           "name": "Eddy Pineiro",
@@ -3415,7 +3419,7 @@
           "score": 0.0,
           "found": false,
           "starter": true,
-          "projected_points": 2.2,
+          "projected_points": 2.1,
           "nfl_opponent": "LAC",
           "nfl_is_home": false,
           "kickoff": "2027-01-03T01:00:00+00:00",
@@ -3659,12 +3663,13 @@
           "score": 0.0,
           "found": false,
           "starter": true,
-          "projected_points": 6.8,
+          "projected_points": 0.0,
           "nfl_opponent": "SF",
           "nfl_is_home": false,
           "kickoff": "2027-01-03T21:25:00+00:00",
           "game_final": false,
-          "on_bye": false
+          "on_bye": false,
+          "unavailable_reason": "out"
         },
         {
           "name": "Emeka Egbuka",
@@ -3923,9 +3928,9 @@
       ],
       "total_score": 0.0,
       "projection_ready": true,
-      "projected_total": 70.6,
+      "projected_total": 62.8,
       "win_probability": 0.01,
-      "starters_remaining": 10,
+      "starters_remaining": 9,
       "pregame_total": 70.6,
       "score_rank": 10
     }
@@ -4046,12 +4051,13 @@
             "score": 0.0,
             "found": false,
             "starter": false,
-            "projected_points": 7.3,
+            "projected_points": 0.0,
             "nfl_opponent": "MIA",
             "nfl_is_home": false,
             "kickoff": "2027-01-03T18:00:00+00:00",
             "game_final": false,
-            "on_bye": false
+            "on_bye": false,
+            "unavailable_reason": "out"
           },
           {
             "name": "Zay Flowers",
@@ -4306,19 +4312,20 @@
             "position": "TE",
             "score": 0.0,
             "found": false,
-            "projected_points": 5.5,
+            "projected_points": 0.0,
             "nfl_opponent": "MIA",
             "nfl_is_home": false,
             "kickoff": "2027-01-03T18:00:00+00:00",
             "game_final": false,
-            "on_bye": false
+            "on_bye": false,
+            "unavailable_reason": "out"
           }
         ],
         "total_score": 15.0,
         "avatar": "images/avatars/CGK/2026-w1.png",
         "projection_ready": true,
         "projected_total": 99.6,
-        "win_probability": 0.4818,
+        "win_probability": 0.4649,
         "starters_remaining": 9,
         "pregame_total": 92.1,
         "score_rank": 4
@@ -4410,7 +4417,7 @@
             "position": "RB",
             "score": 0.0,
             "found": false,
-            "starter": false,
+            "starter": true,
             "projected_points": 9.5,
             "nfl_opponent": "MIN",
             "nfl_is_home": true,
@@ -4424,7 +4431,7 @@
             "position": "RB",
             "score": 0.0,
             "found": false,
-            "starter": true,
+            "starter": false,
             "projected_points": 8.7,
             "nfl_opponent": "HOU",
             "nfl_is_home": true,
@@ -4723,10 +4730,10 @@
         "total_score": 50.0,
         "avatar": "images/avatars/SLS/2026-w0.png",
         "projection_ready": true,
-        "projected_total": 100.4,
-        "win_probability": 0.5182,
+        "projected_total": 101.2,
+        "win_probability": 0.5351,
         "starters_remaining": 8,
-        "pregame_total": 84.5,
+        "pregame_total": 85.3,
         "score_rank": 1
       },
       "bracket": "championship",
@@ -4884,12 +4891,13 @@
             "score": 0.0,
             "found": false,
             "starter": true,
-            "projected_points": 6.7,
+            "projected_points": 0.0,
             "nfl_opponent": "PIT",
             "nfl_is_home": true,
             "kickoff": "2027-01-03T18:00:00+00:00",
             "game_final": false,
-            "on_bye": false
+            "on_bye": false,
+            "unavailable_reason": "out"
           },
           {
             "name": "Denzel Boston",
@@ -5106,9 +5114,9 @@
         ],
         "total_score": 0.0,
         "projection_ready": true,
-        "projected_total": 85.1,
-        "win_probability": 0.4183,
-        "starters_remaining": 10,
+        "projected_total": 78.0,
+        "win_probability": 0.2885,
+        "starters_remaining": 9,
         "pregame_total": 85.1,
         "score_rank": 5
       },
@@ -5501,7 +5509,7 @@
         "avatar": "images/avatars/CWR/2026-w1.png",
         "projection_ready": true,
         "projected_total": 89.4,
-        "win_probability": 0.5817,
+        "win_probability": 0.7115,
         "starters_remaining": 10,
         "pregame_total": 89.4,
         "score_rank": 6
@@ -6622,7 +6630,7 @@
             "score": 0.0,
             "found": false,
             "starter": true,
-            "projected_points": 2.2,
+            "projected_points": 2.1,
             "nfl_opponent": "LAC",
             "nfl_is_home": false,
             "kickoff": "2027-01-03T01:00:00+00:00",
@@ -6866,12 +6874,13 @@
             "score": 0.0,
             "found": false,
             "starter": true,
-            "projected_points": 6.8,
+            "projected_points": 0.0,
             "nfl_opponent": "SF",
             "nfl_is_home": false,
             "kickoff": "2027-01-03T21:25:00+00:00",
             "game_final": false,
-            "on_bye": false
+            "on_bye": false,
+            "unavailable_reason": "out"
           },
           {
             "name": "Emeka Egbuka",
@@ -7130,9 +7139,9 @@
         ],
         "total_score": 0.0,
         "projection_ready": true,
-        "projected_total": 70.6,
+        "projected_total": 62.8,
         "win_probability": 0.01,
-        "starters_remaining": 10,
+        "starters_remaining": 9,
         "pregame_total": 70.6,
         "score_rank": 10
       },
@@ -7376,12 +7385,13 @@
             "score": 0.0,
             "found": false,
             "starter": false,
-            "projected_points": 5.4,
+            "projected_points": 0.0,
             "nfl_opponent": "LAC",
             "nfl_is_home": false,
             "kickoff": "2027-01-03T01:00:00+00:00",
             "game_final": false,
-            "on_bye": false
+            "on_bye": false,
+            "unavailable_reason": "out"
           },
           {
             "name": "Eddy Pineiro",
