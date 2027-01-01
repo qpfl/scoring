@@ -1,6 +1,6 @@
 {
   "week": 17,
-  "scored_at": "2027-01-01T02:23:42.413659+00:00",
+  "scored_at": "2027-01-01T05:52:17.668572+00:00",
   "teams": [
     {
       "name": "2 Billion Dollar Pitts",
@@ -57,12 +57,13 @@
           "score": 0.0,
           "found": false,
           "starter": false,
-          "projected_points": 15.1,
+          "projected_points": 0.0,
           "nfl_opponent": "PHI",
           "nfl_is_home": true,
           "kickoff": "2027-01-03T21:25:00+00:00",
           "game_final": false,
-          "on_bye": false
+          "on_bye": false,
+          "unavailable_reason": "doubtful"
         },
         {
           "name": "James Cook III",
@@ -124,15 +125,19 @@
           "name": "Zay Flowers",
           "nfl_team": "BAL",
           "position": "WR",
-          "score": 0.0,
-          "found": false,
+          "score": 15.0,
+          "found": true,
           "starter": true,
           "projected_points": 7.3,
           "nfl_opponent": "CIN",
           "nfl_is_home": false,
           "kickoff": "2027-01-01T01:15:00+00:00",
-          "game_final": false,
-          "on_bye": false
+          "game_final": true,
+          "on_bye": false,
+          "breakdown": {
+            "rushing_yards": 3,
+            "receiving_yards": 12
+          }
         },
         {
           "name": "Luther Burden III",
@@ -320,15 +325,20 @@
           "name": "Baltimore Ravens",
           "nfl_team": "BAL",
           "position": "OL",
-          "score": 0.0,
-          "found": false,
+          "score": 2.0,
+          "found": true,
           "starter": false,
           "projected_points": 1.6,
           "nfl_opponent": "CIN",
           "nfl_is_home": false,
           "kickoff": "2027-01-01T01:15:00+00:00",
-          "game_final": false,
-          "on_bye": false
+          "game_final": true,
+          "on_bye": false,
+          "breakdown": {
+            "passing_yards": 3,
+            "rushing_yards": 3,
+            "sacks_allowed": -4
+          }
         }
       ],
       "taxi_squad": [
@@ -372,14 +382,14 @@
           "on_bye": false
         }
       ],
-      "total_score": 0.0,
+      "total_score": 15.0,
       "avatar": "images/avatars/CGK/2026-w1.png",
       "projection_ready": true,
-      "projected_total": 92.1,
-      "win_probability": 0.6458,
-      "starters_remaining": 10,
+      "projected_total": 99.6,
+      "win_probability": 0.4818,
+      "starters_remaining": 9,
       "pregame_total": 92.1,
-      "score_rank": 1
+      "score_rank": 4
     },
     {
       "name": "Drunk Darts Don't Count",
@@ -747,7 +757,7 @@
       "win_probability": 0.4183,
       "starters_remaining": 10,
       "pregame_total": 85.1,
-      "score_rank": 2
+      "score_rank": 5
     },
     {
       "name": "Ladds with Little Johnsons",
@@ -793,7 +803,7 @@
           "nfl_opponent": "CIN",
           "nfl_is_home": false,
           "kickoff": "2027-01-01T01:15:00+00:00",
-          "game_final": false,
+          "game_final": true,
           "on_bye": false,
           "unavailable_reason": "ir"
         },
@@ -1141,7 +1151,7 @@
       "win_probability": 0.5817,
       "starters_remaining": 10,
       "pregame_total": 89.4,
-      "score_rank": 3
+      "score_rank": 6
     },
     {
       "name": "Burrow my Dicker in my Strange Nabers til it Hurts",
@@ -1152,15 +1162,19 @@
           "name": "Joe Burrow",
           "nfl_team": "CIN",
           "position": "QB",
-          "score": 0.0,
-          "found": false,
+          "score": 40.0,
+          "found": true,
           "starter": true,
           "projected_points": 24.0,
           "nfl_opponent": "BAL",
           "nfl_is_home": true,
           "kickoff": "2027-01-01T01:15:00+00:00",
-          "game_final": false,
-          "on_bye": false
+          "game_final": true,
+          "on_bye": false,
+          "breakdown": {
+            "passing_yards": 16,
+            "touchdowns": 24
+          }
         },
         {
           "name": "Daniel Jones",
@@ -1252,15 +1266,18 @@
           "name": "Tee Higgins",
           "nfl_team": "CIN",
           "position": "WR",
-          "score": 0.0,
-          "found": false,
+          "score": 10.0,
+          "found": true,
           "starter": true,
           "projected_points": 9.1,
           "nfl_opponent": "BAL",
           "nfl_is_home": true,
           "kickoff": "2027-01-01T01:15:00+00:00",
-          "game_final": false,
-          "on_bye": false
+          "game_final": true,
+          "on_bye": false,
+          "breakdown": {
+            "receiving_yards": 10
+          }
         },
         {
           "name": "Nico Collins",
@@ -1479,14 +1496,19 @@
           "name": "Jacoby Brissett",
           "nfl_team": "BAL",
           "position": "QB",
-          "score": 0.0,
-          "found": false,
+          "score": 17.0,
+          "found": true,
           "projected_points": 20.2,
           "nfl_opponent": "CIN",
           "nfl_is_home": false,
           "kickoff": "2027-01-01T01:15:00+00:00",
-          "game_final": false,
-          "on_bye": false
+          "game_final": true,
+          "on_bye": false,
+          "breakdown": {
+            "passing_yards": 13,
+            "touchdowns": 6,
+            "turnovers": -2
+          }
         },
         {
           "name": "Caleb Douglas",
@@ -1528,14 +1550,14 @@
           "on_bye": false
         }
       ],
-      "total_score": 0.0,
+      "total_score": 50.0,
       "avatar": "images/avatars/SLS/2026-w0.png",
       "projection_ready": true,
-      "projected_total": 84.5,
-      "win_probability": 0.3542,
-      "starters_remaining": 10,
+      "projected_total": 100.4,
+      "win_probability": 0.5182,
+      "starters_remaining": 8,
       "pregame_total": 84.5,
-      "score_rank": 4
+      "score_rank": 1
     },
     {
       "name": "If You Ain't First You're Last",
@@ -1828,15 +1850,18 @@
           "name": "Jesse Minter",
           "nfl_team": "BAL",
           "position": "HC",
-          "score": 0.0,
-          "found": false,
+          "score": -1,
+          "found": true,
           "starter": false,
           "projected_points": -1.7,
           "nfl_opponent": "CIN",
           "nfl_is_home": false,
           "kickoff": "2027-01-01T01:15:00+00:00",
-          "game_final": false,
-          "on_bye": false
+          "game_final": true,
+          "on_bye": false,
+          "breakdown": {
+            "loss_margin_<10": -1
+          }
         },
         {
           "name": "Dallas Cowboys",
@@ -1925,10 +1950,10 @@
       "avatar": "images/avatars/AST/2026-w0.png",
       "projection_ready": true,
       "projected_total": 76.6,
-      "win_probability": 0.4602,
+      "win_probability": 0.458,
       "starters_remaining": 10,
       "pregame_total": 76.6,
-      "score_rank": 5
+      "score_rank": 7
     },
     {
       "name": "OmaRyan it's So Big",
@@ -1996,15 +2021,19 @@
           "name": "Derrick Henry",
           "nfl_team": "BAL",
           "position": "RB",
-          "score": 0.0,
-          "found": false,
+          "score": 22.0,
+          "found": true,
           "starter": true,
           "projected_points": 10.7,
           "nfl_opponent": "CIN",
           "nfl_is_home": false,
           "kickoff": "2027-01-01T01:15:00+00:00",
-          "game_final": false,
-          "on_bye": false
+          "game_final": true,
+          "on_bye": false,
+          "breakdown": {
+            "rushing_yards": 10,
+            "touchdowns": 12
+          }
         },
         {
           "name": "Jadarian Price",
@@ -2194,15 +2223,20 @@
           "name": "Cincinnati Bengals",
           "nfl_team": "CIN",
           "position": "D/ST",
-          "score": 0.0,
-          "found": false,
+          "score": 4.0,
+          "found": true,
           "starter": false,
           "projected_points": 6.7,
           "nfl_opponent": "BAL",
           "nfl_is_home": true,
           "kickoff": "2027-01-01T01:15:00+00:00",
-          "game_final": false,
-          "on_bye": false
+          "game_final": true,
+          "on_bye": false,
+          "breakdown": {
+            "points_allowed": -2,
+            "fumble_recoveries": 2,
+            "sacks": 4
+          }
         },
         {
           "name": "Matt LaFleur",
@@ -2222,15 +2256,18 @@
           "name": "Zac Taylor",
           "nfl_team": "CIN",
           "position": "HC",
-          "score": 0.0,
-          "found": false,
+          "score": 2,
+          "found": true,
           "starter": true,
           "projected_points": 2.7,
           "nfl_opponent": "BAL",
           "nfl_is_home": true,
           "kickoff": "2027-01-01T01:15:00+00:00",
-          "game_final": false,
-          "on_bye": false
+          "game_final": true,
+          "on_bye": false,
+          "breakdown": {
+            "win_margin_<10": 2
+          }
         },
         {
           "name": "Green Bay Packers",
@@ -2302,13 +2339,13 @@
           "on_bye": false
         }
       ],
-      "total_score": 0.0,
+      "total_score": 24.0,
       "projection_ready": true,
-      "projected_total": 83.0,
-      "win_probability": 0.9372,
-      "starters_remaining": 9,
+      "projected_total": 93.0,
+      "win_probability": 0.9836,
+      "starters_remaining": 7,
       "pregame_total": 88.2,
-      "score_rank": 6
+      "score_rank": 3
     },
     {
       "name": "Sydney Sweeney has Great Jean(ty)s",
@@ -2579,7 +2616,7 @@
           "score": 0.0,
           "found": false,
           "starter": true,
-          "projected_points": 1.6,
+          "projected_points": 1.8,
           "nfl_opponent": "TEN",
           "nfl_is_home": false,
           "kickoff": "2027-01-03T18:00:00+00:00",
@@ -2673,11 +2710,11 @@
       ],
       "total_score": 0.0,
       "projection_ready": true,
-      "projected_total": 78.4,
-      "win_probability": 0.5398,
+      "projected_total": 78.5,
+      "win_probability": 0.542,
       "starters_remaining": 10,
-      "pregame_total": 78.4,
-      "score_rank": 7
+      "pregame_total": 78.5,
+      "score_rank": 8
     },
     {
       "name": "Austin Bowers",
@@ -2759,15 +2796,19 @@
           "name": "Chase Brown",
           "nfl_team": "CIN",
           "position": "RB",
-          "score": 0.0,
-          "found": false,
+          "score": 4.0,
+          "found": true,
           "starter": false,
           "projected_points": 7.2,
           "nfl_opponent": "BAL",
           "nfl_is_home": true,
           "kickoff": "2027-01-01T01:15:00+00:00",
-          "game_final": false,
-          "on_bye": false
+          "game_final": true,
+          "on_bye": false,
+          "breakdown": {
+            "rushing_yards": 1,
+            "receiving_yards": 3
+          }
         },
         {
           "name": "Jordan Mason",
@@ -2899,15 +2940,20 @@
           "name": "Tyler Loop",
           "nfl_team": "BAL",
           "position": "K",
-          "score": 0.0,
-          "found": false,
+          "score": 11.0,
+          "found": true,
           "starter": false,
           "projected_points": 6.0,
           "nfl_opponent": "CIN",
           "nfl_is_home": false,
           "kickoff": "2027-01-01T01:15:00+00:00",
-          "game_final": false,
-          "on_bye": false
+          "game_final": true,
+          "on_bye": false,
+          "breakdown": {
+            "pat_made": 3,
+            "fg_30_39": 2,
+            "fg_40_49": 6
+          }
         },
         {
           "name": "Cairo Santos",
@@ -3066,10 +3112,10 @@
       "total_score": 0.0,
       "projection_ready": true,
       "projected_total": 86.2,
-      "win_probability": 0.0628,
+      "win_probability": 0.0164,
       "starters_remaining": 10,
       "pregame_total": 86.2,
-      "score_rank": 8
+      "score_rank": 9
     },
     {
       "name": "There is no Warren Ba Sing Se",
@@ -3180,15 +3226,19 @@
           "name": "Ja'Marr Chase",
           "nfl_team": "CIN",
           "position": "WR",
-          "score": 0.0,
-          "found": false,
+          "score": 36.0,
+          "found": true,
           "starter": true,
           "projected_points": 10.7,
           "nfl_opponent": "BAL",
           "nfl_is_home": true,
           "kickoff": "2027-01-01T01:15:00+00:00",
-          "game_final": false,
-          "on_bye": false
+          "game_final": true,
+          "on_bye": false,
+          "breakdown": {
+            "receiving_yards": 18,
+            "touchdowns": 18
+          }
         },
         {
           "name": "Garrett Wilson",
@@ -3265,43 +3315,55 @@
           "name": "Mike Gesicki",
           "nfl_team": "CIN",
           "position": "TE",
-          "score": 0.0,
-          "found": false,
+          "score": 2.0,
+          "found": true,
           "starter": false,
           "projected_points": 3.7,
           "nfl_opponent": "BAL",
           "nfl_is_home": true,
           "kickoff": "2027-01-01T01:15:00+00:00",
-          "game_final": false,
-          "on_bye": false
+          "game_final": true,
+          "on_bye": false,
+          "breakdown": {
+            "receiving_yards": 2
+          }
         },
         {
           "name": "Mark Andrews",
           "nfl_team": "BAL",
           "position": "TE",
-          "score": 0.0,
-          "found": false,
+          "score": 1.0,
+          "found": true,
           "starter": false,
           "projected_points": 3.4,
           "nfl_opponent": "CIN",
           "nfl_is_home": false,
           "kickoff": "2027-01-01T01:15:00+00:00",
-          "game_final": false,
-          "on_bye": false
+          "game_final": true,
+          "on_bye": false,
+          "breakdown": {
+            "receiving_yards": 1
+          }
         },
         {
           "name": "Evan McPherson",
           "nfl_team": "CIN",
           "position": "K",
-          "score": 0.0,
-          "found": false,
+          "score": 14.0,
+          "found": true,
           "starter": true,
           "projected_points": 7.9,
           "nfl_opponent": "BAL",
           "nfl_is_home": true,
           "kickoff": "2027-01-01T01:15:00+00:00",
-          "game_final": false,
-          "on_bye": false
+          "game_final": true,
+          "on_bye": false,
+          "breakdown": {
+            "pat_made": 4,
+            "fg_40_49": 3,
+            "fg_50_59": 8,
+            "fg_missed": -1
+          }
         },
         {
           "name": "Spencer Shrader",
@@ -3420,14 +3482,17 @@
           "name": "Ja'Kobi Lane",
           "nfl_team": "BAL",
           "position": "WR",
-          "score": 0.0,
-          "found": false,
+          "score": 2.0,
+          "found": true,
           "projected_points": 7.1,
           "nfl_opponent": "CIN",
           "nfl_is_home": false,
           "kickoff": "2027-01-01T01:15:00+00:00",
-          "game_final": false,
-          "on_bye": false
+          "game_final": true,
+          "on_bye": false,
+          "breakdown": {
+            "receiving_yards": 2
+          }
         },
         {
           "name": "Tommy Tremble",
@@ -3456,14 +3521,14 @@
           "on_bye": false
         }
       ],
-      "total_score": 0.0,
+      "total_score": 50.0,
       "avatar": "images/avatars/GSA/2026-w10.png",
       "projection_ready": true,
-      "projected_total": 90.1,
-      "win_probability": 0.8447,
-      "starters_remaining": 10,
+      "projected_total": 121.2,
+      "win_probability": 0.99,
+      "starters_remaining": 8,
       "pregame_total": 90.1,
-      "score_rank": 9
+      "score_rank": 2
     },
     {
       "name": "Tuten my a**hole",
@@ -3716,15 +3781,19 @@
           "name": "Baltimore Ravens",
           "nfl_team": "BAL",
           "position": "D/ST",
-          "score": 0.0,
-          "found": false,
+          "score": -4.0,
+          "found": true,
           "starter": false,
           "projected_points": 6.7,
           "nfl_opponent": "CIN",
           "nfl_is_home": false,
           "kickoff": "2027-01-01T01:15:00+00:00",
-          "game_final": false,
-          "on_bye": false
+          "game_final": true,
+          "on_bye": false,
+          "breakdown": {
+            "points_allowed": -6,
+            "sacks": 2
+          }
         },
         {
           "name": "Kansas City Chiefs",
@@ -3854,13 +3923,13 @@
       "total_score": 0.0,
       "projection_ready": true,
       "projected_total": 70.6,
-      "win_probability": 0.1553,
+      "win_probability": 0.01,
       "starters_remaining": 10,
       "pregame_total": 70.6,
       "score_rank": 10
     }
   ],
-  "has_scores": false,
+  "has_scores": true,
   "games_final": false,
   "matchups": [
     {
@@ -3919,12 +3988,13 @@
             "score": 0.0,
             "found": false,
             "starter": false,
-            "projected_points": 15.1,
+            "projected_points": 0.0,
             "nfl_opponent": "PHI",
             "nfl_is_home": true,
             "kickoff": "2027-01-03T21:25:00+00:00",
             "game_final": false,
-            "on_bye": false
+            "on_bye": false,
+            "unavailable_reason": "doubtful"
           },
           {
             "name": "James Cook III",
@@ -3986,15 +4056,19 @@
             "name": "Zay Flowers",
             "nfl_team": "BAL",
             "position": "WR",
-            "score": 0.0,
-            "found": false,
+            "score": 15.0,
+            "found": true,
             "starter": true,
             "projected_points": 7.3,
             "nfl_opponent": "CIN",
             "nfl_is_home": false,
             "kickoff": "2027-01-01T01:15:00+00:00",
-            "game_final": false,
-            "on_bye": false
+            "game_final": true,
+            "on_bye": false,
+            "breakdown": {
+              "rushing_yards": 3,
+              "receiving_yards": 12
+            }
           },
           {
             "name": "Luther Burden III",
@@ -4182,15 +4256,20 @@
             "name": "Baltimore Ravens",
             "nfl_team": "BAL",
             "position": "OL",
-            "score": 0.0,
-            "found": false,
+            "score": 2.0,
+            "found": true,
             "starter": false,
             "projected_points": 1.6,
             "nfl_opponent": "CIN",
             "nfl_is_home": false,
             "kickoff": "2027-01-01T01:15:00+00:00",
-            "game_final": false,
-            "on_bye": false
+            "game_final": true,
+            "on_bye": false,
+            "breakdown": {
+              "passing_yards": 3,
+              "rushing_yards": 3,
+              "sacks_allowed": -4
+            }
           }
         ],
         "taxi_squad": [
@@ -4234,14 +4313,14 @@
             "on_bye": false
           }
         ],
-        "total_score": 0.0,
+        "total_score": 15.0,
         "avatar": "images/avatars/CGK/2026-w1.png",
         "projection_ready": true,
-        "projected_total": 92.1,
-        "win_probability": 0.6458,
-        "starters_remaining": 10,
+        "projected_total": 99.6,
+        "win_probability": 0.4818,
+        "starters_remaining": 9,
         "pregame_total": 92.1,
-        "score_rank": 1
+        "score_rank": 4
       },
       "team2": {
         "name": "Burrow my Dicker in my Strange Nabers til it Hurts",
@@ -4252,15 +4331,19 @@
             "name": "Joe Burrow",
             "nfl_team": "CIN",
             "position": "QB",
-            "score": 0.0,
-            "found": false,
+            "score": 40.0,
+            "found": true,
             "starter": true,
             "projected_points": 24.0,
             "nfl_opponent": "BAL",
             "nfl_is_home": true,
             "kickoff": "2027-01-01T01:15:00+00:00",
-            "game_final": false,
-            "on_bye": false
+            "game_final": true,
+            "on_bye": false,
+            "breakdown": {
+              "passing_yards": 16,
+              "touchdowns": 24
+            }
           },
           {
             "name": "Daniel Jones",
@@ -4352,15 +4435,18 @@
             "name": "Tee Higgins",
             "nfl_team": "CIN",
             "position": "WR",
-            "score": 0.0,
-            "found": false,
+            "score": 10.0,
+            "found": true,
             "starter": true,
             "projected_points": 9.1,
             "nfl_opponent": "BAL",
             "nfl_is_home": true,
             "kickoff": "2027-01-01T01:15:00+00:00",
-            "game_final": false,
-            "on_bye": false
+            "game_final": true,
+            "on_bye": false,
+            "breakdown": {
+              "receiving_yards": 10
+            }
           },
           {
             "name": "Nico Collins",
@@ -4579,14 +4665,19 @@
             "name": "Jacoby Brissett",
             "nfl_team": "BAL",
             "position": "QB",
-            "score": 0.0,
-            "found": false,
+            "score": 17.0,
+            "found": true,
             "projected_points": 20.2,
             "nfl_opponent": "CIN",
             "nfl_is_home": false,
             "kickoff": "2027-01-01T01:15:00+00:00",
-            "game_final": false,
-            "on_bye": false
+            "game_final": true,
+            "on_bye": false,
+            "breakdown": {
+              "passing_yards": 13,
+              "touchdowns": 6,
+              "turnovers": -2
+            }
           },
           {
             "name": "Caleb Douglas",
@@ -4628,14 +4719,14 @@
             "on_bye": false
           }
         ],
-        "total_score": 0.0,
+        "total_score": 50.0,
         "avatar": "images/avatars/SLS/2026-w0.png",
         "projection_ready": true,
-        "projected_total": 84.5,
-        "win_probability": 0.3542,
-        "starters_remaining": 10,
+        "projected_total": 100.4,
+        "win_probability": 0.5182,
+        "starters_remaining": 8,
         "pregame_total": 84.5,
-        "score_rank": 4
+        "score_rank": 1
       },
       "bracket": "championship",
       "game": "championship",
@@ -5018,7 +5109,7 @@
         "win_probability": 0.4183,
         "starters_remaining": 10,
         "pregame_total": 85.1,
-        "score_rank": 2
+        "score_rank": 5
       },
       "team2": {
         "name": "Ladds with Little Johnsons",
@@ -5064,7 +5155,7 @@
             "nfl_opponent": "CIN",
             "nfl_is_home": false,
             "kickoff": "2027-01-01T01:15:00+00:00",
-            "game_final": false,
+            "game_final": true,
             "on_bye": false,
             "unavailable_reason": "ir"
           },
@@ -5412,7 +5503,7 @@
         "win_probability": 0.5817,
         "starters_remaining": 10,
         "pregame_total": 89.4,
-        "score_rank": 3
+        "score_rank": 6
       },
       "bracket": "consolation_cup",
       "game": "consolation_cup",
@@ -5509,15 +5600,19 @@
             "name": "Chase Brown",
             "nfl_team": "CIN",
             "position": "RB",
-            "score": 0.0,
-            "found": false,
+            "score": 4.0,
+            "found": true,
             "starter": false,
             "projected_points": 7.2,
             "nfl_opponent": "BAL",
             "nfl_is_home": true,
             "kickoff": "2027-01-01T01:15:00+00:00",
-            "game_final": false,
-            "on_bye": false
+            "game_final": true,
+            "on_bye": false,
+            "breakdown": {
+              "rushing_yards": 1,
+              "receiving_yards": 3
+            }
           },
           {
             "name": "Jordan Mason",
@@ -5649,15 +5744,20 @@
             "name": "Tyler Loop",
             "nfl_team": "BAL",
             "position": "K",
-            "score": 0.0,
-            "found": false,
+            "score": 11.0,
+            "found": true,
             "starter": false,
             "projected_points": 6.0,
             "nfl_opponent": "CIN",
             "nfl_is_home": false,
             "kickoff": "2027-01-01T01:15:00+00:00",
-            "game_final": false,
-            "on_bye": false
+            "game_final": true,
+            "on_bye": false,
+            "breakdown": {
+              "pat_made": 3,
+              "fg_30_39": 2,
+              "fg_40_49": 6
+            }
           },
           {
             "name": "Cairo Santos",
@@ -5816,10 +5916,10 @@
         "total_score": 0.0,
         "projection_ready": true,
         "projected_total": 86.2,
-        "win_probability": 0.0628,
+        "win_probability": 0.0164,
         "starters_remaining": 10,
         "pregame_total": 86.2,
-        "score_rank": 8
+        "score_rank": 9
       },
       "team2": {
         "name": "OmaRyan it's So Big",
@@ -5887,15 +5987,19 @@
             "name": "Derrick Henry",
             "nfl_team": "BAL",
             "position": "RB",
-            "score": 0.0,
-            "found": false,
+            "score": 22.0,
+            "found": true,
             "starter": true,
             "projected_points": 10.7,
             "nfl_opponent": "CIN",
             "nfl_is_home": false,
             "kickoff": "2027-01-01T01:15:00+00:00",
-            "game_final": false,
-            "on_bye": false
+            "game_final": true,
+            "on_bye": false,
+            "breakdown": {
+              "rushing_yards": 10,
+              "touchdowns": 12
+            }
           },
           {
             "name": "Jadarian Price",
@@ -6085,15 +6189,20 @@
             "name": "Cincinnati Bengals",
             "nfl_team": "CIN",
             "position": "D/ST",
-            "score": 0.0,
-            "found": false,
+            "score": 4.0,
+            "found": true,
             "starter": false,
             "projected_points": 6.7,
             "nfl_opponent": "BAL",
             "nfl_is_home": true,
             "kickoff": "2027-01-01T01:15:00+00:00",
-            "game_final": false,
-            "on_bye": false
+            "game_final": true,
+            "on_bye": false,
+            "breakdown": {
+              "points_allowed": -2,
+              "fumble_recoveries": 2,
+              "sacks": 4
+            }
           },
           {
             "name": "Matt LaFleur",
@@ -6113,15 +6222,18 @@
             "name": "Zac Taylor",
             "nfl_team": "CIN",
             "position": "HC",
-            "score": 0.0,
-            "found": false,
+            "score": 2,
+            "found": true,
             "starter": true,
             "projected_points": 2.7,
             "nfl_opponent": "BAL",
             "nfl_is_home": true,
             "kickoff": "2027-01-01T01:15:00+00:00",
-            "game_final": false,
-            "on_bye": false
+            "game_final": true,
+            "on_bye": false,
+            "breakdown": {
+              "win_margin_<10": 2
+            }
           },
           {
             "name": "Green Bay Packers",
@@ -6193,13 +6305,13 @@
             "on_bye": false
           }
         ],
-        "total_score": 0.0,
+        "total_score": 24.0,
         "projection_ready": true,
-        "projected_total": 83.0,
-        "win_probability": 0.9372,
-        "starters_remaining": 9,
+        "projected_total": 93.0,
+        "win_probability": 0.9836,
+        "starters_remaining": 7,
         "pregame_total": 88.2,
-        "score_rank": 6
+        "score_rank": 3
       },
       "bracket": "mid_bowl",
       "game": "mid_bowl_2",
@@ -6321,15 +6433,19 @@
             "name": "Ja'Marr Chase",
             "nfl_team": "CIN",
             "position": "WR",
-            "score": 0.0,
-            "found": false,
+            "score": 36.0,
+            "found": true,
             "starter": true,
             "projected_points": 10.7,
             "nfl_opponent": "BAL",
             "nfl_is_home": true,
             "kickoff": "2027-01-01T01:15:00+00:00",
-            "game_final": false,
-            "on_bye": false
+            "game_final": true,
+            "on_bye": false,
+            "breakdown": {
+              "receiving_yards": 18,
+              "touchdowns": 18
+            }
           },
           {
             "name": "Garrett Wilson",
@@ -6406,43 +6522,55 @@
             "name": "Mike Gesicki",
             "nfl_team": "CIN",
             "position": "TE",
-            "score": 0.0,
-            "found": false,
+            "score": 2.0,
+            "found": true,
             "starter": false,
             "projected_points": 3.7,
             "nfl_opponent": "BAL",
             "nfl_is_home": true,
             "kickoff": "2027-01-01T01:15:00+00:00",
-            "game_final": false,
-            "on_bye": false
+            "game_final": true,
+            "on_bye": false,
+            "breakdown": {
+              "receiving_yards": 2
+            }
           },
           {
             "name": "Mark Andrews",
             "nfl_team": "BAL",
             "position": "TE",
-            "score": 0.0,
-            "found": false,
+            "score": 1.0,
+            "found": true,
             "starter": false,
             "projected_points": 3.4,
             "nfl_opponent": "CIN",
             "nfl_is_home": false,
             "kickoff": "2027-01-01T01:15:00+00:00",
-            "game_final": false,
-            "on_bye": false
+            "game_final": true,
+            "on_bye": false,
+            "breakdown": {
+              "receiving_yards": 1
+            }
           },
           {
             "name": "Evan McPherson",
             "nfl_team": "CIN",
             "position": "K",
-            "score": 0.0,
-            "found": false,
+            "score": 14.0,
+            "found": true,
             "starter": true,
             "projected_points": 7.9,
             "nfl_opponent": "BAL",
             "nfl_is_home": true,
             "kickoff": "2027-01-01T01:15:00+00:00",
-            "game_final": false,
-            "on_bye": false
+            "game_final": true,
+            "on_bye": false,
+            "breakdown": {
+              "pat_made": 4,
+              "fg_40_49": 3,
+              "fg_50_59": 8,
+              "fg_missed": -1
+            }
           },
           {
             "name": "Spencer Shrader",
@@ -6561,14 +6689,17 @@
             "name": "Ja'Kobi Lane",
             "nfl_team": "BAL",
             "position": "WR",
-            "score": 0.0,
-            "found": false,
+            "score": 2.0,
+            "found": true,
             "projected_points": 7.1,
             "nfl_opponent": "CIN",
             "nfl_is_home": false,
             "kickoff": "2027-01-01T01:15:00+00:00",
-            "game_final": false,
-            "on_bye": false
+            "game_final": true,
+            "on_bye": false,
+            "breakdown": {
+              "receiving_yards": 2
+            }
           },
           {
             "name": "Tommy Tremble",
@@ -6597,14 +6728,14 @@
             "on_bye": false
           }
         ],
-        "total_score": 0.0,
+        "total_score": 50.0,
         "avatar": "images/avatars/GSA/2026-w10.png",
         "projection_ready": true,
-        "projected_total": 90.1,
-        "win_probability": 0.8447,
-        "starters_remaining": 10,
+        "projected_total": 121.2,
+        "win_probability": 0.99,
+        "starters_remaining": 8,
         "pregame_total": 90.1,
-        "score_rank": 9
+        "score_rank": 2
       },
       "team2": {
         "name": "Tuten my a**hole",
@@ -6857,15 +6988,19 @@
             "name": "Baltimore Ravens",
             "nfl_team": "BAL",
             "position": "D/ST",
-            "score": 0.0,
-            "found": false,
+            "score": -4.0,
+            "found": true,
             "starter": false,
             "projected_points": 6.7,
             "nfl_opponent": "CIN",
             "nfl_is_home": false,
             "kickoff": "2027-01-01T01:15:00+00:00",
-            "game_final": false,
-            "on_bye": false
+            "game_final": true,
+            "on_bye": false,
+            "breakdown": {
+              "points_allowed": -6,
+              "sacks": 2
+            }
           },
           {
             "name": "Kansas City Chiefs",
@@ -6995,7 +7130,7 @@
         "total_score": 0.0,
         "projection_ready": true,
         "projected_total": 70.6,
-        "win_probability": 0.1553,
+        "win_probability": 0.01,
         "starters_remaining": 10,
         "pregame_total": 70.6,
         "score_rank": 10
@@ -7306,15 +7441,18 @@
             "name": "Jesse Minter",
             "nfl_team": "BAL",
             "position": "HC",
-            "score": 0.0,
-            "found": false,
+            "score": -1,
+            "found": true,
             "starter": false,
             "projected_points": -1.7,
             "nfl_opponent": "CIN",
             "nfl_is_home": false,
             "kickoff": "2027-01-01T01:15:00+00:00",
-            "game_final": false,
-            "on_bye": false
+            "game_final": true,
+            "on_bye": false,
+            "breakdown": {
+              "loss_margin_<10": -1
+            }
           },
           {
             "name": "Dallas Cowboys",
@@ -7403,10 +7541,10 @@
         "avatar": "images/avatars/AST/2026-w0.png",
         "projection_ready": true,
         "projected_total": 76.6,
-        "win_probability": 0.4602,
+        "win_probability": 0.458,
         "starters_remaining": 10,
         "pregame_total": 76.6,
-        "score_rank": 5
+        "score_rank": 7
       },
       "team2": {
         "name": "Sydney Sweeney has Great Jean(ty)s",
@@ -7677,7 +7815,7 @@
             "score": 0.0,
             "found": false,
             "starter": true,
-            "projected_points": 1.6,
+            "projected_points": 1.8,
             "nfl_opponent": "TEN",
             "nfl_is_home": false,
             "kickoff": "2027-01-03T18:00:00+00:00",
@@ -7771,11 +7909,11 @@
         ],
         "total_score": 0.0,
         "projection_ready": true,
-        "projected_total": 78.4,
-        "win_probability": 0.5398,
+        "projected_total": 78.5,
+        "win_probability": 0.542,
         "starters_remaining": 10,
-        "pregame_total": 78.4,
-        "score_rank": 7
+        "pregame_total": 78.5,
+        "score_rank": 8
       },
       "bracket": "sewer_series",
       "game": "sewer_series",
